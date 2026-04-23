@@ -1,0 +1,106 @@
+39
+
+trong giao tiép, chimg minh trén cdc ménh dé, dém trén cdc tap hop, giai hé thitc truy hdi, | 
+| chimg minh céc quan hé tong duong, thir ty va tinh todn ham boole téi tigu. : 
+I 34, 841108, Céu trite dit ligu va gidi thudt (4) 
+| Hoc phan nay trinh bay cdc néi dung: Méi quan hé gitta bai todn, gidi thudt va c4u 
+| ! triic dit ligu, khdi niém vé d6 phic tap va cdc k¥ thuat tinh dé phirc tap ctia cho mét gidi 
+| thuat; cdc giai thuat sip xép va tim kiém thong dung; cAc cau tric dir ligu cin ban nhu 
+! danh séch, cay, bang bam. 
+35, 841404, Mang may tinh (3) 
+Hoc phan nham gidng day cdc khéi niém hé théng mang méy tinh, quy téc van 
+chuyén g6i tin trong hé thong mang, téng quan cdc mé hinh trong hé théng mang. 
+| Hoc phan cting rén luyén cAu hinh hé théng thiét bi vdi router Cisco, thurc hién bai 
+| toan phan hoach dia chi IP, nhan biét cdc loai thiét bi trén hé thong mang, nhan biét cdc 
+: chuan trong mang LAN va céng nghé mang LAN, cling nhu hinh thanh théi d6 nghiém 
+|! ttic va ky luat trong hoc tap cho sinh vién. 
+iF 36, 841044, Phuong phép Lép trinh huéng déi trong (4) 
+\ Lap trinh huéng déi tuong 1a kién thitc cuc ky cin ban cho nhiéu mén hoc tiép 
+| | theo. Hoc vién c6é kha nang té chitc mot bai todn theo nhitng tiéu chuan thiét ké hudéng 
+| déi tuong. 
+| 37, 841109, Co sé dit ligu (4) 
+Cung cap nhiing kién thirc cin ban nhdt vé mé hinh dit liéu quan hé, ca4c ngén ngtr 
+: truy van, nam bat m6t cdch chinh x4c mét sé kién thirc nén tang vé co so dir liéu. 
+38, 841110, Co sé tri tué nhén tao (4) 
+| Trinh bay céc khéi niém co ban, nén tang cha tri tué nhan tao nhu cdc giai thuat 
+. kiém va giai quyét van dé. Cac phuong phap biéu dién va xtr ly tri thitc co ban. Cac kién 
+! thizc co ban vé my hoc va hé chuyén gia, mot sd giai thuat tién héa dién hinh. 
+| Sau khi hoc xong hoc phan nay, ngudi hoc c6 kha nang vé xay dung cdc hé théng 
+thong minh don gin; c6 thé nghién cru dé thuc hién kh6a Iudn theo huéng cong nghé tri 
+thitc. 
+: Kién thire nganh 
+| 39, 841408, Kiém thie phin mém (4) 
+| Kiém thi phan mém 1a m6t hoat d6ng trong qué trinh phat trién phan mém. Kiém 
+| thir phan mém nham tim, phan tich va b4o cdo 18i phan mém cho cdc bén lién quan. Muc 
+, tiéu cia kiém thir phan mém 14 dénh gié va kiém sot chat luong phan mém, nhim san 
+| o in
+
+xuat ra nhitng phan mém cé chat luong cao. 
+Mén kiém thir phan mém trinh bay kién thitc nén tang vé kiém thir phan mém, ndi 
+dung hoc phan chia lam 7 chuong. Chong 1; néu ly do phai kiém thir phan mém, cdc 
+nguyén ly kiém thir phan mém, cdc quy trinh kiém thir phan mém va tam ly hoc trong 
+| kiém thir. Chuong 2; néu vai tro cia kiém thir trong qui trinh phat trién phan mém. 
+Chuong 3; néu cdc ky thuat thiét ké kiém thir tinh. Chuong 4; néu cdc ky thuat thiét ké 
+kiém thir dong. Chong 5; ban vé viéc quan ly kiém thir. Chuong 6; ban vé c4c céng cu 
+hd tro trong qué trinh kiém thir. Chuong 7; ban vé kiém thir déng. Chuong 8; ban vé 
+kiém thir don vi va céch phat trién phan mém theo phong c4ch TDD, BDD va ATDD. 
+40, 841047, Céng nghé phan mém (4) 
+XAc dinh tng quan céng nghé lam phan mém, cu thé Ja: Hiéu duge qui trinh cong 
+nghé phan mém, hiéu mot s6 céng nghé va cong cy hé tro trong timg giai doan lam phan 
+mém. Sinh vién hinh dung dugc mét dy 4n phan mém 1am viéc trong thyc té. 
+Hoc phan gém cac chuong sau: 
+| Chuong 1. Gidi thiéu cong nghé phan mém. 
+: Chuong 2. C4c quy trinh phan mém. 
+; Chuong 3. Ki thuat phan tich yéu cau. 
+Chuong 4. Thiét ké chi tiét phan mém. 
+Chuong 5. Mé hinh hod va kién tric hé théng phan mém. 
+Chuong 6. Kiém nghiém va dinh gia phan mém. 
+41, 841048, Phan tich thiét ké hé thong théng tin (4) 
+C6 kién thirc co ban vé quy trinh phan tich, thiét ké mét hé théng théng tin trong 
+thuc té hién nay. C6 kha nang 4p dung kién thirc di hoc vao viéc phan tich, thiét ké mot 
+. hé théng thong tin don gian. 
+42, 841111, Phén tich thiét ké huwéng doi twong (4) 
+Phan tich thiét ké hwéng d6i tong trang bi cho sinh vién cdc kién thie gitip sinh ; 
+vién 1am chu duoc phuong phép luan cting nhw quy trinh phan tich thiét ké. | 
+43, 841070, Thuc tap tét nghiép (6) 
+Thur hién theo yéu cau cia don vi nhan thyc tap, bao gm m6t hodc mét vai ndi 
+dung sau: ° 
+Thiét ké va xay dung he théng thong tin: Thiét ké va cai dat c4c hé théng théng tin; 
+Lap trinh mang, lap trinh bai toén quan ly trén mang; Thiét ké va cai dit hé co sé dit liéu 
+quan ly; Kho dit liéu, khai pha dit liéu va tim kiém théng tin. 
+4]
+
+| 
+| | Nghién ciru va tim hiéu vé céng nghé mang may tinh: Céng nghé LAN, WAN, | 
+| lién mang; Quan tri mang, thiét lap cdu hinh Router, ADSL,...; Bao mat va an toan 
+mang; Nghién ctru cOng nghé mang riéng 40 VPN, Softswitch; Cong nghé WiFi va 
+i WiMAX; Céng nghé MEN (Metro Ethernet Network). 
+| Nghién citu, tim hiéu va tiép can cong nghé: Tim hiéu hé quan tr] co sé dit ligu 
+| : Oracle, SQL Server,...; Tim higu c4c céng nghé nh XML, UML....: M6 hinh 
+| Client/Server; | . 
+Cong nghé lap trinh: Ngén ngit JAVA, ASP, ...; Céng nghé .NET; Lap trinh 
+: mang; Lap trinh trén thiét bj di dong. 
+C4c chi dé vé khoa hoc méy tinh: Thuat to4n tién héa, Khai phé dit liéu, Logic 
+mo, Tinh toaén khoa hoc, May hoc, Xt ly ng6n ngif tu nhién,... 
+44, 841099, Khéa luan tot nghiép (10) 
+| SV nhan chi dé dy dn (tir cdc thay co trong khoa hodac tir cac doanh nghiép) va 
+| nghién ctr cdc van dé d6, dua ra dé cuong chi tiét cia dy 4n, hoan thanh va bao luan 
+iF khéa ludn tét nghiép truéc héi ding. 
+| | 45, 841073, Seminar chuyén dé (3) 
+| Giéi thiéu va huéng d&n sinh vién tim hiéu vé cdc chuyén dé khdc nhau trong 
+nganh cOng nghé thong tin. Sau khi hoc xong, sinh vién c6é kha nang tim hiéu va img 
+dung mot van dé mdi trong chuyén nganh dia trén kién thitc da hoc. 
+46, 841072, Céc cong nghé lép trinh hién dai (3) 
+|| Cung cap cho sinh vién kién thitc vé cdc céng nghé lap trinh, cac ki thuat mdi 
+trong quy trinh phat trién phan mém. Cung cAp cho sinh vién co hdi tiép xtic, nghién cir 
+va thiy nghiém cdc céng nghé mdi gan véi thuc té phat trién phan mém hién nay 
+|: 47, 841476, D6 an chuyén nganh (4) 
+| Trong mon hoc nay, sinh vién sé nhan céc chi dé d6 an (tir cdc thay cé trong khoa 
+hoac ttr céc doanh nghiép) theo ding chuyén nganh da chon va nghién ctru cdc van dé dé 
+| tir d6 dua ra mt ké hoach chi tiét dé gidi quyét cdc vin dé ky thuat bao gdm cdc bude 
+| sau: dac ta chi tiét, thiét ké va xay dung minh hoa. Sinh vién lam viéc véi cdc thanh vién 
+| trong nhém vi vay cdc k¥ nang giao tiép va lam viéc nhém sé duoc trao déi. Khi két thtic 
+, mé6n hoc, sinh vién hoan thanh va trinh bay bdo cdo dé An. 
+| 48, 841407, Cac hé quan tri co sé dit liéu (4) | 
+| | Hoc phan bao gém 6 chuong trinh bay cdc kién thirc vé vai trd va chirc nang cua 
+| | hé quan tri CSDL, khac kh4i niém vé giao tac va xt ly giao tdéc trong CSDL; hoc phan 

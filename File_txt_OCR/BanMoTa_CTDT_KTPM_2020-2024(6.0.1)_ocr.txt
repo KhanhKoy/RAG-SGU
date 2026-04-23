@@ -1,0 +1,61 @@
+47
+
+| , 
+| Hoc phan sé tap trung trang bj cho sinh vien kién thitc-ky nang lién quan dén thiét | 
+| : ké giao dién va tuong tac gifta nguo1 ding va cdc hé thong méy tinh. Giip sinh vien C6 
+| thé img dung cdc nguyen tic va cong cu HCI vao viéc tao lap nhanh prototype phan mém 
+! | va phat trién giao dién ngudi ding mot céch téi uu nhat, ldy nguoi ding lam trung tam 
+| (user-centered design). Cung cap cac khéi niém co ban vé HCI va giao dién ngwoi ding, 
+| | c4e thiét ké, d4nh gid va cdc cong ngh¢ lien quan dén giao dién ngudi dung. 
+| 76, 841411, Quén tri mang (4) 
+| | Hoc phan duge giang day cho sinh vien chuyén nganh mang méy tinh. 
+| M6n hoc cung cap cho sinh vién kién thirc va ky nang vé quan ly mang méy tinh 
+i} bao gdm kién thire yvé m6 hinh quan ly trén domain, cting nhu kién thitc va ky nang ve 
+| céc céng cu va tmg dung quan ly mang thuong gap. Sinh vién sé duoc lam quen va thuc 
+| hanh sir dung mot s6 cong cu quan ly mang may tinh str dung he diéu hanh mang thong 
+| dung nh Windows va Linux. Trang bi cho sinh vién nhting kién thitc vA ky nang chuyén 
+vé thiét ké, cai dat va quan tri he théng mang dé dap img véi nhu cau img dung cua 
+| doanh nghiép, trong hoc, t6 chitc. 
+| 77, 841410, An ninh mang méay tinh (4) 
+| Hoc phan cung cap cho cdc sinh vién nhttng kién thitc tir co ban dén nang cao ve 
+\| an ninh hé théng mang méy tinh nhuw: cac phuong phap ma hoa, cic méi nguy hiém c6 
+| thé xay ra déi voi mang méy tinh, cac ky thuat tin céng va phong chéng, ... 
+3 78, 841120, An toan va bao mat div liéu trong Hf TTT (3) 
+\ Cung cap nhiing kién thitc co ban vé an toan va bao mat dit liéu hé thong thong 
+, tin, gitip sinh vién co thé tiép cin va dua ra nhiing giai phap vé bao mat dir liéu cho hé 
+| théng thong tin doanh nghiép. 7 
+: 79, 841412, Nguyén lf va phucong phdp lap trinh (4) 
+| Noi dung mén hoc bao gdm cac kién thirc vé nguyén ly céc ngén ngtt lap trinh, 
+| céc phiong phép va ky thuat lap trinh (d¢ qui, chién luoc tham lam, chia dé tri, qui hoach 
+! déng, quay lui), cac mé thitc lap trinh (Jap trinh thu tuc, lap trinh hudng déi tuong, lap 
+| , trinh ham, lap trinh logic). 
+80, 841068, Hé thong thong tin doanh nghiép (3) 
+| Sau khi hoan tat m6n hoc thanh céng, sinh vien s@:Higu duoc doanh nghiép can 
+| quan ly thong tin nao, mirc d6 hai long cha mét doanh nghi¢p di voi hé théng thong tin. 
+i Biét cdch phat trién va trién khai khdp voi yeu cu cia doanh nghiép mét cach t6i da. Cu 
+\k thé la: Sinh vién biét c4ch lam thé nao phat trién mot hé théng théng tin thoa man ngudi 
+: 48 
+[
+
+3 , se oe . 7 “ ae. ~ ee Me _ 
+dung cu6i(end‘users)-ctadoanhnghiép. - oS 
+SL, 641434, Thong mai didnt & tng. dung (4) 
+‘Cung cap kien. thie ve thitong mai dién th hién dai, gitip sinh vién o6 thé.dua ta. 
+nhing gia phap va tien.khai nhting ting dung thuong mai dién tt co ban cho cdc danh. 
+ighigp'vlavamhos | | 
+82, 841407, Cac hé.quan trico'so dit. ligu (4) 
+Hoc phan bao g0m_6 chuong tinh bay cdc kien thite vévvai tro va-chite-nanig cia 
+he quan tri CSDL, khac khai miém. v6: giao: tae: va.xit ly’ giao tae trong, CSDL; hoe phan. 
+con cung cap:cho sinh-cac kkién thire va-ky nang khoi phue di liu, dam bao an ninh trong 
+CSD va:cdewu khuyéidien cia cac hith thue li tet det liu, 
+Bén.canh, d6,; hoc: phan con ‘eurig, cap. cho: sink, viet én. thie, ti duy tong viée 
+chon lua cae phuong phap giai quyét cdc bai toan ligt quan déa.CSDL. 
+TRUONG PHONG DAO TAO: TRUONG KHOA/ NGANB. ao 
+7 ‘TS. Nguyen Thanh Tan BGS Tsien ThE Bi 
+| - .._. .DUYET 
+EE. BAIHOG: 7" © 
+\e\ SAP GON IGS 
+PGSEPS Sham Hoang Quan 
+i] 
+RY 
+| : AO:

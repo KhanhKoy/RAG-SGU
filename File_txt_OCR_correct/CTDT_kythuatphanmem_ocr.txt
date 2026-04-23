@@ -1,0 +1,190 @@
+ỦY BAN NHÂN DÂN TP HỒ CHÍ MINH
+TRƯỜNG ĐẠI HỌC SÀI GÒN
+
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+
+Thành phố Hồ Chí Minh, ngày  tháng  năm 2018
+
+CHƯƠNG TRÌNH ĐÀO TẠO KỸ SƯ NGÀNH KỸ THUẬT PHẦN MỀM
+
+Trình độ đào tạo: Đại học
+Ngành đào tạo: Kỹ thuật phần mềm (cấp bằng Kỹ sư ngành Kỹ thuật phần mềm)
+Mã ngành: 7480103
+Hình thức đào tạo: Chính quy
+Thời gian đào tạo: 4 năm, áp dụng từ năm học 2018-2019
+
+| TT | Tên học phần | Mã số HP | Số tín chỉ | Tổng số tiết | Tỷ lệ điểm bộ phận | Học phần học trước |
+|---|---|---|---|---|---|---|
+| 2 | Tư tưởng Hồ Chí Minh | 861002 | 2 | 30 | 1.00 | 861001 |
+| 3 | Đường lối cách mạng của ĐCSVN | 861003 | 3 | 45 | 1.00 | 861002 |
+| 5 | Tiếng Anh 2 | 866101 | 2 | 30 | 1.00 | 866101 |
+| 6 | Tiếng Anh 3 | 866102 | 3 | 45 | 1.00 | 866102 |
+| 7 | Pháp luật đại cương | 865006 | 2 | 30 | 1.00 | |
+| 8 | Giáo dục thể chất 1 | 862101 | 1 | 30 | | |
+| 9 | Giáo dục thể chất 2 | 862102 | 1 | 30 | | 862101 |
+| 10 | Giáo dục thể chất 3 | 862103 | 1 | 30 | | 862102 |
+| 11 | Giáo dục quốc phòng và an ninh 1 | 862306 | 2 | 30 | | |
+| 12 | Giáo dục quốc phòng và an ninh 2 | 862307 | 2 | 30 | | 862306 |
+| 13 | Giáo dục quốc phòng và an ninh 3 | 862308 | 3 | 85 | | 862307 |
+| 14 | Giáo dục quốc phòng và an ninh 4 | 862309 | 1 | 20 | | 862308 |
+| 16 | Xác suất thống kê A | 841001 | 3 | 45 | 1.00 | |
+| 17 | Giải tích | 841302 | 4 | 60 | 1.00 | |
+| 18 | Đại số | 841301 | 4 | 60 | 1.00 | |
+| 19 | Cơ sở lập trình | 841020 | 3 | 60 | 0.75 | |
+| 20 | Kiến trúc máy tính | 841021 | 3 | 60 | 0.75 | |
+| 21 | Toán rời rạc | 841309 | 3 | 45 | 1.00 | |
+| 22 | Kỹ thuật lập trình | 841040 | 3 | 60 | 0.75 | 841020 |
+| 23 | Hệ điều hành | 841022 | 3 | 60 | 0.75 | |
+| 24 | Mạng máy tính | 841104 | 4 | 75 | 0.50 | |
+
+Phần bắt buộc: 44 tín chỉ
+
+| 25 | Cơ sở dữ liệu | 841109 | 4 | 75 | 0.50 | |
+| 27 | Lý thuyết đồ thị | 841310 | 3 | 45 | 1.00 | 841108 |
+| 30 | Phát triển ứng dụng web 1 | 841304 | 3 | 60 | 0.75 | |
+| 33 | Các hệ quản trị cơ sở dữ liệu | 841065 | 3 | 60 | 0.75 | 841109 |
+
+| TT | Tên học phần | Mã số HP | Số tín chỉ | Tổng số tiết | Tỷ lệ điểm bộ phận | Học phần học trước |
+|---|---|---|---|---|---|---|
+| 36 | Phát triển ứng dụng web 2 | 841046 | 3 | 60 | 0.75 | 841304 |
+
+Phần tự chọn (chọn tối thiểu 25 tín chỉ)
+
+| 37 | Kỹ năng nghề nghiệp công nghệ thông tin | 841315 | 3 | 45 | 1.00 | 841040 |
+| 38 | Kiểm thử phần mềm | 841050 | 3 | 60 | 0.75 | 841047 |
+| 39 | Phát triển ứng dụng trên thiết bị di động | 841114 | 3 | 60 | 0.75 | 841044 |
+| 40 | Thiết kế giao diện | 841051 | 3 | 60 | 0.75 | |
+| 41 | Công nghệ phần mềm nâng cao | Mã mới | 3 | 60 | 0.75 | 841047 |
+| 42 | Quản lý dự án phần mềm | 841062 | 3 | 60 | 0.75 | 841047 |
+| 43 | Thương mại điện tử & ứng dụng | 841051 | 3 | 60 | 0.75 | 841046 |
+| 44 | Lập trình game | Mã mới | 3 | 60 | 0.75 | 841110 |
+| 45 | Phát triển phần mềm mã nguồn mở | 841113 | 3 | 60 | 0.75 | 841047 |
+| 46 | Hệ thống thông tin doanh nghiệp | 841068 | 3 | 60 | 0.75 | 841047 |
+| 47 | Cơ sở dữ liệu phân tán | 841121 | 3 | 60 | 0.75 | 841109 |
+| 48 | Lập trình mạng | 841307 | 3 | 60 | 0.75 | 841104 |
+| 49 | Phát triển ứng dụng internet of things | 841320 | 3 | 60 | 0.75 | 841040 |
+| 50 | Điện toán đám mây | 841323 | 3 | 60 | 0.75 | 841022 |
+| 51 | Phát triển phần mềm cho hệ thống nhúng | Mã mới | 3 | 60 | 0.75 | 841107 |
+| 52 | Phân tích yêu cầu phần mềm | Mã mới | 3 | 60 | 0.75 | 841047 |
+| 53 | Thiết kế mẫu hướng đối tượng | Mã mới | 3 | 60 | 0.75 | 841111 |
+| 54 | Kiến trúc phần mềm | Mã mới | 3 | 60 | 0.75 | 841047 |
+| 55 | Công nghệ Java cho ứng dụng phân tán | Mã mới | 3 | 60 | 0.75 | 841107 |
+
+Các học phần thay thế khóa luận tốt nghiệp (>=10TC)
+
+| 58 | Khai phá dữ liệu | 841308 | 3 | 45 | 1.00 | 841110 |
+| 59 | Các công nghệ lập trình hiện đại | 841072 | 3 | 45 | 1.00 | 841047 |
+| 60 | Seminar CNPM | 841073 | 4 | 60 | 1.00 | 841047 |
+| 61 | Phát triển ứng dụng cho thiết bị di động nâng cao | Mã mới | 3 | 45 | 1.00 | 841114 |
+| 62 | Hệ quản trị CSDL nâng cao | Mã mới | 3 | 45 | 1.00 | 841065 |
+| 63 | Máy học | 841322 | 4 | 60 | 1.00 | 841110 |
+
+Ghi chú: Tổng cộng số tín chỉ tối thiểu phải tích lũy là 136 (trên tổng số 178 tín chỉ) và chưa tính số tín chỉ các môn GDTC, GDQP và an ninh.
+
+HIỆU TRƯỞNG
+PGS.TS Phạm Hoàng Quân
+
+Trưởng Phòng Đào tạo
+PGS.TS. Mỵ Giang Sơn
+
+Khoa Công nghệ thông tin
+TS. Phan Tấn Quốc
+
+ỦY BAN NHÂN DÂN TP HỒ CHÍ MINH
+TRƯỜNG ĐẠI HỌC SÀI GÒN
+
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+
+Thành phố Hồ Chí Minh, ngày  tháng  năm 2018
+
+KẾ HOẠCH GIẢNG DẠY NGÀNH KỸ THUẬT PHẦN MỀM
+
+Trình độ đào tạo: Đại học
+Ngành đào tạo: Kỹ thuật phần mềm (cấp bằng Kỹ sư ngành Kỹ thuật phần mềm)
+Mã ngành: 7480103
+Hình thức đào tạo: Chính quy
+Thời gian đào tạo: 4 năm, áp dụng từ năm học 2018-2019
+
+| TT | Tên học phần | Mã số HP | Số tín chỉ | Học kỳ |
+|---|---|---|---|---|
+| | | | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| 2 | Tư tưởng Hồ Chí Minh | 861002 | 2 | | | X | | | | | |
+| 3 | Đường lối cách mạng của ĐCSVN | 861003 | 3 | | | | X | | | | |
+| 4 | Tiếng Anh 1 | 866101 | 2 | X | | | | | | | |
+| 5 | Tiếng Anh 2 | 866102 | 2 | | X | | | | | | |
+| 6 | Tiếng Anh 3 | 866103 | 3 | | | X | | | | | |
+| 7 | Pháp luật đại cương | 865006 | 2 | | X | | | | | | |
+| 8 | Giáo dục thể chất 1 | 862101 | 1 | X | | | | | | | |
+| 9 | Giáo dục thể chất 2 | 862102 | 1 | | X | | | | | | |
+| 10 | Giáo dục thể chất 3 | 862103 | 1 | | | X | | | | | |
+| 11 | Giáo dục quốc phòng và an ninh 1 | 862306 | 2 | X | | | | | | | |
+| 12 | Giáo dục quốc phòng và an ninh 2 | 862307 | 2 | X | | | | | | | |
+| 13 | Giáo dục quốc phòng và an ninh 3 | 862308 | 3 | X | | | | | | | |
+| 14 | Giáo dục quốc phòng và an ninh 4 | 862309 | 1 | X | | | | | | | |
+| 16 | Xác suất thống kê A | 841001 | 3 | X | | | | | | | |
+| 17 | Giải tích | 841302 | 4 | X | | | | | | | |
+| 18 | Đại số | 841301 | 4 | X | | | | | | | |
+| 19 | Cơ sở lập trình | 841020 | 3 | X | | | | | | | |
+| 20 | Kiến trúc máy tính | 841021 | 3 | | X | | | | | | |
+| 21 | Toán rời rạc | 841309 | 3 | | X | | | | | | |
+| 22 | Kỹ thuật lập trình | 841040 | 3 | | X | | | | | | |
+| 23 | Hệ điều hành | 841022 | 3 | | | X | | | | | |
+| 24 | Mạng máy tính | 841104 | 4 | | | X | | | | | |
+
+Phần bắt buộc: 44 tín chỉ
+
+| 25 | Cơ sở dữ liệu | 841109 | 4 | | | X | | | | | |
+| 26 | Cấu trúc dữ liệu và giải thuật | 841108 | 4 | | | X | | | | | |
+| 27 | Lý thuyết đồ thị | 841310 | 3 | | | | X | | | | |
+| 28 | Cơ sở trí tuệ nhân tạo | 841110 | 4 | | | | X | | | | |
+| 29 | Lập trình hướng đối tượng | 841044 | 4 | | | | X | | | | |
+| 30 | Phát triển ứng dụng web 1 | 841304 | 3 | | | | X | | | | |
+| 31 | Công nghệ phần mềm | 841047 | 4 | | | | | X | | | |
+
+| 32 | Phân tích thiết kế hệ thống thông tin | 841048 | 4 | | | | | X | | | |
+| 33 | Các hệ quản trị cơ sở dữ liệu | 841065 | 3 | | | | | X | | | |
+| 34 | Lập trình Java | 841107 | 4 | | | | | X | | | |
+| 35 | Phân tích thiết kế hướng đối tượng | 841111 | 4 | | | | | | X | | |
+| 36 | Phát triển ứng dụng web 2 | 841046 | 3 | | | | | | X | | |
+
+Phần tự chọn (chọn tối thiểu 25 tín chỉ)
+
+| 37 | Kỹ năng nghề nghiệp công nghệ thông tin | 841315 | 3 | | | | | | | X | |
+| 38 | Kiểm thử phần mềm | 841050 | 3 | | | | | | | X | |
+| 39 | Phát triển ứng dụng trên thiết bị di động | 841114 | 3 | | | | | | | X | |
+| 40 | Thiết kế giao diện | 841051 | 3 | | | | | | | X | |
+| 41 | Công nghệ phần mềm nâng cao | Mã mới | 3 | | | | | | | X | |
+| 42 | Quản lý dự án phần mềm | 841062 | 3 | | | | | | | X | |
+| 43 | Thương mại điện tử & ứng dụng | 841051 | 3 | | | | | | | X | |
+| 44 | Lập trình game | Mã mới | 3 | | | | | | | X | |
+| 45 | Phát triển phần mềm mã nguồn mở | 841113 | 3 | | | | | | | X | |
+| 46 | Hệ thống thông tin doanh nghiệp | 841068 | 3 | | | | | | | X | |
+| 47 | Cơ sở dữ liệu phân tán | 841121 | 3 | | | | | | | X | |
+| 48 | Lập trình mạng | 841307 | 3 | | | | | | | X | |
+| 49 | Phát triển ứng dụng internet of things | 841320 | 3 | | | | | | | X | |
+| 50 | Điện toán đám mây | 841323 | 3 | | | | | | | X | |
+| 51 | Phát triển phần mềm cho hệ thống nhúng | Mã mới | 3 | | | | | | | X | |
+| 52 | Phân tích yêu cầu phần mềm | Mã mới | 3 | | | | | | | X | |
+| 53 | Thiết kế mẫu hướng đối tượng | Mã mới | 3 | | | | | | | X | |
+| 54 | Kiến trúc phần mềm | Mã mới | 3 | | | | | | | X | |
+| 55 | Công nghệ Java cho ứng dụng phân tán | Mã mới | 3 | | | | | | | X | |
+
+Các học phần thay thế khóa luận tốt nghiệp (>=10TC)
+
+| 58 | Khai phá dữ liệu | 841308 | 3 | | | | | | | | X |
+| 59 | Các công nghệ lập trình hiện đại | 841072 | 3 | | | | | | | | X |
+| 60 | Seminar CNPM | 841073 | 4 | | | | | | | | X |
+| 61 | Phát triển ứng dụng cho thiết bị di động nâng cao | Mã mới | 3 | | | | | | | | X |
+| 62 | Hệ quản trị CSDL nâng cao | Mã mới | 3 | | | | | | | | X |
+| 63 | Máy học | 841322 | 4 | | | | | | | | X |
+
+HIỆU TRƯỞNG
+PGS.TS Phạm Hoàng Quân
+
+Trưởng Phòng Đào tạo
+PGS.TS. Mỵ Giang Sơn
+
+Khoa Công nghệ thông tin
+TS. Phan Tấn Quốc

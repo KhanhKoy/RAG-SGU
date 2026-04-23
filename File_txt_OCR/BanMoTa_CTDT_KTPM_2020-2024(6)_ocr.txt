@@ -1,0 +1,78 @@
+Chuong 1. Co ban ya thiét ké tone téc Neudj — may " 
+Chuong 2 Phuong Phap thiét Ké 81a0 diép lay "8UOi ding lim Tung tam Churong 3, Quy trink thiét ké 8140 diép Chuong 4. Lap rinh diéy khién Ziao dién °2, 841434 Thitong mg} Wen tit & ting dung (4) Cung cap kién thire yé thuong Mai dién py hién dai, 8i0p sinh Vien c6 thé dura ra Dhting £1aij Phap ya trién Khai nhting img dung thuong Mai dién yy CO ban cho cac danh NEghiép vira va nho, 
+| 63, 841479 Kién wij, Phéin méy (4) Hoc phan Nay gitip cho Sinh vién hiéu rg tam 14an trong cig Kién trie Phan mén, Va qui trinh Kién try Phan map, Sinh vién duoc CUung cap C4 kién thie Vé Cho kién thize 
+| Phan tgp. Message Oriente JavaER, Service-Oriented 
+Sinh Vien c6 thé ding c4o kién 
+, thite 3 hog d€ thiét Ké Va thurc hign ung dung cu thé 
+F 64 541463 Phat ign Ling dung én thi éy bi dy a0ng 1ang cao (4) Hoc phan nay cung Cap cao Kién thir Vé lap Tinh nang °40 cho thié; bi dj d6ng, ya 4ch sty dung neon 18 14p trinp CAD cao VaO Vig tién kha Cac du fn Ten thié bi dj : Ong. 
+| 
+45
+
+| 65, 841442, Mang da phwong tién va di ding (4) | 
+| Mén hoc nay cung cap kién thitc co ban vé truyén théng da phuong tién trong | 
+| : mang c6 day va khéng day; cc img dung, giao thitc va tiéu chuan lién quan dit liéu da 
+| phuong tién. | | 
+| 66, 841479, Kién tric phan mém (4) | 
+| | Hoc phan nay gitip cho sinh vién hiéu r6 tam quan trong cua kién tric phan mém 
+| va qui trinh kién tric phan mém. Sinh vién duoc cung cap c4c kién thirc vé cc kién thitc 
+: phan tan: Message Oriented, JavaEE, Service-Oriented. Sinh vién cé thé diing cdc kién 
+! thirc di hoc dé thiét ké va thurc hién img dung cu thé. 
+: 67, 841477, Lap trinh Game (4) 
+Noi dung hoc phan nay cung cap nén tang cia thiét ké va phat trién phan mém 
+game, bao gém ly thuyét game, quy trinh san xuat game cfing nhu cdc ky thuat phat trién 
+game ngay nay. 
+| 68, 841417, Mj thudt img dung trong CNTT (2) 
+|) Trinh bay cdc kién thitc, cdc hoat déng sdng tao my thuat duoc dua vao tmg dung 
+| : trong céng nghé théng tin chang han ding trong thiét ké website, thiét ké giao dién, .thiét 
+| ké dé hoa. 
+| 69, 841468, Chuyén dé J2EE (4) 
+, Hoc phan giéi thiéu cdc kién thie co ban thanh phan cia J2EE, lap trinh web véi 
+| servlet va JSP, Kién tric MVC v6i Struts, Spring. Sinh vién c6 thé ding cdc kién thitc da 
+: hoc dé cé thé phan tich, thiét ké mot hé théng J2EE hoan chinh. 
+70, 841320, Cong nghé Internet of Things (3) 
+Trinh bay céc b6 giao thitc mang IoTs hién dai nhw IEEE 802.15.4 
+| WPAN/ZigBee, IEEE 802.15.1/Bluetooth, RF4CE/RFID, 6LoWPAN, ulP/ulPv6,...M6n 
+hoc ciing trinh bay cac kién trtic mang hi€n dai khéc duoc str dung trong viéc phat trién 
+. ha tang mang, topo mang JoTs hién dai bao gom Star, Tree, Clustering, Bus, Ring, Chain, 
+| Sweep, Tributaries-Delta, Mesh, Grid. Thong qua m6n hoc, sinh vién nhén duoc nhting 
+nén tang can thiét dé c6 thé phat trién cdc tmg dung va giai ph4p JoTs théng minh nhim 
+phuc vu tét hon, tién nghi hon cuéc séng cia con ngudi (Ambient- Assisted Living). 
+| 71, 841113, Phat trién phan mém ma nguén mé (3) 
+|| Phan mém nguén mé hién dang duoc sit dung rong rai va 14 m6t phan quan trong 
+|| trong linh vie phan mém. 
+| Mé6n Phat trién phan mém nguén mé cung c4p cho sinh vién kién thitc vé phan 
+7 16 |
+
+mém ngudn mé, cdc loai gidy phép ngudn mé, c4ch phat trién mot dy 4n nguén mé, cing 
+nhu cdch khai thac va déng gép vao mét cong déng mém nguén mé. kién thirc vé céc m6 
+hinh kinh doanh phan mém ngu6én mé, trong dé cé su két hop gitta phan mém nguén mé 
+va phan mém déc quyén dé tao ra m6i truéng kinh doanh higu qua va khuyén khich su 
+déng gop cia céng dong. 
+Hoc phan gém c4c chuong sau: 
+Chuong 1.Gidi thiéu 
+Chuong 2.Quyén sé hitu tri tué va van dé cap phép 
+Chuong 3.Phat trién phan mém sir dung ma nguén mé 
+Chuong 4.Phat trién phan mém nguén mé véi CVS 
+72, 841323, Dién todn dam may (3) 
+Hoc phan trinh bay céc khéi niém co ban cita dién todn d4m may nhu: khdi niém, 
+mé hinh trién khai, m6 hinh dich vu, dac trung cia cAc dich vu dién toan dam may, ao 
+héa va cc théch thirc déi voi dién todn dam .may; Nguyén ly hoat déng cia ao hoa; 
+nguyén ly xi ly phan tan, minh hoa trén mot trong sé cong nghé nén tang dém mAay. Sinh 
+vién c6 kha nang phan tich va tu vAn cho doanh nghiép m6 hinh dich vu dién toan dam 
+may phi hop voi théng tin doanh nghiép va ky nang quan ly dam may qua phan mém m6 
+: phéng, str dung cdc dich vu dién to4n dam may cua cac nha cung cap, lap trinh trén nén 
+tang xir ly phan tan. 
+| 73, 841431, Quan lf du én phan mém (4) 
+Cung cp cdc kién thirc vé quan tri du an phan mém cho sinh vién, cdch str dung 
+céc céng cu phan mém trong quan tri dir 4n, cdc nguyén tac quan ly dy 4n co ban xay 
+| dimg ké hoach, uéc luong chi phi va tai nguyén, x4y dung va quan ly doi ngi, quan hé 
+khach hang va phan b6 tai nguyén. Ngoai ra, hoc phan nay tang cudng céc ky nang 
+teamwork, communication va viét report; str dung cdc céng cu phan mém phuc vu cho 
+| viéc lén ké hoach, theo dai va quan tri céng viéc. , 
+74, 841467, Céng nghé .NET (A) 
+Hoc phan nay trinh bay c4c kién tric, nén tang vé céng nghé .Net, cdc k¥ nang va 
+phuong phap lap trinh huong déi trong trong .Net. Ung dung tich hop viéc sir dung cong ‘ 
+nghé (C#) va hé quan tri CSDL trong viéc xay dung mdt he théng quan ly. Ngoai ra hoc | 
+phan cdn cung cp cho sinh vién cdc huéng tiép cn chuyén sau trong xy dung cdc img 
+dung bang cong nghé .Net. 
+75, 841470, Twong tac nguoi may (4) 

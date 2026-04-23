@@ -1,0 +1,52 @@
+Kết quả học tập mong đợi của chương trình (Program learning outcomes) (PLOs)
+Sau khi hoàn tất chương trình, sinh viên có thể:
+
+PLO 1: Áp dụng kiến thức toán, khoa học, kỹ thuật, công nghệ, chính trị, luật pháp, xã hội vào giải quyết các vấn đề phức tạp của ngành công nghệ thông tin.
+Program Performance Criteria (PPC)
+1.1 Mô hình hóa các tình huống, lựa chọn đúng dựa vào toán học và thực hiện chính xác các phương pháp tính toán để giải quyết tình huống.
+1.2 Ứng dụng các mô hình toán học trong giải quyết các vấn đề phức tạp của ngành CNTT.
+1.3 Vận dụng hợp lý các kiến thức khoa học tự nhiên vào việc giải quyết các vấn đề phức tạp của ngành CNTT.
+1.4 Ứng dụng các kỹ thuật, công nghệ tiên tiến để giải quyết các vấn đề phức tạp của ngành CNTT.
+1.5 Áp dụng các kiến thức chính trị, luật pháp, xã hội vào giải quyết các vấn đề phức tạp của ngành công nghệ thông tin.
+
+PLO 2: Phân tích các yêu cầu của người sử dụng, các tác động của các yếu tố kinh tế, chính trị, xã hội, môi trường đối với hệ thống CNTT để phục vụ cho việc tạo ra các hệ thống CNTT (computer-based systems) đáp ứng các yêu cầu này.
+2.1 Khảo sát sơ bộ bao gồm phân tích mục đích (objectives) của người sử dụng và phạm vi sử dụng (scope), đề xuất các giải pháp khác nhau, phân tích chi phí và lợi ích của các giải pháp, phân tích các ảnh hưởng của các yếu tố chính trị, xã hội, môi trường đối với các giải pháp, lập kế hoạch sơ bộ và đưa ra các khuyến nghị (recommendations).
+2.2 Thực hiện phân tích hệ thống (system analysis) bao gồm xác định yêu cầu của người sử dụng, đánh giá hệ thống hiện hữu, đề xuất hệ thống mới, xác định các chức năng và mô tả sự vận hành của hệ thống được đề xuất.
+
+PLO 3: Thiết kế hệ thống thông tin, hệ thống phần mềm thông minh đáp ứng các yêu cầu đề ra bằng cách vận dụng các khái niệm, lý thuyết và mô hình, kỹ thuật hiện đại và các cách tiếp cận (approaches) thích hợp.
+3.1 Thực hiện thiết kế hệ thống (system design) bao gồm mô tả chi tiết các tính năng và sự vận hành (operations) của hệ thống bằng giao diện màn hình (screen layouts), sơ đồ công nghệ (process flow diagram), mã giả (pseudocode) và tài liệu khác.
+3.2 Lập trình phần mềm (development) dựa trên việc áp dụng kiến thức về lập trình, các kỹ thuật xử lý trí tuệ nhân tạo và xây dựng hệ thống theo quy trình.
+3.3 Tích hợp và kiểm thử phần mềm để đánh giá mức độ đáp ứng với các tiêu chuẩn chất lượng và các yêu cầu của người sử dụng đối với phần mềm.
+
+PLO 4: Vận dụng tư duy phản biện, tư duy sáng tạo và kỹ năng giải quyết vấn đề một cách hiệu quả trong các bối cảnh của ngành CNTT.
+4.1 Thể hiện khả năng phản biện trong phân tích và đánh giá văn bản và giao tiếp bằng lời nói.
+4.2 Thể hiện khả năng phản biện trong phân tích và đánh giá thông tin, lập luận khoa học.
+4.3 Thể hiện khả năng giải quyết vấn đề bao gồm nhận biết vấn đề, nhận biết khi nào và bằng cách nào thu thập thông tin, đánh giá và lựa chọn thông tin cần thiết và phương án tối ưu cho việc giải quyết vấn đề.
+4.4 Thể hiện ý tưởng khác biệt, sáng tạo khi giải quyết vấn đề.
+
+PLO 5: Giao tiếp hiệu quả bằng lời nói, văn bản, đa phương tiện với các bên liên quan trong môi trường kỹ thuật và xã hội; đạt chuẩn tiếng Anh theo qui định của Bộ GD&ĐT.
+5.1 Lắng nghe một cách tôn trọng và thấu hiểu (Listen respectfully and comprehend appreciatively).
+5.2 Sử dụng ngôn ngữ phù hợp với bối cảnh: giao tiếp học thuật và giao tiếp xã hội.
+5.3 Thấu hiểu sự quan trọng của các yếu tố giao tiếp: các cảm giác, cảm xúc và giá trị (feelings, emotions, values).
+5.4 Ứng xử phù hợp với các bên liên quan trong môi trường đa dạng, tôn trọng sự khác biệt đa văn hóa.
+5.5 Sử dụng tiếng Anh đạt tối thiểu trình độ B1 trở lên (hoặc các chứng chỉ khác tương đương).
+
+PLO 6: Phối hợp một cách hiệu quả với nhóm làm việc cả trong vai trò là một thành viên hay nhà lãnh đạo nhóm, cùng nhau tạo ra môi trường hợp tác và hòa nhập, lập và triển khai kế hoạch làm việc đáp ứng các mục tiêu.
+6.1 Thể hiện kỹ năng lập kế hoạch và quản lý thời gian trong quá trình làm việc nhóm.
+6.2 Xây dựng và phát triển quan hệ nội bộ bao gồm thiết lập sự nối kết, giải quyết mâu thuẫn và quan hệ với bên ngoài trong quá trình làm việc của nhóm.
+6.3 Đánh giá kết quả làm việc của cá nhân và nhóm và cải tiến liên tục.
+
+PLO 7: Vận hành hệ thống công nghệ thông tin một cách an toàn và hiệu quả dựa trên việc thu thập, phân tích, đánh giá, lý giải thông tin một cách có hệ thống và sự hiểu biết về các điển hình tốt và các tiêu chuẩn quốc tế.
+7.1 Triển khai thiết lập, lắp đặt, vận hành hệ thống máy tính và mạng.
+7.2 Bảo trì hệ thống.
+7.3 Nâng cấp hệ thống/chuyển sang hệ thống mới.
+
+PLO 8: Thể hiện sự tôn trọng các chuẩn mực đạo đức nghề nghiệp và chứng tỏ sự hiểu biết về trách nhiệm xã hội của người kỹ sư công nghệ thông tin.
+8.1 Trình bày và thực hiện theo các quy định về đạo đức nghề nghiệp.
+8.2 Trình bày rõ ràng và đầy đủ, tuân thủ kỷ luật lao động.
+8.3 Thể hiện sự quan tâm đến các tác động của các giải pháp CNTT trong bối cảnh toàn cầu, kinh tế, môi trường và xã hội.
+
+PLO 9: Nhận biết nhu cầu và thể hiện sự sẵn sàng cũng như khả năng học tập suốt đời trong bối cảnh thay đổi nhanh chóng của công nghệ.
+9.1 Xác định đúng các hạn chế của bản thân đối với kiến thức, năng lực cần có của người kỹ sư CNTT và nhận biết các xu hướng hiện đại trong nghề nghiệp.
+9.2 Nhận biết các cơ hội học tập, bồi dưỡng kiến thức và năng lực.
+9.3 Chủ động nghiên cứu, cập nhật công nghệ mới để nâng cao năng lực.

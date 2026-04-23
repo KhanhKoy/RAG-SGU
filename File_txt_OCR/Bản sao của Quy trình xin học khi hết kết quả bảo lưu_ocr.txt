@@ -1,0 +1,14 @@
+Qui trinh xin vao hoc lai khi hét thoi gian bao Iwu két qua hoc tap 
+Buc 1: Truc 2 tuan khi hét thoi gian bao lwu két qua hoc tap sinh vién 
+tai mau do’n va dién thong tin, nop do’n nay tai Van phong Khoa 
+dé khoa ki xac nhan. 
+Buéec 2: Sau khi Khoa da ky xac nhan sinh vién ndp vé phong Céng tac 
+Sinh vién. 
+Buc 3: Sau khi nhan don, Phong Céng tac sinh vién xem xét, giai quyét 
+don trong thoi gian 05 ngay ké tle ngay nhan don. 
+Buoéc 4: Phong Céng tac sinh vién sé théng bao két qua giadi quyét don 
+cho Khoa va sinh vién. 
+Buc 5: Sinh vién nhan Quyét dinh vao hoc lai tai phOng Céng tac sinh 
+vien. 
+Buc 6: Sinh vién duoc Phong Cong tac sinh vién huéng dan tht tuc dé 
+dang ky mon hoc.

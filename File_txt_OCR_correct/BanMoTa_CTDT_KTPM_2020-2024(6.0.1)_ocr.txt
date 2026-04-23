@@ -1,0 +1,61 @@
+47
+
+| , 
+| Học phần sẽ tập trung trang bị cho sinh viên kiến thức-kỹ năng liên quan đến thiết | 
+| : kế giao diện và tương tác giữa người dùng và các hệ thống máy tính. Giúp sinh viên có 
+| thể ứng dụng các nguyên tắc và công cụ HCI vào việc tạo lập nhanh prototype phần mềm 
+! | và phát triển giao diện người dùng một cách tối ưu nhất, lấy người dùng làm trung tâm 
+| (user-centered design). Cung cấp các khái niệm cơ bản về HCI và giao diện người dùng, 
+| | các thiết kế, đánh giá và các công nghệ liên quan đến giao diện người dùng. 
+| 76, 841411, Quản trị mạng (4) 
+| | Học phần được giảng dạy cho sinh viên chuyên ngành mạng máy tính. 
+| Môn học cung cấp cho sinh viên kiến thức và kỹ năng về quản lý mạng máy tính 
+i} bao gồm kiến thức về mô hình quản lý trên domain, cũng như kiến thức và kỹ năng về 
+| các công cụ và ứng dụng quản lý mạng thường gặp. Sinh viên sẽ được làm quen và thực 
+| hành sử dụng một số công cụ quản lý mạng máy tính sử dụng hệ điều hành mạng thông 
+| dụng như Windows và Linux. Trang bị cho sinh viên những kiến thức và kỹ năng chuyên 
+về thiết kế, cài đặt và quản trị hệ thống mạng để đáp ứng với nhu cầu ứng dụng của 
+| doanh nghiệp, trường học, tổ chức. 
+| 77, 841410, An ninh mạng máy tính (4) 
+| Học phần cung cấp cho các sinh viên những kiến thức từ cơ bản đến nâng cao về 
+\| an ninh hệ thống mạng máy tính như: các phương pháp mã hóa, các mối nguy hiểm có 
+| thể xảy ra đối với mạng máy tính, các kỹ thuật tấn công và phòng chống, ... 
+3 78, 841120, An toàn và bảo mật dữ liệu trong HTTT (3) 
+\ Cung cấp những kiến thức cơ bản về an toàn và bảo mật dữ liệu hệ thống thông 
+, tin, giúp sinh viên có thể tiếp cận và đưa ra những giải pháp về bảo mật dữ liệu cho hệ 
+| thống thông tin doanh nghiệp. 7 
+: 79, 841412, Nguyên lý và phương pháp lập trình (4) 
+| Nội dung môn học bao gồm các kiến thức về nguyên lý các ngôn ngữ lập trình, 
+| các phương pháp và kỹ thuật lập trình (đệ qui, chiến lược tham lam, chia để trị, qui hoạch 
+! động, quay lui), các mô thức lập trình (lập trình thủ tục, lập trình hướng đối tượng, lập 
+| , trình hàm, lập trình logic). 
+80, 841068, Hệ thống thông tin doanh nghiệp (3) 
+| Sau khi hoàn tất môn học thành công, sinh viên sẽ: Hiểu được doanh nghiệp cần 
+| quản lý thông tin nào, mức độ hài lòng của một doanh nghiệp đối với hệ thống thông tin. 
+i Biết cách phát triển và triển khai khớp với yêu cầu của doanh nghiệp một cách tối đa. Cụ 
+\k thể là: Sinh viên biết cách làm thế nào phát triển một hệ thống thông tin thỏa mãn người 
+: 48 
+[
+
+3 , se oe . 7 “ ae. ~ ee Me _ 
+dùng cuối(end‘users)-của doanh nghiệp. - oS 
+81, 841434, Thương mại điện tử & ứng. dụng (4) 
+‘Cung cấp kiến. thức về thương mại điện tử hiện đại, giúp sinh viên có thể.đưa ra. 
+những giải pháp và triển.khai những ứng dụng thương mại điện tử cơ bản cho các doanh. 
+nghiệp'vừa và nhỏ | | 
+82, 841407, Các hệ.quản trị cơ'sở dữ. liệu (4) 
+Học phần bao gồm_6 chương trình bày các kiến thức về vai trò và-chức-năng của 
+hệ quản trị CSDL, các khái niệm. về: giao: tác: và.xử lý’ giao tác trong, CSDL; học phần. 
+còn cung cấp:cho sinh-các kiến thức và-kỹ năng khôi phục dữ liệu, đảm bảo an ninh trong 
+CSDL và:các ưu khuyết điểm của các hình thức lưu trữ dữ liệu, 
+Bên.cạnh, đó,; học: phần còn ‘cung, cấp. cho: sinh, viên kiến. thức, tư duy trong việc 
+chọn lựa các phương pháp giải quyết các bài toán liên quan đến.CSDL. 
+TRƯỞNG PHÒNG ĐÀO TẠO: TRƯỞNG KHOA/ NGÀNH. ao 
+7 ‘TS. Nguyễn Thanh Tân PGS.TS Tiến Thế Bỉ 
+| - .._. .DUYỆT 
+EE. ĐẠI HỌC: 7" © 
+\e\ SÀI GÒN IGS 
+PGS.TS Phạm Hoàng Quân 
+i] 
+RY 
+| : ẢO:

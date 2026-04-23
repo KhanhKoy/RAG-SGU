@@ -1,0 +1,806 @@
+ỦY BAN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH
+TRƯỜNG ĐẠI HỌC SÀI GÒN
+KHOA CÔNG NGHỆ THÔNG TIN
+
+CHƯƠNG TRÌNH ĐÀO TẠO
+NGÀNH: CÔNG NGHỆ THÔNG TIN
+MÃ NGÀNH: 7480201
+THÀNH PHỐ HỒ CHÍ MINH, 08/2020
+
+MỤC LỤC
+1. Giới thiệu chương trình đào tạo (CTĐT) ngành Công nghệ thông tin .......
+2. Thông tin chung về CTĐT ngành Công nghệ thông tin ............................ 3
+3. Triết lý giáo dục của Trường Đại học Sài Gòn........................................
+4. Tầm nhìn và sứ mạng của Khoa Công nghệ thông tin.............................. 4
+5. Mục tiêu của CTĐT (POs) ngành Công nghệ thông tin ..........................
+6. Chuẩn đầu ra của CTĐT (PLOs) ngành Công nghệ thông tin...................
+7. Cơ hội việc làm và học tập nâng cao trình độ sau tốt nghiệp ngành CNTT...............9
+8. Tiêu chí tuyển sinh, quá trình đào tạo và điều kiện tốt nghiệp của ngành CNTT.....10
+9. Chiến lược và phương pháp dạy học của CTĐT ngành Công nghệ thông tin........... 10
+10. Phương pháp, công cụ và tiêu chí đánh giá của CTĐT ngành CNTT........... 13
+11. Hệ thống tính điểm.............................................................................. 21
+12. Cấu trúc của chương trình dạy học ngành Công nghệ thông tin..................... 22
+13. Danh sách học phần trong chương trình dạy học ngành Công nghệ thông tin........23
+14. Ma trận đáp ứng giữa các học phần và chuẩn đầu ra của CTĐT ngành CNTT.......27
+15. Kế hoạch dạy học ngành Công nghệ thông tin....................................... 34
+16. Mô tả các học phần.............................................................................. 35
+
+4. Giới thiệu chương trình đào tạo (CTĐT) ngành Công nghệ thông tin
+Chương trình đào tạo kỹ sư Công nghệ thông tin (CNTT) đào tạo hệ chính quy ở trình độ đại học được thiết kế lần đầu vào năm 2018. Chương trình được cập nhật hàng năm ở cấp môn học và được chỉnh sửa theo định kỳ 4 năm một lần. Chương trình hiện đang được áp dụng là phiên bản theo chu kỳ 2020-2024, được giảng dạy trong 4.5 năm bao gồm 150 tín chỉ.
+
+Bảng 1. Thông tin chung về CTĐT ngành Công nghệ thông tin
+Quyết định ban hành: Quyết định số 1493/QĐ-ĐHSG ngày 20 tháng 08 năm 2020 của Hiệu trưởng Trường Đại học Sài Gòn.
+
+3. Triết lý giáo dục của Trường Đại học Sài Gòn
+A. Rèn đức
+Việc rèn đạo đức cho thế hệ trẻ, trong đó có người học được đào tạo tại trường Đại học Sài Gòn, là vấn đề mà Nhà trường luôn quan tâm, giúp bản thân người học nhận ra giá trị đích thực của cuộc sống. Rèn đức — được hiểu là luôn có khát vọng hành động vì lợi ích của mọi người. Rèn luyện đức với cái tâm trong sáng, với lòng nhiệt thành kết hợp và chỉ dẫn bởi cái tài, bởi năng lực thông tuệ.
+
+B. Luyện tài
+Trong thời đại ngày nay, sự nghiệp công nghiệp hóa đất nước đòi hỏi những con người, những thế hệ trẻ phát huy tài năng trên tất cả các lĩnh vực, trở thành những con người có tri thức và phẩm chất đạo đức cao đẹp. Do vậy, việc luyện tài thông qua việc học trên lớp, học từ môi trường xung quanh và tự học phải luôn được đẩy mạnh và khơi dậy tinh thần hăng say miệt mài học tập với động cơ học tập, làm việc trước và sau khi tốt nghiệp.
+
+C. Vững bước
+Đó là sự phát triển bền vững có thể đáp ứng được nhu cầu của các bên liên quan không những ở thời điểm hiện tại mà còn trong tương lai, gắn với nghề nghiệp và đáp ứng nhu cầu xã hội. Phát triển bền vững liên quan đến sứ mạng và tầm nhìn của Nhà trường trong việc đào tạo người học có năng lực, phẩm chất cần thiết trong quá trình học tập, làm việc trước và sau khi tốt nghiệp.
+
+D. Hội nhập
+Giáo dục người học có khả năng tiếp nhận kiến thức mới, tinh hoa văn hóa trên thế giới nhằm thúc đẩy sự phát triển, tiến bộ quốc gia. Sinh viên trường Đại học Sài Gòn phải được đào tạo theo xu hướng hội nhập quốc tế là khả năng học tập và làm việc theo xu thế của lực lượng lao động hiện nay và được đánh giá theo tiêu chuẩn của quốc tế.
+
+Triết lý giáo dục trên đây của Trường Đại học Sài Gòn được chuyển tải cụ thể vào CTĐT ngành Công nghệ thông tin thể hiện ở Bảng 2.
+
+Bảng 2. Triết lý giáo dục của Trường Đại học Sài Gòn được chuyển tải cụ thể
+| Triết lý giáo dục của Trường Đại học Sài Gòn | CTĐT ngành Công nghệ thông tin |
+|---|---|
+| Rèn đức | Kiến thức Quốc phòng - An ninh |
+| Luyện tài | Kiến thức giáo dục đại cương khác |
+| Vững bước | Kiến thức cơ sở ngành |
+| Hội nhập | Kiến thức chuyên ngành |
+
+4. Tầm nhìn và sứ mạng của Khoa Công nghệ thông tin
+Đến năm 2025, Khoa Công nghệ thông tin trở thành đơn vị nghiên cứu và đào tạo nguồn nhân lực ngành Công nghệ thông tin đạt chuẩn chất lượng cao; đến năm 2035 là đơn vị đào tạo ngành Công nghệ thông tin tiên tiến. Có uy tín trên địa bàn TP.HCM và ngang tầm với các đơn vị đào tạo hàng đầu trong và ngoài nước, phục vụ sự nghiệp công nghiệp hóa, hiện đại hóa đất nước và hội nhập quốc tế.
+
+5. Mục tiêu của CTĐT (POs) ngành Công nghệ thông tin
+Mục tiêu đào tạo chung
+Đào tạo nguồn nhân lực chất lượng cao có khả năng ứng dụng công nghệ thông tin để giải quyết các vấn đề thực tiễn.
+
+Mục tiêu đào tạo cụ thể
+Chương trình đào tạo Kỹ sư Công nghệ thông tin (CNTT) sẽ trang bị cho người học các mục tiêu cụ thể (viết tắt là PO) như sau:
+PO1. Thực hiện công việc của một kỹ sư CNTT một cách chuyên nghiệp và đạo đức.
+PO2. Áp dụng kiến thức nền tảng và chuyên sâu để giải quyết các bài toán kỹ thuật.
+PO3. Thiết kế, phát triển và quản trị các hệ thống CNTT.
+PO4. Giao tiếp hiệu quả, làm việc nhóm và có tư duy học tập suốt đời.
+
+6. Chuẩn đầu ra của CTĐT (PLOs) ngành Công nghệ thông tin
+Trên cơ sở yêu cầu tối thiểu về kiến thức mà người học phải đạt được sau khi tốt nghiệp, chương trình kỹ sư CNTT cụ thể hóa các kiến thức thành các chuẩn đầu ra CTĐT (Programme Learning Outcomes - gọi tắt là "PLOs") chia ra thành 3 phần: Kiến thức chung, Kỹ năng nghề nghiệp, và Thái độ.
+
+1.1 Mô hình hóa các nghiệp vụ, lựa chọn đúng dựa vào logic để tin học hóa các nghiệp vụ.
+1.2 Áp dụng chính xác các Platform và Framework cho từng dự án phần mềm cụ thể.
+1.3 Vận dụng hợp lý các kiến thức Khoa học tự nhiên vào việc giải quyết các bài toán và vận hành của hệ thống được tin học hóa.
+
+3.1 Thực hiện thiết kế hệ thống bao gồm mô tả chi tiết các tính năng và sự vận hành.
+3.2 Thuật toán Trí tuệ nhân tạo và xây dựng hệ thống theo quy trình.
+3.3 Tích hợp và kiểm thử phần mềm để đánh giá mức độ đáp ứng với các tiêu chuẩn chất lượng.
+
+PLO 4: Vận dụng tư duy phản biện, tư duy sáng tạo và kỹ năng giải quyết vấn đề một cách hiệu quả trong các bối cảnh của ngành CNTT.
+4.1 Thể hiện khả năng phản biện trong phân tích và đánh giá văn bản và giao tiếp.
+4.4 Thể hiện ý tưởng khác biệt, sáng tạo khi giải quyết vấn đề.
+
+PLO 5: Giao tiếp hiệu quả bằng lời nói, văn bản, đa phương tiện với các bên liên quan.
+Sinh viên tốt nghiệp có thể:
+5.2 Sử dụng ngôn ngữ phù hợp với bối cảnh: giao tiếp học thuật và giao tiếp xã hội.
+5.4 Ứng xử phù hợp với các bên liên quan trong môi trường đa dạng, tôn trọng sự khác biệt đa văn hóa.
+
+PLO 6: Phối hợp một cách hiệu quả với nhóm làm việc cả trong vai trò là một thành viên.
+6.1 Thể hiện kỹ năng lập kế hoạch và quản lý thời gian trong quá trình làm việc.
+
+PLO 7: Vận hành hệ thống công nghệ thông tin một cách an toàn và hiệu quả.
+Sinh viên tốt nghiệp có thể:
+7.1 Triển khai thiết lập, lắp đặt, vận hành hệ thống máy tính và mạng.
+7.3 Nâng cấp hệ thống/chuyển sang hệ thống mới.
+
+8.2 Trình bày rõ ràng và đầy đủ, tuân thủ kỷ luật lao động, an toàn toàn cầu, kinh tế, môi trường và xã hội.
+
+PLO 9: Nhận biết nhu cầu và thể hiện sự sẵn sàng cũng như khả năng học tập suốt đời trong bối cảnh thay đổi nhanh chóng của công nghệ.
+Sinh viên tốt nghiệp có thể:
+9.1 Xác định đúng các hạn chế của bản thân đối với kiến thức, năng lực cần có của người kỹ sư CNTT và nhận biết các xu hướng hiện đại trong nghề nghiệp.
+9.2 Nhận biết các cơ hội học tập, bồi dưỡng kiến thức và năng lực.
+9.3 Chủ động nghiên cứu, cập nhật công nghệ mới để nâng cao năng lực.
+
+Quan hệ giữa chuẩn đầu ra (PLOs) với mục tiêu (POs) của CTĐT ngành Công nghệ thông tin thể hiện ở Bảng 3.
+
+Bảng 3. Quan hệ giữa chuẩn đầu ra với mục tiêu của CTĐT ngành Công nghệ thông tin.
+| Chuẩn đầu ra | Mục tiêu của CTĐT (POs) |
+|---|---|
+| của CTĐT (PLOs)| PO1 | PO2 | PO3 | PO4 |
+
+7. Cơ hội việc làm và học tập nâng cao trình độ sau tốt nghiệp ngành Công nghệ thông tin
+7.1. Cơ hội việc làm sau tốt nghiệp
+- Lập trình viên, kiểm thử viên, quản trị cơ sở dữ liệu, quản trị mạng, nhân viên tin học, quản trị website các công ty đơn vị như ngân hàng, công ty chứng khoán, công ty truyền thông, bưu điện, trường học,...
+- Tư vấn viên, cung cấp giải pháp thiết kế bảo mật, xây dựng bảo mật, dịch vụ an toàn dữ liệu ở các công ty tư vấn giải pháp kỹ thuật cao trong CNTT.
+- Tham gia vào các công đoạn của việc phát triển phần mềm ở các công ty phần mềm.
+
+7.2. Cơ hội học tập, nâng cao trình độ sau tốt nghiệp
+- Có khả năng tự nghiên cứu và cập nhật công nghệ mới về lĩnh vực công nghệ thông tin để nâng cao trình độ và đáp ứng yêu cầu công việc thực tiễn.
+- Có đủ kiến thức để tiếp tục học tiếp lên trình độ thạc sĩ hoặc tiến sĩ ở các ngành: Công nghệ thông tin, Khoa học máy tính, Hệ thống thông tin...
+- Có khả năng học tiếp các ngành liên quan như: Điện tử - Viễn thông, Quản trị hệ thống thông tin, Quản trị kinh doanh...
+
+8. Tiêu chí tuyển sinh, quá trình đào tạo và điều kiện tốt nghiệp của ngành Công nghệ thông tin
+8.1 Tiêu chí tuyển sinh
+Tiêu chí tuyển sinh của ngành Công nghệ thông tin theo các quy định hiện hành về công tác tuyển sinh của Bộ Giáo dục và Đào tạo và của Trường Đại học Sài Gòn.
+
+8.2. Quá trình đào tạo
+CTĐT ngành CNTT được cấu trúc theo hệ thống tín chỉ, thực hiện tuân theo Luật Giáo dục đại học, các quy định hiện hành của Bộ Giáo dục và Đào tạo và của Trường Đại học Sài Gòn; thời gian đào tạo trong 4.5 năm, mỗi năm học gồm 02 học kỳ chính và 01 học kỳ phụ (được tính gộp vào học kỳ chính kề trước).
+
+8.3 Điều kiện tốt nghiệp
+Người học được công nhận tốt nghiệp nếu đáp ứng các điều kiện dưới đây:
+- Tích lũy đủ số tín chỉ tối thiểu, số học phần của chương trình đào tạo và đạt điểm trung bình chung tích lũy từ 2,00 trở lên.
+- Có các chứng chỉ về Giáo dục thể chất, Giáo dục quốc phòng và An ninh, đạt chuẩn đầu ra về ngoại ngữ theo quy định của Trường Đại học Sài Gòn.
+
+9. Chiến lược và phương pháp dạy học của CTĐT ngành Công nghệ thông tin
+CTĐT ngành CNTT sử dụng các chiến lược và phương pháp dạy học dưới đây:
+9.1. Dạy học trực tiếp
+Đây là chiến lược dạy học cho phép thông tin được truyền tải đến người học một cách trực tiếp, giảng viên trình bày và người học lắng nghe, thường được áp dụng ở các lớp học truyền thống và có hiệu quả khi muốn truyền đạt những thông tin cơ bản hay giải thích một kỹ năng mới. Áp dụng cho chiến lược dạy học này trong chương trình đào tạo ngành CNTT thường dùng các phương pháp như Giải thích cụ thể (Explicit Teaching), Thuyết giảng (Lecture) và Tham luận (Guest Lecture).
+1. Giải thích cụ thể: giảng viên hướng dẫn, giải thích chi tiết cụ thể các nội dung liên quan đến bài học, giúp người học đạt được mục tiêu học tập về kiến thức và kỹ năng.
+3. Tham luận: nhà quản lý hoặc chuyên gia đến từ cơ quan, doanh nghiệp bên ngoài.
+
+9.2. Dạy học gián tiếp
+Đây là chiến lược dạy học theo quan điểm lấy người học làm trung tâm, giảng viên đóng vai trò là người nêu vấn đề, hướng dẫn người học tự tìm hiểu kiến thức, kỹ năng để giải quyết vấn đề. Áp dụng cho chiến lược dạy học này trong chương trình đào tạo ngành CNTT thường dùng các phương pháp như Câu hỏi gợi mở (Inquiry), Giải quyết vấn đề (Problem Solving), Học theo tình huống (Case Study).
+4. Câu hỏi gợi mở: giảng viên sử dụng các câu hỏi gợi mở vấn đề, hướng dẫn người học...
+5. Giải quyết vấn đề: người học tiếp nhận và đạt được kiến thức, kỹ năng theo yêu cầu của môn học.
+6. Học theo tình huống: giảng viên nêu trường hợp có thách thức đang xảy ra trong thực tiễn, làm việc trên thực tế rồi quan sát, cảm nhận và thấu hiểu. Áp dụng cho chiến lược dạy học này, thường có các phương pháp như Mô hình (Models), Thực tập, thực tế (Field Trip), Thí nghiệm (Experiment) và Nhóm nghiên cứu giảng dạy (Teaching Research Team).
+7. Mô hình: người học quan sát, tìm hiểu quá trình tự mình xây dựng hay tự thiết kế mô hình theo yêu cầu của giảng viên nhằm tiếp nhận nội dung, kiến thức và kỹ năng của môn học.
+10. Nhóm nghiên cứu - giảng dạy: người học được tham gia vào các dự án của nhóm nghiên cứu - giảng dạy của giảng viên nhằm hình thành các năng lực nghiên cứu sáng tạo, tạo điều kiện chuyển tiếp lên bậc học cao hơn.
+
+9.4 Dạy học tương tác
+Áp dụng cho chiến lược dạy học này trong chương trình đào tạo ngành CNTT thường dùng các phương pháp như Tranh luận (Debate), Thảo luận (Discussions), Học nhóm (Pear Learning).
+11. Tranh luận: giảng viên nêu vấn đề của bài học, người học tranh luận với nhau; qua đó hình thành các kỹ năng như tư duy phản biện, thương lượng và đưa ra quyết định hay kỹ năng nói trước đám đông.
+12. Thảo luận: người học được chia thành các nhóm để bàn luận, trao đổi, bổ sung và thống nhất quan điểm với nhau về vấn đề được giảng viên đặt ra; khác với tranh luận, trong thảo luận, người học có cùng quan điểm và mục tiêu chung thường tìm cách bổ sung để hoàn thiện quan điểm, giải pháp của mình.
+13. Học nhóm: người học được tổ chức thành nhóm nhỏ để cùng nhau giải quyết các vấn đề của bài học và trình bày kết quả hoạt động của nhóm thông qua báo cáo hay thuyết trình với sự đánh giá, góp ý, bổ sung của các nhóm khác và giảng viên.
+
+9.5 Tự học
+Đây là chiến lược mà người học tiến hành hoạt động học tập của mình với rất ít hoặc không có sự hướng dẫn của giảng viên, nhưng qua đó họ tự định hướng việc học theo kinh nghiệm của bản thân, có quyền tự chủ và tự điều khiển hoạt động học của mình thông qua các bài tập hay vấn đề mà giảng viên đã gợi ý, hướng dẫn khi ở lớp. Áp dụng cho chiến lược này trong CTĐT CNTT thường dùng phương pháp Bài tập ở nhà (Work Assigment)
+14. Bài tập ở nhà: người học được giảng viên giao thực hiện và hoàn thành nhiệm vụ làm việc ở nhà, qua đó hình thành năng lực và phương pháp tự học, tiếp nhận kiến thức và kỹ năng.
+
+Các chiến lược và phương pháp dạy học trên đây giúp người học đạt chuẩn đầu ra của CTĐT ngành CNTT thể hiện ở Bảng 4.
+Bảng 4. Quan hệ giữa chiến lược và phương pháp dạy học với chuẩn đầu ra (PLOs) của CTĐT ngành CNTT.
+| Chiến lược và phương pháp dạy học | Chuẩn đầu ra của CTĐT (PLOs) |
+|---|---|
+| | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| Dạy học trực tiếp |
+| 1. Giải thích cụ thể | X | X | X | X |
+| 2. Thuyết giảng | X | X | X | X | X | X |
+| Dạy học gián tiếp |
+| 4. Câu hỏi gợi mở | X | X | X | X | X |
+| 5. Giải quyết vấn đề | X | X | X | X | X | X | X |
+| 6. Học theo tình huống | X | X | X | X |
+| Dạy học trải nghiệm |
+| 7. Mô hình | X | X | X | X | X |
+| 8. Thực tập, thực tế | X | X | X | X | X | X | X | X |
+| 9. Thí nghiệm | X | X | X | X |
+| 10. Nhóm nghiên cứu giảng dạy | X | X | X | X | X | X |
+| Dạy học tương tác |
+| 11. Tranh luận | X | X | X | X |
+| 12. Thảo luận | X | X | X | X | X |
+| 13. Học nhóm | X | X | X | X | X |
+| Tự học |
+| 14. Bài tập ở nhà | X | X | X | X |
+
+10. Phương pháp, công cụ và tiêu chí đánh giá của CTĐT ngành Công nghệ thông tin
+10.1. Các phương pháp đánh giá
+Đánh giá kết quả học tập là quá trình ghi chép, lưu giữ và cung cấp thông tin về sự tiến bộ của người học trong quá trình dạy học, theo nguyên tắc rõ ràng, chính xác, khách quan, có tính phân hóa, thường xuyên và định kỳ.
+
+Chính sách và tiêu chí đánh giá được Khoa Công nghệ thông tin thiết kế và công bố từ đầu mỗi khóa học. Thông tin về đánh giá được cung cấp và chia sẻ kịp thời cho các bên liên quan gồm người dạy, người học, phụ huynh và nhà quản lý; từ đó kịp thời có những điều chỉnh về hoạt động dạy học, đảm bảo định hướng và đạt được mục tiêu dạy học.
+
+Khoa Công nghệ thông tin đã xây dựng và áp dụng nhiều phương pháp đánh giá khác nhau. Tùy thuộc vào chiến lược, phương pháp dạy học và yêu cầu đáp ứng chuẩn đầu ra của từng môn học để lựa chọn các phương pháp đánh giá phù hợp, đảm bảo cung cấp đầy đủ thông tin để đánh giá mức độ tiến bộ của người học cũng như mức độ hiệu quả đạt được của tiến trình dạy học.
+Các phương pháp đánh giá được sử dụng trong CTĐT ngành CNTT được chia thành 2 nhóm chính: Đánh giá tiến trình (On-going/ Formative Assessment) và Đánh giá tổng kết/ định kỳ (Summative Assessment).
+
+10.1.1. Đánh giá theo tiến trình
+Đánh giá theo tiến trình nhằm cung cấp kịp thời các thông tin phản hồi của người học và giảng viên trong quá trình dạy học. Các phương pháp đánh giá cụ thể của nhóm này gồm: Đánh giá chuyên cần (Attendance Check), Đánh giá bài tập (Work Assigment) và Đánh giá thuyết trình (Oral Presentation).
+1. Đánh giá chuyên cần
+Ngoài thời gian tự học, sự tham gia thường xuyên cùng những đóng góp của người học trong khóa học cũng phản ánh thái độ học tập của họ đối với học phần. Đánh giá chuyên cần được thực hiện theo Rubric 1 hoặc Rubric 2 tùy thuộc vào học phần lý thuyết hay đồ án.
+2. Đánh giá bài tập
+Người học được yêu cầu thực hiện một số bài tập liên quan đến bài học trong hoặc sau giờ học trên lớp. Các bài tập được thực hiện bởi cá nhân hoặc nhóm và được đánh giá theo các tiêu chí trong Rubric 3.
+3. Đánh giá thuyết trình
+Ở một số học phần trong CTĐT ngành CNTT, người học được yêu cầu làm việc theo nhóm để giải quyết một số vấn đề hay tình huống liên quan đến bài học và trình bày kết quả làm việc của nhóm mình trước các nhóm khác. Hoạt động này giúp người học vừa tiếp nhận kiến thức chuyên môn vừa phát triển các kỹ năng như kỹ năng giao tiếp, thương lượng, làm việc nhóm. Để đánh giá mức độ đạt được các kỹ năng này của người học cần sử dụng các tiêu chí đánh giá trong Rubric 4.
+
+10.1.2. Đánh giá tổng kết/định kỳ
+Đánh giá tổng kết/định kỳ nhằm đưa ra những kết luận, xếp hạng về mức độ đạt được của người học vào cuối mỗi chương trình học, đánh giá giữa kỳ học và đánh giá cuối kỳ học. Các phương pháp đánh giá cụ thể của nhóm này gồm: Kiểm tra viết (Written Exam), Kiểm tra trắc nghiệm (Multiple choice Exam), Bảo vệ và thi vấn đáp (Oral Exam), Đánh giá báo cáo (Written Report), Đánh giá thuyết trình (Oral Presentation), Đánh giá làm việc nhóm (Teamwork Assesment)
+
+4. Đánh giá kiểm tra viết
+Người học được yêu cầu trả lời một số câu hỏi, làm bài tập hay trình bày ý kiến cá nhân về những vấn đề liên quan đến yêu cầu của chuẩn đầu ra về kiến thức của học phần và được đánh giá theo thang điểm 10 với đáp án đã được thiết kế. Số lượng câu hỏi cho bài kiểm tra viết cũng tùy thuộc vào yêu cầu về nội dung kiến thức của học phần.
+5. Đánh giá kiểm tra trắc nghiệm
+Người học được yêu cầu lựa chọn câu trả lời đúng cho câu hỏi liên quan dựa trên các phương án đã được thiết kế và in sẵn trong đề kiểm tra. Số lượng câu hỏi và các phương án trả lời trong đề kiểm tra cũng tùy thuộc vào yêu cầu và nội dung kiến thức của học phần.
+6. Đánh giá bảo vệ và thi vấn đáp
+Người học được đánh giá thông qua phỏng vấn, hỏi đáp trực tiếp về những vấn đề chủ yếu liên quan đến mục tiêu kiến thức và kỹ năng của học phần. Các tiêu chí đánh giá cụ thể cho phương pháp đánh giá này được thể hiện trong Rubric 5.
+7. Đánh giá báo cáo
+Người học được đánh giá thông qua sản phẩm là báo cáo của họ, bao gồm nội dung và cách thức trình bày, bản vẽ/ hình ảnh trong báo cáo. Tiêu chí đánh giá cụ thể cho phương pháp này theo Rubric 6.
+8. Đánh giá thuyết trình
+Giống hoàn toàn với đánh giá thuyết trình trong nhóm đánh giá theo tiến trình. Đánh giá thuyết trình cũng được thực hiện định kỳ (giữa kỳ, cuối kỳ, cuối khóa) và tiêu chí đánh giá cũng theo Rubric 4.
+9. Đánh giá làm việc nhóm
+Đây là phương pháp được áp dụng khi triển khai hoạt động dạy học theo nhóm và chủ yếu dùng để đánh giá kỹ năng làm việc nhóm của người học. Tiêu chí đánh giá cụ thể cho phương pháp này theo Rubric 7.
+
+Quan hệ giữa các phương pháp đánh giá với chuẩn đầu ra của CTĐT ngành CNTT thể hiện ở Bảng 5.
+
+Bảng 5. Quan hệ giữa các phương pháp đánh giá với chuẩn đầu ra (PLOs) của CTĐT ngành CNTT
+| Phương pháp đánh giá | Chuẩn đầu ra của CTĐT (PLOs) |
+|---|---|
+| Đánh giá tiến trình |
+| 1. Đánh giá chuyên cần | X | X | X |
+| 2. Đánh giá bài tập | X | X | X | X | X | X |
+| 3. Đánh giá thuyết trình | X | X | X | X | X | X | X | X | X |
+| Đánh giá tổng kết/định kỳ |
+| 4. Đánh giá kiểm tra viết | X | X | X | X | X |
+| 5. Đánh giá kiểm tra trắc nghiệm | X | X |
+| 6. Đánh giá bảo vệ và thi vấn đáp | X | X | X | X | X | X | X |
+| 7. Đánh giá báo cáo | X | X | X | X | X | X | X | X | X |
+| 8. Đánh giá thuyết trình | X | X | X | X | X | X | X | X | X |
+| 9. Đánh giá làm việc nhóm | X | X | X | X | X | X | X |
+
+10.2. Công cụ, tiêu chí đánh giá (Rubrics)
+Căn cứ vào các phương pháp đánh giá trên, Khoa Công nghệ thông tin đã xây dựng bộ công cụ và tiêu chí đánh giá (Rubrics) dưới đây của CTĐT ngành CNTT.
+10.2.1. Đánh giá chuyên cần
+Rubric 1: Chuyên cần
+| Mức độ đạt chuẩn quy định | Tiêu chí đánh giá (trọng số) |
+|---|---|
+| | Dự học trên lớp (50%) | Đóng góp tại lớp (50%) |
+| Mức A (8.5 - 10) | Dự học trên lớp rất đầy đủ: 90 - 100(%) | Tham gia tích cực các hoạt động trên lớp, các đóng góp liên quan đến bài học rất hiệu quả. |
+| Mức B (7.0 - 8.4) | Dự học trên lớp đầy đủ: 75 - <90(%) | Tham gia đầy đủ các hoạt động trên lớp, các đóng góp liên quan đến bài học là hiệu quả. |
+| Mức C (5.5 - 6.9) | Dự học trên lớp khá đầy đủ: 55 - <75(%) | Tham gia khá đầy đủ các hoạt động trên lớp, một số đóng góp liên quan đến bài học có hiệu quả. |
+| Mức D (4.0 - 5.4) | Dự học trên lớp chưa đầy đủ: 40 - <55(%) | Có tham gia các hoạt động trên lớp, một số ít đóng góp liên quan đến bài học có hiệu quả. |
+| Mức F (0.0 - 3.9) | Dự học trên lớp quá ít: <40(%) | Không tham gia các hoạt động trên lớp, không có đóng góp tại lớp. |
+
+Rubric 2: Tham gia các buổi hướng dẫn đồ án của giảng viên
+| Mức độ đạt chuẩn quy định | Tiêu chí đánh giá (trọng số) |
+|---|---|
+| | Tổ chức nhóm (20%) | Chuyên cần (10%) | Thảo luận theo quy định (20%) | Nội dung thuyết minh (20%) | Trình bày kỹ thuật (15%) | Bản vẽ (15%) |
+| Mức A (8.5 - 10) | Nhiệm vụ của các thành viên trong nhóm rất rõ ràng, phù hợp với năng lực từng người; sự phối hợp làm việc của nhóm rất tốt | 90-100 (%) | Tích cực tham gia thảo luận nhóm, đóng góp ý kiến rất hiệu quả cho hoạt động của nhóm | Đầy đủ 100% nội dung tính toán theo quy định; trình tự tính toán hợp lý; kết quả tính toán đúng; sử dụng phần mềm tính toán hợp lý | Nội dung rất phù hợp; cấu trúc hợp lý; hình vẽ, bảng biểu, chú thích được trình bày khoa học; sử dụng phần mềm trong thuyết minh | Thể hiện đầy đủ, rất chi tiết và khoa học; sắp xếp, trình bày hợp lý, sáng tạo; có thể ứng dụng ngay vào công trình thực tế |
+| Mức B (7.0 - 8.4) | Nhiệm vụ của các thành viên trong nhóm rõ ràng, phù hợp với năng lực từng người; sự phối hợp làm việc của nhóm tốt | 75-<90 (%) | Thường xuyên tham gia thảo luận nhóm, đóng góp ý kiến có hiệu quả cho hoạt động của nhóm | Đầy đủ 100% nội dung tính toán theo quy định; trình tự tính toán hợp lý; kết quả tính toán đúng; có sử dụng phần mềm tính toán nhưng chưa thật hợp lý | Nội dung phù hợp; cấu trúc thuyết minh rõ ràng; ghi chú, giải thích, hình vẽ, bảng biểu đầy đủ, ít sai sót | Thể hiện đầy đủ; kích thước rõ ràng; nội dung thể hiện đúng theo yêu cầu; sắp xếp, trình bày bản vẽ hợp lý; ghi chú rõ ràng, chi tiết |
+| Mức C (5.5 - 6.9) | Mỗi thành viên trong nhóm có nhiệm vụ riêng nhưng chưa rõ ràng, chưa thật phù hợp với khả năng của mỗi người; sự phối hợp làm việc chưa thật sự tốt | 55-<75 (%) | Có tham gia thảo luận theo tiến độ nhóm; một số ý kiến đóng góp có hiệu quả cho hoạt động của nhóm | Nội dung tính toán đầy đủ theo quy định; trình tự tính toán hợp lý; một số kết quả tính toán có sai sót, nhầm lẫn | Nội dung trình bày trong thuyết minh phù hợp; tuy nhiên còn một số lỗi chính tả, một số nhầm lẫn về kích thước, ghi chú, giải thích các thông số, bảng biểu | Thể hiện đầy đủ các hình ảnh theo yêu cầu song sắp xếp chưa phù hợp, còn một số lỗi nhỏ về trình bày; nội dung bản vẽ đúng yêu cầu, ghi chú đầy đủ |
+| Mức D (4.0 - 5.4) | Trách nhiệm và việc làm của mỗi thành viên trong nhóm không rõ ràng; không phù hợp với khả năng của mỗi người; chưa có sự phối hợp làm việc giữa các thành viên | 40-<55 (%) | Hiếm khi tham gia thảo luận nhóm; ít (<50%) ý kiến đóng góp trong số thành viên nhóm | Nội dung tính toán không đầy đủ (<50%); kết quả tính toán có nhiều sai sót, nhầm lẫn; trình tự các bước tính toán không hợp lý | Trình bày thuyết minh lộn xộn, không đúng trình tự, hình vẽ, bảng biểu; ký hiệu được sử dụng trong thuyết minh không phù hợp yêu cầu, có nhiều sai sót; ghi chú không phù hợp | Thể hiện không đầy đủ, không rõ ràng, thiếu kích thước; cấu tạo chi tiết các bộ phận, nội dung trên hình vẽ đúng yêu cầu song |
+| Mức F (0.0 - 3.9) | Nhóm bị phá vỡ; các thành viên không được phân công nhiệm vụ; không có sự liên kết, phối hợp nhóm | <40(%) | Không tham gia và không thực hiện thảo luận nhóm | Không có nội dung tính toán hoặc thực hiện quá nhiều sai sót | Không có thuyết minh hoặc thuyết minh sơ sài và có quá nhiều sai sót nội dung | Không có bản vẽ hoặc bản vẽ sơ sài; hình ảnh không đúng theo yêu cầu |
+
+10.2.2. Đánh giá bài tập
+Rubric 3: Đánh giá bài tập
+| Mức độ đạt chuẩn quy định | Tiêu chí đánh giá (trọng số) |
+|---|---|
+| | Nộp bài tập (20%) | Trình bày bài tập (30%) | Nội dung bài tập (50%) |
+| Mức A (8.5 - 10) | Nộp bài đầy đủ (100%); đúng thời gian quy định | Trình bày đẹp, đầy đủ, đúng quy cách, logic chặt chẽ; hình vẽ, bảng biểu rõ ràng, khoa học; ghi chú, giải thích chi tiết và rõ ràng, hoàn toàn hợp lý | Nội dung bài tập chính xác, đầy đủ, đúng theo yêu cầu; tính toán logic, cụ thể, hợp lý |
+| Mức B (7.0 - 8.4) | Nộp bài đầy đủ (100%); hầu hết đúng thời gian quy định | Trình bày đẹp, đầy đủ, đúng quy cách; hình vẽ, bảng biểu sử dụng rõ ràng, phù hợp; ghi chú, giải thích đầy đủ | Nội dung bài tập đầy đủ, hợp lý, đúng theo yêu cầu; tính toán đúng, rõ ràng |
+| Mức C (5.5 - 6.9) | Nộp bài đầy đủ (100%); một số nộp trễ thời gian quy định | Trình bày đúng quy cách; hình vẽ, bảng biểu sử dụng phù hợp; còn một số lỗi nhỏ về trình bày (chính tả, ghi chú, kích cỡ) | Nội dung bài tập đầy đủ, đúng với yêu cầu nhiệm vụ, nhưng chưa thật hợp lý; còn một số sai sót trong tính toán |
+| Mức D (4.0 - 5.4) | Nộp bài tập khá đầy đủ (70%); nhiều bài nộp trễ thời gian quy định | Trình bày lộn xộn, không đúng quy cách; hình vẽ, bảng biểu sử dụng không phù hợp và thiếu | Nội dung bài tập còn thiếu khá nhiều; một số không đúng theo yêu cầu và tính toán chưa thật chính xác |
+| Mức F (0.0 - 3.9) | Không nộp bài | Không có bài tập | Không có bài tập |
+
+10.2.3. Đánh giá thuyết trình
+Rubric 4: Đánh giá thuyết trình
+| Mức độ đạt chuẩn quy định | Tiêu chí đánh giá (trọng số) |
+|---|---|
+| | Nội dung báo cáo (50%) | Trình bày slide (25%) | Thuyết trình (25%) |
+| Mức A (8.5 - 10) | Hoàn toàn phù hợp với yêu cầu; sử dụng thuật ngữ đơn giản, dễ hiểu; hình ảnh minh họa đẹp, rõ ràng, phong phú; có sử dụng video và giải thích cụ thể kiến thức trên video | Slide trình bày có bố cục 3 phần (giới thiệu, phần chính, kết luận) rõ ràng, hợp logic; thuật ngữ được sử dụng đơn giản, dễ hiểu; thể hiện được sự thuần thục trong trình bày và sử dụng ngôn ngữ | Phần trình bày rất súc tích, có bố cục rõ ràng; âm giọng rõ ràng, lưu loát, cuốn hút và tương tác tốt với người nghe; người nghe có thể hiểu và bắt kịp tất cả nội dung được trình bày; thời gian trình bày đúng quy định |
+| Mức B (7.0 - 8.4) | Phù hợp với yêu cầu; sử dụng thuật ngữ đơn giản, dễ hiểu; hình ảnh minh họa đẹp, rõ ràng, phong phú; có sử dụng video | Slide trình bày có bố cục 3 phần rõ ràng, hợp logic; thể hiện được sự thuần thục trong trình bày | Phần trình bày khá súc tích; sử dụng từ đơn giản, dễ hiểu; âm giọng rõ ràng, lưu loát; tương tác tốt với người nghe; người nghe có thể hiểu nội dung trình bày; thời gian trình bày đúng quy định |
+| Mức C (5.5 - 6.9) | Phù hợp với yêu cầu; sử dụng thuật ngữ đơn giản, dễ hiểu; hình ảnh minh họa đẹp, rõ ràng | Slide trình bày có bố cục 3 phần rõ ràng, hợp logic | Phần trình bày theo bố cục rõ ràng; âm giọng vừa phải, dễ nghe; đôi lúc tương tác và lôi cuốn người nghe; phần lớn người nghe có thể hiểu nội dung trình bày; thời gian trình bày đúng quy định |
+| Mức D (4.0 - 5.4) | Phù hợp cơ bản với yêu cầu; hình ảnh minh họa và giải thích chưa rõ ràng | Slide trình bày có bố cục 3 phần; nội dung từ và hình ảnh tương đối rõ ràng | Phần trình bày đầy đủ; âm lượng thích hợp; sử dụng từ còn phức tạp; giọng thấp, một số từ không rõ; chưa có tương tác; thời gian trình bày chưa đúng quy định |
+| Mức F (0.0 - 3.9) | Không có nội dung hoặc nội dung không phù hợp với yêu cầu | Slide trình bày quá sơ sài, không đủ số lượng theo quy định | Phần trình bày không logic; sử dụng từ không đúng, âm giọng thấp, không rõ; người nghe không hiểu; vượt quá thời gian quy định |
+
+10.2.4. Đánh giá kiểm tra viết: Thang điểm 10; theo đáp án đã được thiết kế.
+10.2.5. Đánh giá kiểm tra trắc nghiệm: Thang điểm 10; theo đáp án đã được thiết kế.
+10.2.6. Đánh giá bảo vệ và thi vấn đáp
+Rubric 5: Đánh giá bảo vệ và thi vấn đáp
+| Mức độ đạt chuẩn quy định | Tiêu chí đánh giá (trọng số) |
+|---|---|
+| | Thái độ trả lời và bảo vệ (20%) | Nội dung trả lời và bảo vệ (80%) |
+| Mức A (8.5 - 10) | Giao tiếp và trả lời rất tự tin; âm giọng rõ ràng, lưu loát, cuốn hút; tương tác tốt với người nghe | Đầy đủ, súc tích, rõ ràng và chính xác; liên quan trực tiếp đến câu hỏi hay yêu cầu bảo vệ; lập luận, phân tích rất thuyết phục |
+| Mức B (7.0 - 8.4) | Giao tiếp và trả lời tự tin; âm giọng rõ ràng, lưu loát; tương tác khá tốt với người nghe | Đầy đủ, ngắn gọn, rõ ràng; liên quan đến câu hỏi hay yêu cầu bảo vệ; lập luận, phân tích khá thuyết phục |
+| Mức C (5.5 - 6.9) | Giao tiếp và trả lời tương đối tự tin; âm giọng vừa phải, dễ nghe; có chủ động tương tác với người nghe | Khá đầy đủ, đúng trọng tâm nhưng có phần chưa ngắn gọn; liên quan đến câu hỏi hay yêu cầu bảo vệ; lập luận, phân tích có phần không thuyết phục |
+| Mức D (4.0 - 5.4) | Giao tiếp và trả lời có phần thiếu tự tin; âm giọng thấp, hơi khó nghe; chưa chủ động tương tác với người nghe | Chưa đầy đủ, thiếu trọng tâm, dài dòng; ít liên quan đến câu hỏi hay yêu cầu bảo vệ; lập luận, phân tích không thuyết phục |
+| Mức F (0.0 - 3.9) | Giao tiếp và trả lời khá thô lỗ; thiếu hợp tác và không tôn trọng người nghe; âm giọng khó nghe và dùng từ không phù hợp | Hoàn toàn không liên quan đến câu hỏi và yêu cầu bảo vệ; lập luận, phân tích không hợp lý, phi logic |
+
+10.2.7. Đánh giá báo cáo
+Rubric 6: Đánh giá báo cáo
+| Mức độ đạt chuẩn quy định | Tiêu chí đánh giá (trọng số) |
+|---|---|
+| | Nội dung báo cáo (60%) | Thuyết minh (20%) | Bản vẽ và hình ảnh (20%) |
+| Mức A (8.5 - 10) | Đầy đủ nội dung theo yêu cầu; tính toán chi tiết, rõ ràng, hợp lý, có logic chặt chẽ; kết quả tính toán chính xác, được phân tích, giải thích hoàn toàn thuyết phục | Có nội dung hoàn toàn phù hợp; cấu trúc logic chặt chẽ; hình ảnh, bảng biểu và các ghi chú hợp lý; sử dụng rất thành thạo máy tính khi trình bày thuyết minh | Số lượng, nội dung bản vẽ, hình ảnh đáp ứng đủ yêu cầu theo quy định; kích thước, bố cục, ghi chú trên các bản vẽ và hình ảnh rất hợp lý; thể hiện việc sử dụng thành thạo công cụ vẽ trên máy tính; có thể ứng dụng vào công trình thực tế |
+| Mức B (7.0 - 8.4) | Có nội dung khá phù hợp; cấu trúc logic khá chặt chẽ; hình ảnh, bảng biểu và các ghi chú hợp lý; sử dụng khá thành thạo máy tính khi trình bày thuyết minh | Đầy đủ nội dung theo yêu cầu; trình tự tính toán hợp lý; kết quả tính toán chính xác nhưng giải thích thiếu cụ thể, ít thuyết phục | Số lượng, nội dung bản vẽ, hình ảnh đáp ứng đủ yêu cầu theo quy định; kích thước, bố cục, ghi chú trên các bản vẽ và hình ảnh hợp lý; thể hiện việc sử dụng khá thành thạo công cụ vẽ trên máy tính; từ trình bày phù hợp |
+| Mức C (5.5 - 6.9) | Đầy đủ nội dung theo yêu cầu, nhưng có phân chia hợp lý; kết quả tính toán có chỗ chưa chính xác, giải thích không thuyết phục | Có nội dung và trình bày phù hợp; cấu trúc chưa thật chặt chẽ; hình ảnh, bảng biểu đầy đủ; còn một số lỗi về trình bày và chính tả; sử dụng được máy tính khi trình bày | Số lượng, nội dung bản vẽ, hình ảnh đáp ứng đủ yêu cầu theo quy định; kích thước, bố cục, ghi chú trên các bản vẽ và các ghi chú chưa rõ ràng; sử dụng được công cụ vẽ trên máy tính; có một số lỗi về chính tả, nét vẽ |
+| Mức D (4.0 - 5.4) | Có nội dung phù hợp nhưng trình tự trình bày không hợp lý; các bước tính toán có nhiều mâu thuẫn; giải thích với nội dung nhiều phần không hợp lý; kết quả tính toán có nhiều chỗ sai; giải thích không thuyết phục | Có nội dung phù hợp nhưng trình bày lộn xộn; hình ảnh, bảng biểu không rõ ràng, có chỗ bị thiếu; sử dụng công cụ vẽ trên máy tính còn nhiều hạn chế | Số lượng, nội dung bản vẽ, hình ảnh đáp ứng đủ yêu cầu theo quy định; kích thước, bố cục, ghi chú trên các bản vẽ không rõ ràng, có chỗ bị thiếu; sử dụng công cụ vẽ trên máy tính còn nhiều hạn chế |
+| Mức F (0.0 - 3.9) | Không có nội dung hoặc nội dung trình bày trong báo cáo không đúng yêu cầu | Không có thuyết minh hoặc thuyết minh không đáp ứng yêu cầu hay không đúng với nội dung báo cáo | Không có bản vẽ, hình ảnh hoặc bản vẽ, hình ảnh không đáp ứng yêu cầu hay không đúng với nội dung báo cáo |
+
+10.2.8. Đánh giá làm việc nhóm
+Rubric 7: Đánh giá làm việc nhóm
+| Mức độ đạt chuẩn quy định | Tiêu chí đánh giá (trọng số) |
+|---|---|
+| | Tổ chức nhóm (20%) | Chuyên cần (30%) | Thảo luận nhóm (20%) | Phối hợp nhóm (30%) |
+| Mức A (8.5 - 10) | Nhiệm vụ và công việc rõ ràng, cụ thể, phù hợp với khả năng của từng thành viên; phát huy được thế mạnh của thành viên | Luôn tham gia đầy đủ 90-100 (%) | Tích cực tham gia thảo luận nhóm; có đóng góp tích cực và hiệu quả cho các cuộc thảo luận nhóm | Luôn hợp tác, phối hợp tốt với các thành viên và với nhóm; luôn tôn trọng và chia sẻ kinh nghiệm với thành viên khác |
+| Mức B (7.0 - 8.4) | Nhiệm vụ công việc rõ ràng, phù hợp với khả năng của từng thành viên | Luôn tham gia đầy đủ 75-<90 (%) | Thường xuyên tham gia thảo luận nhóm; có đóng góp tích cực cho các cuộc thảo luận của nhóm | Có hợp tác, phối hợp với thành viên khác và với nhóm; luôn tôn trọng và chia sẻ kinh nghiệm với thành viên khác |
+| Mức C (5.5 - 6.9) | Nhiệm vụ công việc rõ ràng, nhưng có phần chưa phù hợp với khả năng của từng thành viên | Tham gia đầy đủ 55-<75 (%) | Có tham gia các cuộc thảo luận của nhóm; có đóng góp cho hoạt động của nhóm | Có hợp tác, phối hợp với thành viên khác và với nhóm; có chia sẻ kinh nghiệm với thành viên khác |
+| Mức D (4.0 - 5.4) | Nhiệm vụ công việc của mỗi thành viên không cụ thể | Tham gia đầy đủ 40-<55 (%) | Thỉnh thoảng tham gia thảo luận nhóm; ít có đóng góp cho hoạt động của nhóm | Thỉnh thoảng có hợp tác, phối hợp với thành viên khác; ít chia sẻ kinh nghiệm với thành viên khác |
+| Mức F (0.0 - 3.9) | Không có nhóm hoặc không làm việc nhóm | Không tham gia (<40%) | Không tham gia thảo luận nhóm | Không hợp tác và phối hợp nhóm |
+
+11. Hệ thống tính điểm
+Trường Đại học Sài Gòn sử dụng hệ thống tính điểm để đánh giá kết quả học tập của người học như sau:
+Thang điểm 10 được dùng để đánh giá học phần bao gồm điểm bộ phận, điểm thi kết thúc học phần, điểm học phần (được làm tròn đến một chữ số thập phân); điểm học phần bằng tổng các điểm bộ phận nhân với trọng số tương ứng.
+Thang điểm chữ dùng để xếp loại kết quả học tập của người học đối với học phần.
+Thang điểm 4 được dùng để tính điểm trung bình chung học kỳ, điểm trung bình chung tích lũy nhằm đánh giá kết quả học tập và xếp loại học tập đối với người học sau mỗi học kỳ hoặc cả khóa học.
+
+Hệ thống tính điểm của Trường Đại học Sài Gòn được thể hiện ở Bảng 6.
+Bảng 6. Hệ thống tính điểm của Trường Đại học Sài Gòn
+| Thang điểm 10 | Thang điểm chữ | Thang điểm 4 | Phân loại |
+|---|---|---|---|
+| 8.5 - 10 | A | 4 | Đạt |
+| 7.0 - 8.4 | B | 3 | Đạt |
+| 5.5 - 6.9 | C | 2 | Đạt |
+| 4.0 - 5.4 | D | 1 | Đạt |
+| <4.0 | F | 0 | Không đạt |
+
+12. Cấu trúc của chương trình dạy học ngành Công nghệ thông tin
+Chương trình dạy học của ngành CNTT được chia thành 3 khối kiến thức, trong đó các học phần bắt buộc và các học phần tự chọn ở mỗi khối được thiết kế như Bảng 7.
+Bảng 7. Các khối kiến thức và số tín chỉ trong chương trình dạy học ngành CNTT
+| Khối kiến thức | Số tín chỉ |
+|---|---|
+| Khối kiến thức giáo dục đại cương | |
+| Kiến thức Giáo dục thể chất và Giáo dục quốc phòng và an ninh (không tính vào ĐTB) | 14 |
+| Kiến thức Ngoại ngữ | 10 |
+| Kiến thức Lý luận chính trị | 11 |
+| Kiến thức giáo dục đại cương khác | 21 |
+| Khối kiến thức giáo dục chuyên nghiệp | |
+| Kiến thức cơ sở của ngành | 32 |
+| Kiến thức ngành | 23 |
+| Kiến thức chuyên ngành | 25 |
+| Số tín chỉ tối thiểu phải tích lũy (không tính số tín chỉ Giáo dục thể chất và Giáo dục quốc phòng và an ninh) | 150 |
+
+Các khối kiến thức trên đây được thiết kế nhằm đáp ứng chuẩn đầu ra của CTĐT ngành CNTT được thể hiện ở Bảng 8.
+
+Bảng 8. Ma trận đáp ứng các khối kiến thức và chuẩn đầu ra của CTĐT ngành CNTT
+| Khối kiến thức | Số tín chỉ | Tỷ lệ (%) | Chuẩn đầu ra của CTĐT (PLOs) |
+|---|---|---|---|
+| Khối kiến thức giáo dục đại cương (không tính các học phần GDTC và GDQP-AN) | 20 | 13.33 | |
+| Kiến thức Giáo dục thể chất và Giáo dục quốc phòng và an ninh | 14 | | |
+| Kiến thức Ngoại ngữ | 10 | 6.67 | |
+| Kiến thức Lý luận chính trị | 11 | 7.33 | |
+| Kiến thức giáo dục đại cương khác | 21 | 14.00 | |
+| Khối kiến thức giáo dục chuyên nghiệp | | | |
+| Kiến thức cơ sở của ngành | 32 | 21.33 | |
+| Kiến thức ngành | 23 | 15.33 | |
+| Kiến thức chuyên ngành | 25 | 16.67 | |
+
+(Sử dụng phương án a: X (đáp ứng nói chung) hoặc phương án b: H (đáp ứng cao), M (đáp ứng trung bình), L (đáp ứng thấp), để ghi vào ô được chọn)
+
+13. Danh sách học phần trong chương trình dạy học ngành Công nghệ thông tin
+Bảng 9. Danh sách học phần trong chương trình dạy học ngành CNTT
+| TT | Mã HP | Tên học phần | Số tín chỉ | Lý thuyết | Thực hành | Bài tập | Tổng số tiết | Học kỳ |
+|---|---|---|---|---|---|---|---|---|
+| I. Khối kiến thức giáo dục đại cương (không tính các học phần GDTC và GDQP-AN) | 20 | | | | | |
+| Các học phần bắt buộc | | | | | | |
+| 1 | 861301 | Triết học Mác-Lênin | 3 | 45 | 0 | 0 | 45 | 1 |
+| 2 | 861302 | Kinh tế chính trị Mác-Lênin | 2 | 30 | 0 | 0 | 30 | 2 |
+| 3 | 861303 | Chủ nghĩa xã hội khoa học | 2 | 30 | 0 | 0 | 30 | 2 |
+| 4 | 861304 | Tư tưởng Hồ Chí Minh | 2 | 30 | 0 | 0 | 30 | 3 |
+| 5 | 861305 | Lịch sử Đảng Cộng sản Việt Nam | 2 | 30 | 0 | 0 | 30 | 3 |
+| 6 | 866101 | Tiếng Anh I | 2 | 30 | 0 | 0 | 30 | 1 |
+| 7 | 866102 | Tiếng Anh II | 2 | 30 | 0 | 0 | 30 | 2 |
+| 8 | 866103 | Tiếng Anh III | 3 | 45 | 0 | 0 | 45 | 3 |
+| 9 | 865006 | Pháp luật đại cương | 2 | 30 | 0 | 0 | 30 | 2 |
+| 10 | 862101 | Giáo dục thể chất I | 1 | 0 | 30 | 0 | 30 | 1 |
+| 11 | 862406 | Giáo dục quốc phòng và an ninh I | 3 | 45 | 0 | 0 | 45 | 1 |
+| 12 | 862407 | Giáo dục quốc phòng và an ninh II | 2 | 30 | 0 | 0 | 30 | 1 |
+| 13 | 862408 | Giáo dục quốc phòng và an ninh III | 2 | 30 | 0 | 0 | 30 | 1 |
+| 14 | 862409 | Giáo dục quốc phòng và an ninh IV | 4 | 0 | 60 | 0 | 60 | 1 |
+| Các học phần tự chọn | | | | | | |
+| Chọn 2 học phần trong nhóm học phần sau: | | | | | | |
+| 15 | BOBA11 | Bóng bàn 1 | 1 | 0 | 30 | 0 | 30 | 2 |
+| 16 | BOBA12 | Bóng bàn 2 | 1 | 0 | 30 | 0 | 30 | 3 |
+| 17 | BODA11 | Bóng đá 1 | 1 | 0 | 30 | 0 | 30 | 2 |
+| 18 | BODA12 | Bóng đá 2 | 1 | 0 | 30 | 0 | 30 | 3 |
+| 19 | BOCH11 | Bóng chuyền 1 | 1 | 0 | 30 | 0 | 30 | 2 |
+| 20 | BOCH12 | Bóng chuyền 2 | 1 | 0 | 30 | 0 | 30 | 3 |
+| 21 | BORO11 | Bóng rổ 1 | 1 | 0 | 30 | 0 | 30 | 2 |
+| 22 | BORO12 | Bóng rổ 2 | 1 | 0 | 30 | 0 | 30 | 3 |
+| 23 | CALO11 | Cầu lông 1 | 1 | 0 | 30 | 0 | 30 | 2 |
+| 24 | CALO12 | Cầu lông 2 | 1 | 0 | 30 | 0 | 30 | 3 |
+| II. Khối kiến thức giáo dục chuyên nghiệp | 84 | | | | | |
+| Kiến thức cơ sở ngành | 32 | | | | | |
+| Các học phần bắt buộc | | | | | | |
+| 25 | 841405 | Xác suất thống kê | 3 | 45 | 0 | 0 | 45 | 1 |
+| 26 | 841401 | Giải tích 1 | 3 | 45 | 0 | 0 | 45 | 1 |
+| 27 | 841406 | Giải tích 2 | 3 | 45 | 0 | 0 | 45 | 2 |
+| 28 | 841402 | Đại số tuyến tính | 3 | 45 | 0 | 0 | 45 | 2 |
+| 29 | 841020 | Cơ sở lập trình | 3 | 30 | 30 | 0 | 60 | 1 |
+| 30 | 841303 | Kỹ thuật lập trình | 4 | 45 | 30 | 0 | 75 | 2 |
+| 31 | 841021 | Kiến trúc máy tính | 3 | 30 | 30 | 0 | 60 | 2 |
+| 32 | 841022 | Hệ điều hành | 3 | 30 | 30 | 0 | 60 | 3 |
+| 33 | 841403 | Cấu trúc rời rạc | 4 | 45 | 30 | 0 | 75 | 2 |
+| 34 | 841108 | Cấu trúc dữ liệu và giải thuật | 4 | 45 | 30 | 0 | 75 | 3 |
+| 35 | 841404 | Mạng máy tính | 3 | 30 | 30 | 0 | 60 | 3 |
+| 36 | 841044 | Phương pháp lập trình hướng đối tượng | 4 | 45 | 30 | 0 | 75 | 3 |
+| 37 | 841109 | Cơ sở dữ liệu | 4 | 45 | 30 | 0 | 75 | 4 |
+| 38 | 841110 | Cơ sở trí tuệ nhân tạo | 4 | 45 | 30 | 0 | 75 | 4 |
+| Kiến thức ngành | 23 | | | | | |
+| Các học phần bắt buộc | | | | | | |
+| 39 | 841310 | Lý thuyết đồ thị | 3 | 30 | 30 | 0 | 60 | 4 |
+| 40 | 841047 | Công nghệ phần mềm | 4 | 45 | 30 | 0 | 75 | 5 |
+| 41 | 841048 | Phân tích thiết kế hệ thống thông tin | 4 | 45 | 30 | 0 | 75 | 5 |
+| 42 | 841111 | Phân tích thiết kế hướng đối tượng | 4 | 45 | 30 | 0 | 75 | 6 |
+| 43 | 841070 | Thực tập tốt nghiệp | 6 | 0 | 0 | 0 | 0 | 8 |
+| Khóa luận tốt nghiệp hoặc các học phần thay thế | 10 | | | | | |
+| 44 | 841099 | Khóa luận tốt nghiệp | 10 | 0 | 0 | 0 | 0 | 8 |
+| 45 | 841073 | Seminar chuyên đề | 3 | 0 | 0 | 0 | 0 | 8 |
+| 46 | 841072 | Các công nghệ lập trình hiện đại | 3 | 30 | 20 | 0 | 50 | 8 |
+| 47 | 841476 | Đồ án chuyên ngành | 4 | 45 | 30 | 0 | 75 | 8 |
+| Các học phần tự chọn | 19 | | | | | |
+| 48 | 841407 | Các hệ quản trị cơ sở dữ liệu | 4 | 45 | 30 | 0 | 75 | 6 |
+| 49 | 841462 | Phát triển ứng dụng trên thiết bị di động | 4 | 45 | 30 | 0 | 75 | 6 |
+| 50 | 841058 | Hệ điều hành mã nguồn mở | 3 | 30 | 30 | 0 | 60 | 4 |
+| 51 | 841324 | Phương pháp nghiên cứu khoa học | 2 | 30 | 0 | 0 | 30 | 7 |
+| 52 | 841415 | Luật pháp và CNTT | 2 | 30 | 0 | 0 | 30 | 7 |
+| 53 | 841419 | Lập trình Web và ứng dụng | 4 | 45 | 30 | 0 | 75 | 5 |
+| 54 | 841420 | Lập trình trực quan | 4 | 45 | 30 | 0 | 75 | 5 |
+| 55 | 841422 | Ngôn ngữ lập trình Python | 4 | 45 | 30 | 0 | 75 | 4 |
+| 56 | 841423 | Ngôn ngữ lập trình C# | 4 | 45 | 30 | 0 | 75 | 4 |
+| 57 | 841107 | Ngôn ngữ lập trình Java | 4 | 45 | 30 | 0 | 75 | 4 |
+| 58 | 841424 | Phương pháp mô hình hóa | 3 | 45 | 0 | 0 | 45 | 6 |
+| 59 | 841428 | Nhập môn an toàn thông tin | 3 | 45 | 0 | 0 | 45 | 6 |
+
+| Kiến thức chuyên ngành | 24 | | | | | |
+| Các học phần bắt buộc | 12 | | | | | |
+| Chuyên ngành Mạng máy tính: 24/46 | | | | | | |
+| 60 | 841411 | Quản trị mạng | 4 | 45 | 30 | 0 | 75 | 6 |
+| 61 | 841409 | Mạng máy tính nâng cao | 4 | 45 | 30 | 0 | 75 | 6 |
+| 62 | 841410 | An ninh mạng máy tính | 4 | 45 | 30 | 0 | 75 | 7 |
+| Các học phần tự chọn | 12 | | | | | |
+| 63 | 841319 | An toàn mạng không dây và di động | 3 | 30 | 30 | 0 | 60 | 7 |
+| 64 | 841120 | An toàn và bảo mật dữ liệu trong HTTT | 3 | 45 | 0 | 0 | 45 | 7 |
+| 65 | 841412 | Nguyên lý và phương pháp lập trình | 4 | 45 | 30 | 0 | 75 | 6 |
+| 66 | 841068 | Hệ thống thông tin doanh nghiệp | 3 | 30 | 30 | 0 | 60 | 7 |
+| 67 | 841434 | Thương mại điện tử & ứng dụng | 4 | 45 | 30 | 0 | 75 | 7 |
+| 68 | 841407 | Các hệ quản trị cơ sở dữ liệu | 4 | 45 | 30 | 0 | 75 | 6 |
+| Chuyên ngành Kỹ thuật máy tính: 24/46 | | | | | | |
+| Các học phần bắt buộc | 12 | | | | | |
+| 69 | 841438 | Lập trình ứng dụng mạng | 4 | 45 | 30 | 0 | 75 | 6 |
+| 70 | 841411 | Quản trị mạng | 4 | 45 | 30 | 0 | 75 | 6 |
+| 71 | 841437 | Các giải thuật phân tán | 4 | 45 | 30 | 0 | 75 | 7 |
+| Các học phần tự chọn | 12 | | | | | |
+| 72 | 841439 | Mạng không dây | 4 | 45 | 30 | 0 | 75 | 7 |
+| 73 | 841440 | Phân tích và thiết kế mạng máy tính | 4 | 45 | 30 | 0 | 75 | 7 |
+| 74 | 841441 | Đánh giá hiệu năng mạng | 3 | 45 | 0 | 0 | 45 | 7 |
+| 75 | 841442 | Mạng đa phương tiện và di động | 4 | 45 | 0 | 0 | 45 | 7 |
+| 76 | 841120 | An toàn và bảo mật dữ liệu trong HTTT | 3 | 45 | 0 | 0 | 45 | 7 |
+| 77 | 841412 | Nguyên lý và phương pháp lập trình | 4 | 45 | 30 | 0 | 75 | 6 |
+| 78 | 841068 | Hệ thống thông tin doanh nghiệp | 3 | 30 | 30 | 0 | 60 | 7 |
+| 79 | 841434 | Thương mại điện tử & ứng dụng | 4 | 45 | 30 | 0 | 75 | 7 |
+| 80 | 841407 | Các hệ quản trị cơ sở dữ liệu | 4 | 45 | 30 | 0 | 75 | 6 |
+
+| Chuyên ngành Khoa học máy tính: 24/46 | | | | | | |
+| Các học phần bắt buộc | 12 | | | | | |
+| 81 | 841451 | Khai phá dữ liệu lớn | 4 | 45 | 30 | 0 | 75 | 6 |
+| 82 | 841452 | Tính toán thông minh | 4 | 45 | 30 | 0 | 75 | 6 |
+| 83 | 841446 | Phân tích và xử lý ảnh | 4 | 45 | 30 | 0 | 75 | 7 |
+| Các học phần tự chọn | 12 | | | | | |
+| 84 | 841448 | Xử lý ngôn ngữ tự nhiên | 4 | 45 | 30 | 0 | 75 | 7 |
+| 85 | 841453 | Phân tích và nhận dạng mẫu | 4 | 45 | 30 | 0 | 75 | 7 |
+| 86 | 841454 | Xử lý ảnh nâng cao | 4 | 45 | 30 | 0 | 75 | 7 |
+| 87 | 841455 | Ngôn ngữ học máy tính | 3 | 45 | 0 | 0 | 45 | 7 |
+| 88 | 841456 | Công nghệ tri thức | 4 | 45 | 30 | 0 | 75 | 7 |
+| 89 | 841457 | Học sâu | 4 | 45 | 30 | 0 | 75 | 7 |
+| 90 | 841458 | Trí tuệ nhân tạo nâng cao | 4 | 45 | 30 | 0 | 75 | 7 |
+| 91 | 841120 | An toàn và bảo mật dữ liệu trong HTTT | 3 | 45 | 0 | 0 | 45 | 7 |
+| 92 | 841412 | Nguyên lý và phương pháp lập trình | 4 | 45 | 30 | 0 | 75 | 6 |
+| 93 | 841068 | Hệ thống thông tin doanh nghiệp | 3 | 30 | 30 | 0 | 60 | 7 |
+| 94 | 841434 | Thương mại điện tử & ứng dụng | 4 | 45 | 30 | 0 | 75 | 7 |
+| 95 | 841407 | Các hệ quản trị cơ sở dữ liệu | 4 | 45 | 30 | 0 | 75 | 6 |
+
+| Chuyên ngành Hệ thống thông tin: 24/46 | | | | | | |
+| Các học phần bắt buộc | 12 | | | | | |
+| 96 | 841429 | Cơ sở dữ liệu nâng cao | 4 | 45 | 30 | 0 | 75 | 6 |
+| 97 | 841432 | Phân tích dữ liệu | 4 | 45 | 30 | 0 | 75 | 6 |
+| 98 | 841435 | Hệ hỗ trợ quyết định | 4 | 45 | 30 | 0 | 75 | 7 |
+| Các học phần tự chọn | 12 | | | | | |
+| 99 | 841443 | Phân tích mạng xã hội | 3 | 45 | 0 | 0 | 45 | 7 |
+| 100 | 841447 | Khai thác dữ liệu và ứng dụng | 4 | 45 | 30 | 0 | 75 | 7 |
+| 101 | 841449 | Nhập môn máy học | 4 | 45 | 30 | 0 | 75 | 7 |
+| 102 | 841450 | Nhập môn dữ liệu lớn | 4 | 45 | 30 | 0 | 75 | 7 |
+| 103 | 841445 | Hệ thống ảo và khả năng mở rộng dữ liệu | 3 | 30 | 30 | 0 | 60 | 7 |
+| 104 | 841433 | Các hệ thống cơ sở dữ liệu | 4 | 45 | 30 | 0 | 75 | 7 |
+| 105 | 841426 | Quản lý và bảo mật dữ liệu | 3 | 45 | 0 | 0 | 45 | 7 |
+| 106 | 841120 | An toàn và bảo mật dữ liệu trong HTTT | 3 | 45 | 0 | 0 | 45 | 7 |
+| 107 | 841412 | Nguyên lý và phương pháp lập trình | 4 | 45 | 30 | 0 | 75 | 6 |
+| 108 | 841068 | Hệ thống thông tin doanh nghiệp | 3 | 30 | 30 | 0 | 60 | 7 |
+| 109 | 841434 | Thương mại điện tử & ứng dụng | 4 | 45 | 30 | 0 | 75 | 7 |
+| 110 | 841407 | Các hệ quản trị cơ sở dữ liệu | 4 | 45 | 30 | 0 | 75 | 6 |
+
+| Chuyên ngành Kỹ thuật phần mềm: 24/46 | | | | | | |
+| Các học phần bắt buộc | 12 | | | | | |
+| 111 | 841408 | Kiểm thử phần mềm | 4 | 45 | 30 | 0 | 75 | 6 |
+| 112 | 841414 | Thiết kế và phân tích giải thuật | 3 | 30 | 30 | 0 | 60 | 6 |
+| 113 | 841481 | Thiết kế giao diện | 4 | 45 | 30 | 0 | 75 | 7 |
+| Các học phần tự chọn | 12 | | | | | |
+| 114 | 841113 | Phát triển phần mềm mã nguồn mở | 3 | 45 | 0 | 0 | 45 | 7 |
+| 115 | 841461 | Nhập môn phát triển ứng dụng trên thiết bị di động | 4 | 45 | 30 | 0 | 75 | 7 |
+| 116 | 841464 | Lập trình Web và ứng dụng nâng cao | 4 | 45 | 30 | 0 | 75 | 7 |
+| 117 | 841320 | Công nghệ Internet of Things | 3 | 45 | 0 | 0 | 45 | 7 |
+| 118 | 841323 | Điện toán đám mây | 3 | 45 | 0 | 0 | 45 | 7 |
+| 119 | 841431 | Quản lý dự án phần mềm | 4 | 45 | 30 | 0 | 75 | 7 |
+| 120 | 841467 | Công nghệ .NET | 4 | 45 | 30 | 0 | 75 | 7 |
+| 121 | 841470 | Tương tác người máy | 4 | 45 | 30 | 0 | 75 | 7 |
+| 122 | 841463 | Phát triển ứng dụng trên thiết bị di động nâng cao | 4 | 45 | 30 | 0 | 75 | 7 |
+| 123 | 841120 | An toàn và bảo mật dữ liệu trong HTTT | 3 | 45 | 0 | 0 | 45 | 7 |
+| 124 | 841412 | Nguyên lý và phương pháp lập trình | 4 | 45 | 30 | 0 | 75 | 6 |
+| 125 | 841068 | Hệ thống thông tin doanh nghiệp | 3 | 30 | 30 | 0 | 60 | 7 |
+| 126 | 841434 | Thương mại điện tử & ứng dụng | 4 | 45 | 30 | 0 | 75 | 7 |
+| 127 | 841407 | Các hệ quản trị cơ sở dữ liệu | 4 | 45 | 30 | 0 | 75 | 6 |
+
+Ghi chú: Học kỳ phụ được tính gộp vào học kỳ chính kề trước.
+
+16. Mô tả các học phần
+I. Khối kiến thức giáo dục đại cương
+1, 861301, Triết học Mác – Lênin (3)
+Triết học nghiên cứu vấn đề cơ bản: mối quan hệ biện chứng giữa vật chất và ý thức, những mối liên hệ phổ biến và những quy luật chung nhất của thế giới tự nhiên, xã hội, tư duy. Triết học Mác – Lênin nhằm trang bị cho sinh viên những kiến thức cơ bản về triết học Mác – Lênin, bao gồm chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử, góp phần hình thành thế giới quan, phương pháp luận khoa học.
+
+2, 861302, Kinh tế chính trị Mác – Lênin (2)
+Môn học cung cấp cho sinh viên những kiến thức cơ bản về kinh tế chính trị Mác - Lênin, bao gồm: phương thức sản xuất tư bản chủ nghĩa, các quy luật kinh tế của chủ nghĩa tư bản, sự ra đời của chủ nghĩa xã hội, nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam; Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế quốc tế của Việt Nam.
+
+3, 861303, Chủ nghĩa xã hội khoa học (2)
+Môn học cung cấp cho sinh viên những kiến thức cơ bản về chủ nghĩa xã hội khoa học, cụ thể là: sự ra đời của CNXH Khoa học; lý luận về sứ mệnh lịch sử của giai cấp công nhân; quá trình hình thành và phát triển của hình thái kinh tế - xã hội cộng sản chủ nghĩa; quá độ lên CNXH; về dân chủ, nhà nước XHCN; vấn đề dân tộc và tôn giáo trong tiến trình cách mạng XHCN; về liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên CNXH.
+
+4, 861304, Tư tưởng Hồ Chí Minh (2)
+Học phần Tư tưởng Hồ Chí Minh thuộc khối kiến thức giáo dục đại cương trong chương trình đào tạo trình độ đại học của tất cả các chuyên ngành đào tạo. Môn học cung cấp cho sinh viên những kiến thức cơ bản về: Đối tượng, phương pháp nghiên cứu và ý nghĩa học tập môn tư tưởng Hồ Chí Minh; Cơ sở, quá trình hình thành và phát triển tư tưởng Hồ Chí Minh; Độc lập dân tộc và chủ nghĩa xã hội; Đảng Cộng sản và Nhà nước Việt Nam; Đại đoàn kết dân tộc và đoàn kết quốc tế; Văn hóa, đạo đức, con người.
+
+5, 861305, Lịch sử Đảng Cộng sản Việt Nam (2)
+Học phần Lịch sử Đảng Cộng sản Việt Nam là môn học thuộc khối kiến thức giáo dục đại cương trong chương trình đào tạo trình độ đại học của tất cả các chuyên ngành đào tạo. Môn học cung cấp những hiểu biết cơ bản, có hệ thống về sự ra đời và phát triển của Đảng Cộng sản Việt Nam, về quá trình Đảng lãnh đạo cách mạng Việt Nam từ đấu tranh giành độc lập, thống nhất đất nước đến xây dựng, phát triển đất nước trên các lĩnh vực an ninh quốc phòng, đối ngoại, kinh tế, chính trị, văn hóa - xã hội. Tìm hiểu, nghiên cứu việc xây dựng, hoạch định chủ trương đường lối cách mạng cho đến việc tổ chức thực hiện đường lối, từ đó rút ra những bài học kinh nghiệm để chỉ đạo thực tiễn.
+
+6, 866101, Tiếng Anh I (2)
+Học phần Tiếng Anh 1 là học phần bắt buộc thuộc nhóm môn chung. Học phần được giảng dạy cho sinh viên thuộc các khoa trong nhà trường (ngoại trừ sinh viên khoa Ngoại ngữ). Học phần trang bị cho sinh viên kiến thức về từ vựng, ngữ pháp tiếng Anh, kiến thức về văn hóa liên quan đến các nước nói tiếng Anh, đồng thời rèn luyện cho sinh viên các kỹ năng sử dụng tiếng Anh vào mục đích giao tiếp: nghe, nói đọc, viết và hướng dẫn sinh viên luyện tập phát âm từ tiếng Anh. Ngoài ra giảng viên giảng dạy học phần hướng dẫn sinh viên về phương pháp học tiếng Anh, giúp sinh viên phát triển khả năng tự học sau những giờ lý thuyết, luyện tập trên lớp.
+
+7, 866102, Tiếng Anh II (2)
+Học phần Tiếng Anh II thuộc nhóm Môn chung, dành cho sinh viên các ngành trong trường Đại học Sài Gòn (ngoại trừ ngành Ngôn ngữ Anh và Sư phạm Anh). Điều kiện tiên quyết của học phần là sinh viên phải học xong học phần Tiếng Anh I.
+Học phần trang bị cho sinh viên kiến thức từ vựng, phát âm, ngữ pháp tiếng Anh và rèn luyện cho sinh viên các kỹ năng sử dụng tiếng Anh trong giao tiếp.
+Về mặt kiến thức, sinh viên được cung cấp khối lượng từ vựng liên quan đến các chủ đề như: thế giới động vật, điện ảnh, môi trường, sức khỏe, công việc, cuộc sống.
+Ngoài ra, học phần này cung cấp cho sinh viên các kiến thức ngữ pháp về từ loại, động từ khiếm khuyết, thì động từ, thể bị động của động từ, các cấu trúc câu (câu so sánh, câu tường thuật, câu điều kiện, câu hỏi), các loại mệnh đề trạng ngữ (trạng ngữ chỉ thời gian, trạng ngữ chỉ mục đích). Đồng thời, học phần trang bị cho sinh viên kiến thức phát âm như trọng âm, ngữ điệu câu, và những lý thuyết liên quan đến các kỹ năng như: đọc nhanh tìm thông tin, đoán từ theo ngữ cảnh, nghe hiểu ý, trình bày thuyết trình, viết đoạn văn, viết bài mô tả, viết truyện.
+Về mặt kỹ năng, học phần tập trung rèn luyện cho sinh viên các kỹ năng đọc hiểu các văn bản viết; kỹ năng nghe hiểu các bài nói chuyện, đàm thoại, thông báo; kỹ năng nói như trình bày quan điểm, thảo luận, hội thoại, và kỹ năng viết những dạng văn bản thông thường như viết bài mô tả, kể chuyện, báo cáo ngắn. Ngoài ra, sinh viên phát huy khả năng làm việc hợp tác thông qua các bài luyện tập trong lớp như hoạt động cặp, nhóm.
+
+8, 866103, Tiếng Anh III (3)
+Học phần Tiếng Anh III là học phần bắt buộc thuộc nhóm môn chung. Học phần được giảng dạy cho sinh viên thuộc các khoa trong nhà trường (ngoại trừ sinh viên khoa Ngoại ngữ). Điều kiện tiên quyết của học phần là sinh viên đã học xong học phần tiếng Anh II. Học phần cung cấp cho sinh viên kiến thức về từ vựng, phát âm, ngữ pháp, và những kiến thức về văn hóa liên quan đến các nước nói tiếng Anh. Đồng thời, học phần tập trung rèn luyện cho sinh viên các kỹ năng nghe, nói, đọc, viết. Sinh viên tham gia học phần cần có khả năng học hợp tác và khả năng tự học.
+
+9, 865006, Pháp luật đại cương (2)
+Giới thiệu những vấn đề cơ bản về nhà nước, nguồn gốc nhà nước, bản chất, chức năng và hoạt động của bộ máy nhà nước và nhà nước pháp quyền XHCN Việt Nam là nhà nước của Nhân dân, do Nhân dân và vì Nhân dân.
+Nghiên cứu những nội dung cơ bản của pháp luật như nguồn gốc, bản chất, chức năng, hình thức pháp luật và hệ thống pháp luật Việt Nam.
+Tìm hiểu các ngành luật cơ bản trong hệ thống pháp luật Việt Nam như: Luật nhà nước (Hiến pháp nước CHXHCN Việt Nam); Các ngành luật nội dung như: Luật Hình sự, Luật Hành chính, Luật Dân sự, Luật Thương mại, Luật Lao động, Luật Hôn nhân và Gia đình và ngành luật hình thức như Luật Tố tụng hình sự, Luật Tố tụng hành chính và Luật Tố tụng dân sự.
+
+10, 862101, Giáo dục thể chất (1) (1)
+Sinh viên được hướng dẫn thực hành về kỹ thuật nhảy dây, kỹ thuật và phương pháp chạy cự ly trung bình. Ngoài ra sinh viên hiểu được nội dung trong thể dục thể thao học đường, an toàn trong tập luyện và tác dụng cũng như ảnh hưởng khi tập luyện môn Điền kinh.
+
+11, 862406, Giáo dục quốc phòng và an ninh I (3)
+Học phần I: Đường lối quốc phòng và an ninh của Đảng Cộng sản Việt Nam nhằm trang bị cho sinh viên những quan điểm cơ bản của chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh về chiến tranh, quân đội và bảo vệ Tổ quốc; quán triệt quan điểm của Đảng về xây dựng nền Quốc phòng toàn dân - an ninh nhân dân; xây dựng lực lượng vũ trang nhân dân; tiến hành chiến tranh nhân dân bảo vệ Tổ quốc Việt Nam XHCN. Những hiểu biết về lịch sử nghệ thuật đánh giặc của ông cha ta và nghệ thuật quân sự Việt Nam từ khi có Đảng, các nội dung về xây dựng và bảo vệ chủ quyền biển đảo; xây dựng phong trào toàn dân bảo vệ an ninh Tổ quốc và những vấn đề cơ bản về an ninh quốc gia, trật tự an toàn xã hội.
+
+12, 862407, Giáo dục quốc phòng và an ninh II (2)
+Học phần II: Công tác quốc phòng và an ninh giúp cho sinh viên nhận thức được âm mưu thủ đoạn của các thế lực thù địch đối với cách mạng Việt Nam trong chiến lược "Diễn biến hòa bình", bạo loạn lật đổ; đấu tranh phòng chống địch lợi dụng vấn đề dân tộc và tôn giáo chống phá cách mạng Việt Nam. Trang bị cho sinh viên kiến thức cơ bản về phòng chống vi phạm pháp luật về bảo vệ môi trường; về bảo đảm trật tự an toàn giao thông; về tội phạm xâm hại danh dự, nhân phẩm người khác; về vi phạm pháp luật trên không gian mạng và các mối đe dọa an ninh phi truyền thống ở Việt Nam.
+
+13, 862408, Giáo dục quốc phòng và an ninh III (2)
+Học phần III: Quân sự chung nhằm trang bị cho sinh viên kiến thức chung về quân sự: chế độ sinh hoạt, học tập công tác ngày tuần; các chế độ nề nếp chính quy, bố trí trật tự nội vụ trong doanh trại; điều lệnh đội ngũ từng người có súng; đội ngũ đơn vị; sử dụng bản đồ địa hình quân sự; phòng chống địch tiến công bằng vũ khí công nghệ cao; ba môn quân sự phối hợp; hiểu biết chung về các quân, binh chủng trong quân đội nhân dân Việt Nam.
+
+14, 862409, Giáo dục quốc phòng và an ninh IV (4)
+Học phần IV: Kỹ thuật chiến đấu bộ binh và chiến thuật nhằm trang bị cho sinh viên hiểu biết và sử dụng được một số loại phương tiện, vũ khí thông thường; có kiến thức về chiến thuật bộ binh; biết cách phòng sử dụng một số loại lựu đạn và làm nhiệm vụ canh gác (canh gác).
+
+15, BOBA11, Bóng bàn 1 (1)
+Môn học giúp cho người học có kiến thức về sơ lược lịch sử bộ môn Bóng bàn, sinh viên được hướng dẫn thực hành kỹ thuật cơ bản Bóng bàn về cách cầm vợt, líp bóng, giao bóng xoáy lên, xoáy xuống, gò bóng nhằm có kỹ năng Bóng bàn cơ bản, góp phần rèn luyện thân thể, tăng cường thể chất cho sinh viên.
+
+16, BOBA12, Bóng bàn 2 (1)
+Môn học giúp cho người học có kiến thức về kỹ thuật và luật thi đấu nhằm có kỹ năng Bóng bàn về kỹ thuật vút bóng, gò bóng, bạt bóng, có sự hiểu biết chính xác về luật thi đấu Bóng bàn. Ngoài ra, môn học còn nhằm góp phần rèn luyện thân thể, tăng cường thể chất cho sinh viên.
+
+17, BODA11, Bóng đá 1 (1)
+Bóng đá là môn học trong học phần tự chọn của chương trình Giáo dục Thể chất, chương trình học bắt buộc đối với sinh viên, mang tính điều kiện đủ khi xét tốt nghiệp.
+Bóng đá là một môn thể thao đối kháng mang tính tập thể, có tính tổ chức, kỷ luật cao. Môn học trang bị cho người học kiến thức chung về môn bóng đá như: luật thi đấu, kỹ thuật, chiến thuật cơ bản của bóng đá (bóng đá Futsal 5 người).
+Ngoài ra, môn học cũng đáp ứng cho người học khối lượng tập luyện đủ để duy trì và phát triển nền tảng thể lực bằng các bài tập bổ trợ thể lực, cũng như các bài tập mang tính chuyên môn sâu.
+
+18, BODA12, Bóng đá 2 (1)
+Bóng đá là môn học trong học phần tự chọn của chương trình Giáo dục Thể chất, chương trình học bắt buộc đối với sinh viên, mang tính điều kiện đủ khi xét tốt nghiệp.
+Bóng đá là một môn thể thao đối kháng mang tính tập thể, có tính tổ chức, kỷ luật cao. Môn học trang bị cho người học kiến thức chung về môn bóng đá như: luật thi đấu, kỹ thuật, chiến thuật cơ bản của bóng đá và bóng đá Futsal (bóng đá 5 người).
+Ngoài ra, môn học cũng đáp ứng cho người học khối lượng tập luyện đủ để duy trì và phát triển nền tảng thể lực bằng các bài tập bổ trợ thể lực, cũng như các bài tập mang tính chuyên môn sâu.
+
+19, BOCH11, Bóng chuyền 1 (1)
+Sinh viên được trang bị kiến thức về bóng chuyền: lịch sử hình thành và phát triển; thực hành kĩ năng ở mức độ cơ bản: chuyền bóng, đệm bóng, phát bóng. Thông qua các buổi tập, sinh viên nắm được một số luật thi đấu cơ bản nhất (chương 4, chương 6, 7), tránh được một số lỗi cơ bản.
+
+20, BOCH12, Bóng chuyền 2 (1)
+Sinh viên được trang bị kiến thức lịch sử hình thành và phát triển môn bóng chuyền; thực hành nâng cao các kỹ năng: chuyền hai, đệm bóng từ khu sau, phát bóng điều chỉnh. Thông qua các buổi đấu tập, sinh viên nắm được một số hoạt động thi đấu cơ bản nhất, tránh được một số lỗi cơ bản.
+
+21, BORO11, Bóng rổ 1 (1)
+Bóng rổ là môn học trong học phần tự chọn của chương trình Giáo dục Thể chất trường đại học Sài Gòn, là chương trình học bắt buộc đối với sinh viên, mang tính điều kiện đủ khi xét tốt nghiệp.
+Bóng rổ là một môn thể thao đồng đội mang tính đối kháng trực tiếp, có tính tổ chức, kỷ luật cao. Môn học trang bị cho người học kiến thức chung về môn bóng rổ như: luật thi đấu, kỹ thuật, chiến thuật cơ bản của bóng rổ.
+Ngoài ra, việc duy trì và tập luyện đủ sẽ giúp cho người tập phát triển các tố chất thể lực bằng các bài tập bổ trợ thể lực, cũng như các bài tập mang tính chuyên môn sâu.
+
+22, BORO12, Bóng rổ 2 (1)
+Bóng rổ là môn học trong học phần tự chọn của chương trình Giáo dục Thể chất trường đại học Sài Gòn, là chương trình học bắt buộc đối với sinh viên, mang tính điều kiện đủ khi xét tốt nghiệp.
+Bóng rổ 2 sẽ giúp sinh viên hoàn thiện hơn về kỹ thuật cơ bản đã học, hướng dẫn cho sinh viên thực hiện và một số kỹ - chiến thuật cơ bản trong phòng thủ - tấn công của môn Bóng rổ: kỹ thuật chuyên dẫn bóng vượt qua chướng ngại vật và thực hiện hai bước lên rổ, kỹ thuật di chuyển chuyền — bắt bóng và thực hiện hai bước lên rổ, kỹ - chiến thuật trong phòng thủ và tấn công 1vs1, 2vs1, 3vs2. Ngoài ra, việc duy trì và tập luyện đủ sẽ giúp cho người tập phát triển các tố chất thể lực bằng các bài tập bổ trợ thể lực, cũng như các bài tập mang tính chuyên môn sâu.
+
+23, CALO11, Cầu lông 1 (1)
+Sau khi học xong học phần cầu lông 1 sinh viên thực hiện được kỹ thuật cơ bản của môn cầu lông như cầm vợt, cầm cầu, tư thế chuẩn bị môn cầu lông, phát cầu, đánh cầu cao sâu thuận tay, đỡ phát cầu, đánh cầu trái tay cao, kỹ thuật đập cầu, kỹ thuật chém cầu trên lưới để sinh viên có điều kiện rèn luyện thân thể, duy trì, tăng cường thể lực để học tập tốt và công tác tốt sau này.
+
+24, CALO12, Cầu lông 2 (1)
+Sau khi học xong học phần cầu lông 2 sinh viên biết được phương pháp tổ chức thi đấu môn cầu lông, một số luật thi đấu môn cầu lông, ôn tập củng cố các kỹ thuật cầu lông cơ bản, học mới các kỹ thuật cầu lông nâng cao để sinh viên có điều kiện rèn luyện thân thể, duy trì, tăng cường thể lực để học tập tốt và công tác tốt sau này.
+
+II. Khối kiến thức chuyên nghiệp
+Kiến thức cơ sở
+25, 841405, Xác suất thống kê (3)
+Sinh viên nắm các nội dung định nghĩa xác suất các công thức tính xác suất; phân phối xác suất của biến ngẫu nhiên, các số đặc trưng của biến ngẫu nhiên và ý nghĩa thực tiễn của chúng; một số dạng phân phối xác suất thông dụng đối với biến ngẫu nhiên rời rạc và biến ngẫu nhiên liên tục; tổng thể mẫu, các số đặc trưng của mẫu và ý nghĩa thực tiễn của chúng; các dạng bài toán ước lượng, kiểm định giả thiết cho trung bình và tỉ lệ. Vận dụng được các kiến thức về giải tích tổ hợp, các công thức tính xác suất vào giải bài tập; xác định được phân phối xác suất của biến ngẫu nhiên, tính được các số đặc trưng của biến ngẫu nhiên; nhận dạng một số quy luật phân phối xác suất thông dụng để áp dụng vào các mô hình toán từ thực tiễn; tổng hợp và biểu diễn số liệu mẫu, tính được các số đặc trưng của mẫu bằng máy tính bỏ túi, bảng Excel; vận dụng thống kê vào phân tích và xử lý số liệu thực nghiệm trong khoa học tự nhiên, kinh tế, kĩ thuật và khoa học xã hội.
+
+26, 841401, Giải tích 1 (3)
+Học phần Giải tích 1 cung cấp các kiến thức cơ bản về giới hạn, liên tục, phép tính vi tích phân của hàm một biến, chuỗi số, chuỗi hàm. Đây là những kiến thức quan trọng cần thiết cho sinh viên các ngành vật lý, kỹ thuật, ...để có thể hiểu và giải quyết các vấn đề chuyên ngành.
+
+27, 841406, Giải tích 2 (3)
+Học phần nhằm trang bị cho sinh viên các kiến thức cơ bản về không gian R^n, sự khả vi và vi phân của hàm nhiều biến, cực trị hàm nhiều biến, tích phân bội, tích phân đường, tích phân mặt, và phương trình vi phân. Bên cạnh đó, môn học tích hợp giảng dạy các kỹ năng suy luận logic, đặt và giải quyết vấn đề, đồng thời trang bị lượng kiến thức cơ sở quan trọng học tốt các môn học chuyên ngành.
+
+28, 841402, Đại số tuyến tính (3)
+Học phần giúp sinh viên thực hiện thành thạo việc giải các bài tập về ma trận, định thức, hệ phương trình tuyến tính, không gian véc tơ, ánh xạ tuyến tính, chéo hóa ma trận; Vận dụng được kiến thức Đại số tuyến tính phân tích một số mô hình ứng dụng toán học trong các lĩnh vực công nghệ thông tin. Bên cạnh đó, môn học còn trang bị cho sinh viên các kỹ năng vận dụng tư duy Toán học, lập kế hoạch và quản lí thời gian trong thực hiện chủ đề nghiên cứu, đồng thời giúp sinh rèn luyện thái độ ham học và học tập suốt đời.
+
+29, 841020, Cơ sở lập trình (3)
+Học phần Cơ sở lập trình trình bày một số vấn đề cốt lõi của một ngôn ngữ lập trình- chọn ngôn ngữ C/C++ để minh họa cho các vấn đề lý thuyết liên quan. Học phần này tập trung vào các chương sau: Chương Thuật toán - trình bày một số cách biểu diễn thuật toán, giới thiệu một số thuật toán căn bản. Chương Mở đầu về ngôn ngữ lập trình - trình bày các thành phần căn bản của một ngôn ngữ lập trình như các lệnh nhập/xuất dữ liệu, lệnh gán, biểu thức,... với ngôn ngữ C/C++. Chương Các cấu trúc điều khiển - trình bày các cấu trúc rẽ nhánh, các cấu trúc lặp. Chương Chương trình con - trình bày cách thiết kế và sử dụng chương trình con. Chương Mảng trình bày về cách sử dụng mảng một chiều, mảng hai chiều, mảng nhiều chiều. Chương Kiểu dữ liệu có cấu trúc (bản ghi)- trình bày cách tạo kiểu dữ liệu có cấu trúc theo yêu cầu.
+
+30, 841303, Kỹ thuật lập trình (4)
+Học phần Kỹ thuật lập trình gồm 5 chương trình bày các kiến thức tiếp nối của học phần Cơ sở lập trình, bao gồm: Kỹ thuật lập trình đệ quy, Kỹ thuật lập trình con trỏ, Kỹ thuật lập trình ký tự và chuỗi ký tự, Kỹ thuật lập trình với tập tin văn bản, một số kỹ thuật lập trình nâng cao.
+Học phần này giúp Người học hoàn thiện và nâng cao kiến thức về ngôn ngữ lập trình. Giúp Người học rèn luyện nhằm nâng cao tư duy về kỹ thuật lập trình.
+
+31, 841021, Kiến trúc máy tính (3)
+Học phần bao gồm 9 chương trình bày các kiến thức (1) Khái niệm, thuật ngữ liên quan đến máy tính điện tử; (2) Các hệ đếm, cách biểu diễn số, biểu diễn ký tự, biểu diễn số BCD; (3) Một số cấu trúc tổng quát, tham số (MTĐT, CPU, BUS) và tập lệnh; (4) Tối ưu khi thiết kế mạch và vẽ được các mạch logic số dựa trên các cổng và đại số Boolen; (5) Bộ nhớ ngoài và (6) Hệ thống vào/ra.
+Nắm vững kiến thức học phần này là điều kiện để sinh viên học tiếp các học phần về hệ thống (Hệ điều hành, mạng máy tính). Ngoài ra, học phần còn giúp sinh viên quản lý tốt phân số nhớ khi học lập trình và cơ sở dữ liệu.
+Bên cạnh đó, môn học tích hợp giảng dạy các kỹ năng tư duy như phản biện và khái quát hóa, giải quyết vấn đề, cài đặt phần mềm và kỹ năng mềm như làm việc nhóm, tìm kiếm và tổng hợp thông tin, viết báo cáo bài tập lớn, soạn thảo và trình bày bài thuyết trình. Thêm vào đó là sự hình thành đạo đức nghề nghiệp về chuyên ngành của SV. Đây là học phần thuộc khối kiến thức cơ sở cho sinh viên ngành Công nghệ thông tin hoặc Kỹ thuật phần mềm.
+
+32, 841022, Hệ điều hành (3)
+Học phần này nhằm giúp sinh viên hiểu được vai trò của hệ điều hành trong hệ thống máy tính, nắm được cấu trúc cơ bản của một hệ điều hành, nguyên lý làm việc của hệ điều hành và các tương tác giữa hệ điều hành với người dùng.
+
+33, 841403, Cấu trúc rời rạc (4)
+Học phần bao gồm 6 chương trình bày các kiến thức (1) Mệnh đề, vị từ, lượng từ, sự tương đương logic và các quy tắc suy luận trong Mệnh đề và lượng từ, các phương pháp chứng minh mệnh đề và lượng từ; (2) Tập hợp và ánh xạ, độ tăng của hàm số, (3) Các phương pháp và kỹ thuật đếm, chỉnh hợp và tổ hợp; (4) Hệ thức truy hồi, các phương pháp giải hệ thức truy hồi, hàm sinh và ứng dụng; (5) Quan hệ hai ngôi, nhiều ngôi, quan hệ tương đương, thứ tự, đồ thị, cây; (6) Đại số bool và hàm bool, các cổng logic, đa thức tối tiểu. Bên cạnh đó, môn học tích hợp giảng dạy các kỹ năng lập luận chặt chẽ, ngắn gọn trong giao tiếp, chứng minh trên các mệnh đề, đếm trên các tập hợp, giải hệ thức truy hồi, chứng minh các quan hệ tương đương, thứ tự và tính toán hàm boole tối tiểu.
+
+34, 841108, Cấu trúc dữ liệu và giải thuật (4)
+Học phần này trình bày các nội dung: Mối quan hệ giữa bài toán, giải thuật và cấu trúc dữ liệu, khái niệm về độ phức tạp và các kỹ thuật tính độ phức tạp của cho một giải thuật; các giải thuật sắp xếp và tìm kiếm thông dụng; các cấu trúc dữ liệu căn bản như danh sách, cây, bảng băm.
+
+35, 841404, Mạng máy tính (3)
+Học phần nhằm giảng dạy các khái niệm hệ thống mạng máy tính, quy tắc vận chuyển gói tin trong hệ thống mạng, tổng quan các mô hình trong hệ thống mạng.
+Học phần cũng rèn luyện cấu hình hệ thống thiết bị với router Cisco, thực hiện bài toán phân hoạch địa chỉ IP, nhận biết các loại thiết bị trên hệ thống mạng, nhận biết các chuẩn trong mạng LAN và công nghệ mạng LAN, cũng như hình thành thái độ nghiêm túc và kỷ luật trong học tập cho sinh viên.
+
+36, 841044, Phương pháp lập trình hướng đối tượng (4)
+Lập trình hướng đối tượng là kiến thức cực kỳ căn bản cho nhiều môn học tiếp theo. Học viên có khả năng tổ chức một bài toán theo những tiêu chuẩn thiết kế hướng đối tượng.
+
+37, 841109, Cơ sở dữ liệu (4)
+Cung cấp những kiến thức căn bản nhất về mô hình dữ liệu quan hệ, các ngôn ngữ truy vấn, nắm bắt một cách chính xác một số kiến thức nền tảng về cơ sở dữ liệu.
+
+38, 841110, Cơ sở trí tuệ nhân tạo (4)
+Trình bày các khái niệm cơ bản, nền tảng của trí tuệ nhân tạo như các giải thuật tìm kiếm và giải quyết vấn đề. Các phương pháp biểu diễn và xử lý tri thức cơ bản. Các kiến thức cơ bản về máy học và hệ chuyên gia, một số giải thuật tiến hóa điển hình.
+Sau khi học xong học phần này, người học có khả năng về xây dựng các hệ thống thông minh đơn giản; có thể nghiên cứu để thực hiện khóa luận theo hướng công nghệ tri thức.
+
+Kiến thức ngành
+39, 841408, Kiểm thử phần mềm (4)
+Kiểm thử phần mềm là một hoạt động trong quá trình phát triển phần mềm. Kiểm thử phần mềm nhằm tìm, phân tích và báo cáo lỗi phần mềm cho các bên liên quan. Mục tiêu của kiểm thử phần mềm là đánh giá và kiểm soát chất lượng phần mềm, nhằm sản xuất ra những phần mềm có chất lượng cao.
+Môn kiểm thử phần mềm trình bày kiến thức nền tảng về kiểm thử phần mềm, nội dung học phần chia làm 7 chương. Chương 1: nêu lý do phải kiểm thử phần mềm, các nguyên lý kiểm thử phần mềm, các quy trình kiểm thử phần mềm và tâm lý học trong kiểm thử. Chương 2: nêu vai trò của kiểm thử trong quy trình phát triển phần mềm. Chương 3: nêu các kỹ thuật thiết kế kiểm thử tĩnh. Chương 4: nêu các kỹ thuật thiết kế kiểm thử động. Chương 5: bàn về việc quản lý kiểm thử. Chương 6: bàn về các công cụ hỗ trợ trong quá trình kiểm thử. Chương 7: bàn về kiểm thử động. Chương 8: bàn về kiểm thử đơn vị và cách phát triển phần mềm theo phong cách TDD, BDD và ATDD.
+
+40, 841047, Công nghệ phần mềm (4)
+Xác định tổng quan công nghệ làm phần mềm, cụ thể là: Hiểu được qui trình công nghệ phần mềm, hiểu một số công nghệ và công cụ hỗ trợ trong từng giai đoạn làm phần mềm. Sinh viên hình dung được một dự án phần mềm làm việc trong thực tế.
+Học phần gồm các chương sau:
+Chương 1. Giới thiệu công nghệ phần mềm.
+Chương 2. Các quy trình phần mềm.
+Chương 3. Kỹ thuật phân tích yêu cầu.
+Chương 4. Thiết kế chi tiết phần mềm.
+Chương 5. Mô hình hóa và kiến trúc hệ thống phần mềm.
+Chương 6. Kiểm nghiệm và đánh giá phần mềm.
+
+41, 841048, Phân tích thiết kế hệ thống thông tin (4)
+Có kiến thức cơ bản về quy trình phân tích, thiết kế một hệ thống thông tin trong thực tế hiện nay. Có khả năng áp dụng kiến thức đã học vào việc phân tích, thiết kế một hệ thống thông tin đơn giản.
+
+42, 841111, Phân tích thiết kế hướng đối tượng (4)
+Phân tích thiết kế hướng đối tượng trang bị cho sinh viên các kiến thức giúp sinh viên làm chủ được phương pháp luận cũng như quy trình phân tích thiết kế.
+
+43, 841070, Thực tập tốt nghiệp (6)
+Thực hiện theo yêu cầu của đơn vị nhận thực tập, bao gồm một hoặc một vài nội dung sau:
+Thiết kế và xây dựng hệ thống thông tin: Thiết kế và cài đặt các hệ thống thông tin; Lập trình mạng, lập trình bài toán quản lý trên mạng; Thiết kế và cài đặt hệ cơ sở dữ liệu quản lý; Kho dữ liệu, khai phá dữ liệu và tìm kiếm thông tin.
+Nghiên cứu và tìm hiểu về công nghệ mạng máy tính: Công nghệ LAN, WAN, liên mạng; Quản trị mạng, thiết lập cấu hình Router, ADSL,...; Bảo mật và an toàn mạng; Nghiên cứu công nghệ mạng riêng ảo VPN, Softswitch; Công nghệ WiFi và WiMAX; Công nghệ MEN (Metro Ethernet Network).
+Nghiên cứu, tìm hiểu và tiếp cận công nghệ: Tìm hiểu hệ quản trị cơ sở dữ liệu Oracle, SQL Server,...; Tìm hiểu các công nghệ như XML, UML...; Mô hình Client/Server;
+Công nghệ lập trình: Ngôn ngữ JAVA, ASP, ...; Công nghệ .NET; Lập trình mạng; Lập trình trên thiết bị di động.
+Các chủ đề về khoa học máy tính: Thuật toán tiến hóa, Khai phá dữ liệu, Logic mờ, Tính toán khoa học, Máy học, Xử lý ngôn ngữ tự nhiên,...
+
+44, 841099, Khóa luận tốt nghiệp (10)
+SV nhận chủ đề dự án (từ các thầy cô trong khoa hoặc từ các doanh nghiệp) và nghiên cứu các vấn đề đó, đưa ra đề cương chi tiết của dự án, hoàn thành và bảo vệ khóa luận tốt nghiệp trước hội đồng.
+
+45, 841073, Seminar chuyên đề (3)
+Giới thiệu và hướng dẫn sinh viên tìm hiểu về các chuyên đề khác nhau trong ngành công nghệ thông tin. Sau khi học xong, sinh viên có khả năng tìm hiểu và ứng dụng một vấn đề mới trong chuyên ngành dựa trên kiến thức đã học.
+
+46, 841072, Các công nghệ lập trình hiện đại (3)
+Cung cấp cho sinh viên kiến thức về các công nghệ lập trình, các kỹ thuật mới trong quy trình phát triển phần mềm. Cung cấp cho sinh viên cơ hội tiếp xúc, nghiên cứu và thử nghiệm các công nghệ mới gắn với thực tế phát triển phần mềm hiện nay.
+
+47, 841476, Đồ án chuyên ngành (4)
+Trong môn học này, sinh viên sẽ nhận các chủ đề đồ án (từ các thầy cô trong khoa hoặc từ các doanh nghiệp) theo đúng chuyên ngành đã chọn và nghiên cứu các vấn đề đó từ đó đưa ra một kế hoạch chi tiết để giải quyết các vấn đề kỹ thuật bao gồm các bước sau: đặc tả chi tiết, thiết kế và xây dựng minh họa. Sinh viên làm việc với các thành viên trong nhóm vì vậy các kỹ năng giao tiếp và làm việc nhóm sẽ được trao đổi. Khi kết thúc môn học, sinh viên hoàn thành và trình bày báo cáo đồ án.
+
+48, 841407, Các hệ quản trị cơ sở dữ liệu (4)
+Học phần bao gồm 6 chương trình bày các kiến thức về vai trò và chức năng của hệ quản trị CSDL, các khái niệm về giao tác và xử lý giao tác trong CSDL; học phần còn cung cấp cho sinh các kiến thức và kỹ năng khôi phục dữ liệu, đảm bảo an ninh trong CSDL và các ưu khuyết điểm của các hình thức lưu trữ dữ liệu.
+Bên cạnh đó, học phần còn cung cấp cho sinh viên kiến thức, tư duy trong việc chọn lựa các phương pháp giải quyết các bài toán liên quan đến CSDL.
+
+49, 841462, Phát triển ứng dụng trên thiết bị di động (4)
+Trang bị kiến thức, kĩ năng cho sinh viên ở mức cơ bản khi bước vào quá trình lập trình trên thiết bị di động. Sinh viên có thể xây dựng những ứng dụng hay game đơn giản trên thiết bị di động thật.
+
+50, 841058, Hệ điều hành mã nguồn mở (3)
+Môn học cung cấp cho sinh viên các kiến thức về kiến trúc hệ điều hành mã nguồn mở, cách vận hành và các thao tác trên hệ điều hành, từ đó tạo nền tảng để sinh viên có thể phát triển các ứng dụng trên đó. Đồng thời cung cấp kiến thức cơ sở để tiếp thu các môn học sau (Quản trị mạng, Lập trình mạng, Phát triển ứng dụng mã nguồn mở,...) một cách dễ dàng và hiệu quả hơn.
+
+51, 841324, Phương pháp luận nghiên cứu khoa học (2)
+Học phần cung cấp cho người học kiến thức căn bản về nghiên cứu khoa học, hiểu được những quy trình và luận cứ cơ bản khi viết đề cương khoa học và tiến hành nghiên cứu khoa học; giúp người học biết cách thu thập tài liệu, xây dựng đề cương và triển khai thực hiện đề tài nghiên cứu, viết báo cáo và bài báo khoa học. Môn học còn giúp sinh viên có thể viết được các tiểu luận, đồ án và khóa luận tốt nghiệp.
+
+52, 841415, Luật pháp và CNTT (2)
+Cung cấp các kiến thức về luật công nghệ thông tin và các quy định pháp luật trong sử dụng công nghệ thông tin.
+
+53, 841419, Lập trình Web và ứng dụng (4)
+Cung cấp kiến thức cơ bản về phát triển ứng dụng web bao gồm: nguyên tắc hoạt động của ứng dụng web, ngôn ngữ thiết kế web HTML, CSS, khái niệm về giao diện web và một số nguyên tắc thiết kế web cơ bản. Hướng dẫn sử dụng công cụ soạn thảo HTML, CSS để thiết kế và chỉnh sửa giao diện ứng dụng web
+Học phần gồm các chương sau:
+Chương 1. Cơ chế hoạt động của Web
+Chương 2. Ngôn ngữ HTML
+Chương 3. Cơ chế trình bày CSS
+Chương 4. Thiết kế giao diện
+Chương 5. Lập trình phía client
+
+54, 841420, Lập trình trực quan (4)
+Cung cấp cho sinh viên những kiến thức cơ bản về phương pháp lập trình trên môi trường Windows: cơ chế quản lý chương trình, lập trình giao diện đồ họa (GUI), lập trình WPF, GDI+, quản lí tiến trình, đồng bộ hóa..., từ đó sinh viên có khả năng tự xây dựng ứng dụng hoàn chỉnh ở mức độ vừa phải bằng ngôn ngữ C#. Môn học cũng cung cấp cho sinh viên một số kiến thức cơ bản để có thể tự nghiên cứu các kỹ thuật lập trình sâu hơn trên môi trường Windows.
+
+55, 841422, Ngôn ngữ lập trình Python (4)
+Ngôn ngữ lập trình Python là một môn học tự chọn quan trọng để hỗ trợ cho định hướng theo hướng dữ liệu lớn và khoa học dữ liệu thuộc lĩnh vực Công nghệ thông tin.
+Môn học gồm các nội dung như sau: (1) Giới thiệu khối ngôn ngữ lập trình Python. (2) Các thành phần trong ngôn ngữ lập trình Python. (3) Nguyên lý hướng đối tượng trong Python. (4) Các thư viện phổ biến nhất hỗ trợ lập trình trong Python. (5) Xây dựng các ứng dụng bằng Python.
+
+56, 841423, Ngôn ngữ lập trình C# (4)
+Giới thiệu một số kiến thức chuyên sâu và kỹ thuật lập trình hướng đối tượng tổng quát trong C#. Phương pháp sử dụng một số cấu trúc dữ liệu trong C#. Một số kỹ thuật xây dựng ứng dụng trong .NET: Design Pattern và Plug In.
+
+57, 841107, Ngôn ngữ lập trình Java (4)
+Trang bị cho sinh viên kỹ năng xây dựng chương trình ứng dụng quản lý đơn giản dựa trên công nghệ Java.
+Học phần gồm các chương sau:
+Chương 1. Lập trình Java căn bản
+Chương 2. Lập trình Hướng đối tượng với Java
+Chương 3. Lập trình Giao diện đồ họa (Winform)
+Chương 4. Kết nối Cơ sở dữ liệu
+Chương 5. Giới thiệu JSP và ServLet
+
+58, 841424, Phương pháp mô hình hóa (3)
+Trình bày các kiến trúc, nền tảng về các phương pháp mô hình hóa thông tin, tri thức, biểu diễn vấn đề và lời giải, mô hình hóa hệ thống. Sinh viên tiếp cận với các phương pháp mô hình hóa và biểu diễn vấn đề như mô hình hóa và biểu diễn dữ liệu, mô hình hóa và biểu diễn quan hệ, mô hình hóa và biểu diễn tiến trình, mô hình hóa và biểu diễn tri thức.
+
+59, 841428, Nhập môn an toàn thông tin (3)
+Học phần cung cấp cho sinh viên các bài toán an toàn thông tin cơ bản, và các kỹ thuật để giải quyết chúng như mã hóa, chữ ký điện tử, hàm băm và mã chứng thực,... Từ đó hiểu được các giao thức bảo mật và cách thiết kế các hệ thống thông tin an toàn.
+
+60, 841464, Lập trình Web và ứng dụng nâng cao (4)
+Cung cấp cho sinh viên kiến thức về lập trình ứng dụng web. Sau khi học xong, sinh viên hiểu được quá trình xây dựng một ứng dụng web, hiểu và có khả năng lập trình ngôn ngữ ở phía client (Javascript) và phía server (PHP). Hướng dẫn lập trình website động PHP với cơ sở dữ liệu MySQL.
+
+61, 841481, Thiết kế giao diện (4)
+Cung cấp cho sinh viên kiến thức về thiết kế giao diện phần mềm. Sau khi học xong, sinh viên có kiến thức cơ bản về ngành khoa học tương tác người - máy, hiểu quá trình thiết kế giao diện phần mềm, và các nguyên tắc đánh giá giao diện, có khả năng sử dụng công cụ hỗ trợ để thiết kế giao diện phần mềm theo qui trình.
+Học phần gồm các chương sau:
+Chương 1. Cơ bản về thiết kế tương tác Người – máy
+Chương 2. Phương pháp thiết kế giao diện lấy người dùng làm trung tâm
+Chương 3. Quy trình thiết kế giao diện
+Chương 4. Lập trình điều khiển giao diện
+
+62, 841434, Thương mại điện tử & ứng dụng (4)
+Cung cấp kiến thức về thương mại điện tử hiện đại, giúp sinh viên có thể đưa ra những giải pháp và triển khai những ứng dụng thương mại điện tử cơ bản cho các doanh nghiệp vừa và nhỏ.
+
+63, 841479, Kiến trúc phần mềm (4)
+Học phần này giúp cho sinh viên hiểu rõ tầm quan trọng của kiến trúc phần mềm và qui trình kiến trúc phần mềm. Sinh viên được cung cấp các kiến thức về các kiến thức phân tán: Message Oriented, JavaEE, Service-Oriented. Sinh viên có thể dùng các kiến thức đã học để thiết kế và thực hiện ứng dụng cụ thể.
+
+64, 841463, Phát triển ứng dụng trên thiết bị di động nâng cao (4)
+Học phần này cung cấp các kiến thức về lập trình nâng cao cho thiết bị di động, và cách sử dụng ngôn ngữ lập trình C# vào việc triển khai các dự án trên thiết bị di động.
+
+65, 841442, Mạng đa phương tiện và di động (4)
+Môn học này cung cấp kiến thức cơ bản về truyền thông đa phương tiện trong mạng có dây và không dây; các ứng dụng, giao thức và tiêu chuẩn liên quan dữ liệu đa phương tiện.
+
+66, 841479, Kiến trúc phần mềm (4)
+Học phần này giúp cho sinh viên hiểu rõ tầm quan trọng của kiến trúc phần mềm và qui trình kiến trúc phần mềm. Sinh viên được cung cấp các kiến thức về các kiến thức phân tán: Message Oriented, JavaEE, Service-Oriented. Sinh viên có thể dùng các kiến thức đã học để thiết kế và thực hiện ứng dụng cụ thể.
+
+67, 841477, Lập trình Game (4)
+Nội dung học phần này cung cấp nền tảng của thiết kế và phát triển phần mềm game, bao gồm lý thuyết game, quy trình sản xuất game cũng như các kỹ thuật phát triển game ngày nay.
+
+68, 841417, Mỹ thuật ứng dụng trong CNTT (2)
+Trình bày các kiến thức, các hoạt động sáng tạo mỹ thuật được đưa vào ứng dụng trong công nghệ thông tin chẳng hạn dùng trong thiết kế website, thiết kế giao diện, thiết kế đồ họa.
+
+69, 841468, Chuyên đề J2EE (4)
+Học phần giới thiệu các kiến thức cơ bản thành phần của J2EE, lập trình web với servlet và JSP, Kiến trúc MVC với Struts, Spring. Sinh viên có thể dùng các kiến thức đã học để có thể phân tích, thiết kế một hệ thống J2EE hoàn chỉnh.
+
+70, 841320, Công nghệ Internet of Things (3)
+Trình bày các bộ giao thức mạng IoTs hiện đại như IEEE 802.15.4 WPAN/ZigBee, IEEE 802.15.1/Bluetooth, RF4CE/RFID, 6LoWPAN, uIP/uIPv6,...Môn học cũng trình bày các kiến trúc mạng hiện đại khác được sử dụng trong việc phát triển hạ tầng mạng, topo mạng IoTs hiện đại bao gồm Star, Tree, Clustering, Bus, Ring, Chain, Sweep, Tributaries-Delta, Mesh, Grid. Thông qua môn học, sinh viên nhận được những nền tảng cần thiết để có thể phát triển các ứng dụng và giải pháp IoTs thông minh nhằm phục vụ tốt hơn, tiện nghi hơn cuộc sống của con người (Ambient-Assisted Living).
+
+71, 841113, Phát triển phần mềm mã nguồn mở (3)
+Phần mềm nguồn mở hiện đang được sử dụng rộng rãi và là một phần quan trọng trong lĩnh vực phần mềm.
+Môn Phát triển phần mềm nguồn mở cung cấp cho sinh viên kiến thức về phần mềm nguồn mở, các loại giấy phép nguồn mở, cách phát triển một dự án nguồn mở, cũng như cách khai thác và đóng góp vào một cộng đồng mềm nguồn mở. kiến thức về các mô hình kinh doanh phần mềm nguồn mở, trong đó có sự kết hợp giữa phần mềm nguồn mở và phần mềm độc quyền để tạo ra môi trường kinh doanh hiệu quả và khuyến khích sự đóng góp của cộng đồng.
+Học phần gồm các chương sau:
+Chương 1. Giới thiệu
+Chương 2. Quyền sở hữu trí tuệ và vấn đề cấp phép
+Chương 3. Phát triển phần mềm sử dụng mã nguồn mở
+Chương 4. Phát triển phần mềm nguồn mở với CVS
+
+72, 841323, Điện toán đám mây (3)
+Học phần trình bày các khái niệm cơ bản của điện toán đám mây như: khái niệm, mô hình triển khai, mô hình dịch vụ, đặc trưng của các dịch vụ điện toán đám mây, ảo hóa và các thách thức đối với điện toán đám mây; Nguyên lý hoạt động của ảo hóa; nguyên lý xử lý phân tán, minh họa trên một trong số công nghệ nền tảng đám mây. Sinh viên có khả năng phân tích và tư vấn cho doanh nghiệp mô hình dịch vụ điện toán đám mây phù hợp với thông tin doanh

@@ -1,0 +1,38 @@
+| Rubric 7: Đánh giá làm việc nhóm
+
+Mức độ
+Tiêu chí đánh giá (trọng số) | đạt chuẩn Tổ chức Chuyên Thảo luận Phối hợp quy định nhóm cần nhóm nhóm " (30%) (20%) (30%)
+(20%) Nhiệm vụ công việc Luôn tham gia Luôn hợp tác và Rõ ràng, Cụ thể, phù Tham gia | thảo luận nhóm:; tham gia và với Mức A hợp với khả năng của 90-100 Có đóng góp tích nhóm; luôn tôn trọng (8.5-10) từng thành viên; phát (%) cực và hiệu quả và chia sẻ kinh nghiệm huy được thế mạnh | ‘” cho các cuộc thảo nghiệm với thành của thành viên
+luôn nhóm viên khác
+n ‘1 x | Luôn hợp tác, phối Nhiệm vụ công việc Tham gia có đóng góp hợp với thành viên Mức B Rõ ràng, phù hợp với 75-90 cực cho các Cuộc | Khác và với nhóm: (7.0-8.4) khả năng của từng - n .. | tôn trọng và chia sẻ 8 (%) thảo luận của thành viên
+nhóm
+kinh nghiệm với thành viên khác |
+Nhiệm vụ công việc . gia và | Có hợp tác, Phối hợp Mức C Rõ ràng, nhưng có Tham gia <có đóng góp cho Với thành viên khác (5.5-6.9) Phần chưa Phù hợp 55-<75 Các cuộc thảo | Và với nhóm; có chia “ Với khả năng của từng | (%) luận của nhóm sẻ kinh nghiệm với thành viên
+an [thành viên khác ; , Nhiệm vụ công việc Tham gia Thỉnh thoảng “0 Thỉnh thoảng có hợp Mức D , x. o. tham gia và ít | tác, phối hợp nhóm: i | của mọi thành viên | 40-<55 , . wk . (4.0-5.4) không cụ thể (%) đóng góp cho | chia sẻ kinh nghiệm . các ° thảo luận nhóm | với thành viên khác Mức F Không có nhóm hoặc i ela Không tham gia Không hợp tác và (0.0-3.9) không làm việc nhóm (%) thảo luận nhóm phối hợp nhóm . ,
+’ 1. Hệ thống tính điểm
+; Ld
+vd 9
+f
+C Trường Đại học Sài Gòn sử dụng hệ thống tính điểm để đánh giá kết quả học học tập của Người học như sau:
+7 Thang điểm 10 được dùng để đánh giá học phần bao gồm điểm bộ phận, điểm thi kết thúc học phần, điểm học phần (được làm tròn đến một chữ số thập phân); điểm học phần bằng tổng các điểm bộ phận nhân với trọng số tương ứng. Thang điểm chữ dùng để xếp loại kết quả học tập của Người học đối với học phần.
+f Thang điểm 4 được dùng để tính điểm trung bình chung học kỳ, điểm trung bình | chung tích lũy nhằm đánh giá kết quả học tập và xếp loại học tập đối với người học sau mỗi học kỳ hoặc cả khóa học,
+21 |
+
+|
+|
+| Hệ thống tính điểm của Trường Đại học Sài Gòn được thể hiện ở Bảng 6. |
+|: Bảng 6. Hệ thống tính điểm của Trường Đại học Sài Gòn
+| Thang điểm ; > > > Pha ] I
+\ 8.5 - 10 3 7.0-8.4 B ! Đạt 5.5-6.9 C 4.0-5.4 |. Df — [<aoSC*d Rg da
+: 12. Cấu trúc của chương trình giảng dạy ngành Kỹ thuật phần mềm
+: Chương trình giảng dạy của ngành KTPM được chia thành 3 khối kiến thức, trong
+| đó các học phần bắt buộc và các học phần tự chọn ở mỗi khối được thiết kế như Bảng 7.
+| Bảng 7. Các khối kiến thức và số tín chỉ trong chương trình giảng dạy ngành
+KTPM
+| rq
+| Khối kiến thức ;
+| Khối kiến thức giáo dục đại cương Kiến thức Giáo dục thể chất và Giáo dục quốc 19 7
+| phòng và an ninh
+| || Kiến thức Ngoại ngữ a es ee || Kiến thức Lý luận chính trị ee || Kiến thức giáo dục đại cương khác a ee ee ee | I | Khối kiến thức giáo dục chuyên nghiệp | || Kiến thức cơ sở của ngành ee : || Kiến thức ngành || Kiến thức chuyên ngành
+! Số tín chỉ tối thiểu phải tích lũy : (không tính số tín chỉ Giáo dục thể chất và Giáo dục 150
+quốc phòng và an ninh)

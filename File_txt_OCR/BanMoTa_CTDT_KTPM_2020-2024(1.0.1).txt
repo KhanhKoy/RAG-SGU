@@ -1,0 +1,107 @@
+4. Tam nhin va sir mang cua Khoa Cong nghé théng tin | 
+| 4.1. Tam nhin | 
+| Dén nim 2025, Khoa Cong nghé théng tin tré thanh don vi nghién ciru va dao tao 
+| nguén nhan lyc nganh Céng nghé thdng tin dat chudn chét luong cao; dén nam 2035 1a 
+| : don vi dao tao nganh Céng nghé théng tin tién tién, c6 uy tin trén dia bin TP.HCM va 
+‘| | |
+
+ngang tam voi cdc don vi dao tao hang ddu trong va ngoai nucc. 
+4.2. Sw mang 
+Pao tao ngudn nhan lyc nganh Cong nghé thong tin phuc vy muc tiéu phat trién 
+bén ving. Thuc hién nghién ctru khoa hoc va tng dung céng nghé dap ung su nghiép 
+céng nghiép héa, hién dai hoa dAt nudéc va héi nhap quéc te. 
+5, Mue tiéu cia CTDT (POs) nganh Ky thuat phan mém 
+5.1. Muc ti¢u dao tao chung 
+- Dao tao ngudi hoc cé pham chat chinh tri, dao dirc nghé nghiép, trach nhiém voi 
+cong viéc, kién thirc co so ving vang, chuyén mén tot. 
+- Hao tao nhan luc chat lugng cao cé kha nang img dung cong nghé thong tin dé 
+gial quyét cAc bai toan trong thu té. 
+5.2. Muc titu dao tao cu thé 
+Tir muc tiéu chung da dé ra, chong trinh dao tao ky su ky thuat phan mém 
+(KTPM) sé trang bi cho ngwoi hoc cAc muc tiéu cu thé (viét tat 14 PO) nhu sau: 
+, PO1. Thuc hién cong vige cla mot ky ss KTPM mot céch chuyén nghiép va dam 
+, bao cAc chuén muc dao duc nghé nghiép. 
+PO2. Nghién ciru adi mdi va chuyén giao cong nghé, ludn déi mdi va déng gop 
+* yao su phat trién cua KTPM. 
+PO3. Van dung tu duy séng tao, tu duy phan bién va ky nang gial quyét van dé : 
+trong cac tinh huéng da dang trong céng nghé théng tin va trong béi canh toan cau héa. | 
+PO4. Phat trién kha nang hoc tap sudt doi dé nang cao trinh d9 hoac nang luc 
+chuyén mon. 
+6. Chudn du ra cha CTBT (PLOs) nganh Ky thuat phan mém 
+Trén co so yéu cAu téi thiéu vé kién thirc ma nguoi hoc phai dat duge sau khi tét 
+nghiép, chuong trinh ky su KTPM cu thé héa cc kién thirc thanh cac chudn dau ra cap 
+CTDT (Programme Learning Outcomes — goi tat 1a “PLOs”) chia ra thanh 3 phan: 
+Tét nghiép trinh d6 dai hoc nganh KTPM, ngudi hoc co kha nang: 
+A. KIEN THUC 
+Al. Kién thire chung 
+PLO 1: Ap dung kién thire toén, khoa hoc, ky thuat, cOng nghé, ngoai ng, chinh 
+tri, luat php, x4 hoi vao gial quyét cic van dé phirc tap cua nganh ky thuat phan mém. 
+Sinh vién tét nghiép cé6 thé: 
+5
+
+| 
+1.1 M6 hinh héa cac nghiép vu, lua chon dting dya vao logic détin hoc hda céc 
+| nghi€p vu. 
+| 1.2 Ap dung chinh x4c c4c Platform va Framework cho timg du 4n phan mém cu 
+| | 1.3 Van dung hop ly cdc kién thitc khoa hoc tu nhién cho timg dy 4n ky thuat phan 
+: mém. 
+| _ 1.4 Ung dung cdc Platform va Framework méi dé gidi quyét cdc van dé thuc 
+tiéntrong cdc dir 4n phan mém. 
+| 1.5. Hiéu biét cdc kién thitc chinh tri, Iuat ph4p, x4 hdi dé thuc hién hiéu qua trong 
+| viéc phat trién phan mém. 
+| A2. Kién thirc nghé nghiép 
+PLO 2: Phan tich cdc yéu cau cia ngwodi str dung, cdc téc déng ctia cdc yéu té kinh 
+| | té, chinh tri, x4 héi, méi trudéng déi voi dy 4n KTPM dé phuc vu cho viéc tao ra cac hé 
+| théng théng tin dap img cAc yéu cau nay. 
+| Sinh vién tét nghiép cé thé: 
+| 2.1 Phan tich, dic ta chi tiét yeu cdu va hiéu nghiép vu cia ngudi ding (end-users) 
+: va pham vi sir dung, dé xuat cdc giai phap khac nhau, phan tich chi phi va hiéu suat cdc 
+| giai php, phan tich cdc anh huéng cia cdc yéu t6 chinh tri, xi héi, mdi trudng d6i véi 
+| cAc giai phdp, lap ké hoach so bé6 va tu van & mirc téng quat (user level). 
+2.2 Phan tich, dic ta chi tiét yéu cau va hiéu nghi€ép vu cua nguwdi ding (end-users) 
+: va pham vi sit dung, dé xuat cdc giai phap khac nhau, phan tich chi phi va hiéu suat cdc 
+, chirc nang va tu van & mirc chi tiét (system level). 
+| PLO 3: Thiét ké hé théng théng tin, hé théng phan mém théng minh dap img cdc 
+yéu cau dé ra bang cdch van dung cdc khéi niém, ly thuyét vA m6 hinh, k¥ thuat hién dai 
+| va cdc cach tiép can thich hop. 
+| Sinh vién tét nghiép cé thé: 
+3.1 Thiét ké tir mitc tong quét dén chi tiét (from conceptual to physical) va doc - 
+: viét tai ligu dy An. 
+3.2 Thuc thi phat trién hé théng theo timg loai quy trinh phét trién phan mém. 
+! 3.3 Tich hgp va kiém thi phan mém dé danh gid mitc d6 dap img véi cdc titu 
+| chuan chat luong va e4c yéu cau cha ngwoi str dung déi voi phan mém. 
+c |
+
+B. KINANG 
+B1. K¥ nang chung 
+PLO 4: V4n dung tw duy phan bién, tu duy sdng tao va ky nang giai quyét van dé 
+m6t c4ch hiéu qua trong linh vuc ky thuat phan mém. , 
+Sinh vién tét nghiép cé thé: 
+4.1 Thé hién kha ning phan bién trong phan tich va d4nh gid van ban va giao tiép 
+bang 1di ndi. 
+4.2 Thé hién kha nang phai bién trong phan tich va dénh gid thong tin, lap Ivan 
+khoa hoc. 
+4.3 Thé hién kha nang giai quyét van dé bao gdm nhan biét van dé, nhan biét khi 
+nao va bang c4ch nao thu thap théng tin, danh gid va Iya chon th6ng tin can thiét va 
+phuong 4n t6i wu cho viée giai quyét van dé. 
+4.4 Thé hién ¥ tuéng khdc biét, sang tao khi giai quyét van dé. 
+PLO 5: Giao tiép hiéu qua bang 10i ndi, van ban, da phuong tién véi cdc bén lién 
+quan trong m6i trréng ky thuat va xa hdi; dat chuan ngoai ngit theo qui dinh cua Bo 
+GD&DT. 
+: Sinh vién tét nghiép cé thé: 
+: 5.1 Lang nghe m6t cach t6n trong va thau hiéu (Listen respectfully and . 
+comprehend appreciatively). | 
+5.2 Si dung ng6n ngir phu hop voi béi canh: giao tiép hoc thuat va giao tiép x ; 
+hdi. , 
+5.3 Thau hiéu sy quan trong ctia cdc yéu t6 giao tiép: cdc cam gidc, cam xtic va gid 
+tri (feelings, emotions, values). 
+5.4 Ung xr phd hop véi cdc bén lién quan trong mdi truong da dang, t6n trong su 
+khac biét da van hoa. 
+5.5 Sir dung ngoai ngit dat trinh d6 B1 tro lén. 
+PLO 6: Phéi hop mét c4ch hiéu qua véi nhom 1am viéc ca trong vai trd 14 mét 
+thanh vién hay nha lanh dao nhém, cing nhau tao ra méi truéng hop tac va hoa nhap, lap 
+va trién khai ké hoach lam viéc dép tmg cAc muc tiéu. 
+Sinh vién tét nghiép cé thé: 
+6.1 Thé hién ky nang lap ké hoach va quan ly thdi gian trong qué trinh lam viéc 
+nhom. 
+6.2 Xay dung va phat trién quan hé ndi b6 bao gdm thiét lap su ndi két, gidi quyét 

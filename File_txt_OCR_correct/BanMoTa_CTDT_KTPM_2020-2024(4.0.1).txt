@@ -1,0 +1,69 @@
+33
+
+| tập trung rèn luyện cho sinh viên các kỹ năng nghe, nói, đọc, viết. Sinh viên tham gia học
+phần cần có khả năng học hợp tác và khả năng tự học. !
+| 9, 865006, Pháp luật đại cương (2) |
+| | Giới thiệu những vấn đề cơ bản về nhà nước, nguồn gốc nhà nước, chức năng và |
+| hoạt động của bộ máy nhà nước và nhà nước pháp quyền XHCN Việt Nam là nhà nước
+| | của Nhân dân, do Nhân dân và vì Nhân dân. —
+| Nghiên cứu những nội dung cơ bản của pháp luật như nguồn gốc, bản chất, chức
+| năng, hình thức pháp luật và hệ thống pháp luật Việt Nam.
+, Tìm hiểu các ngành luật cơ bản trong hệ thống pháp luật Việt Nam như: Luật nhà
+nước (Hiến pháp nước CHXHCN Việt Nam); Các ngành luật nội dung như: Luật Hình
+| sự, Luật Hành chính, Luật Dân sự, Luật Thương mại, Luật Lao động, Luật Hôn nhân và
+: Gia đình và ngành luật hình thức như Luật Tố tụng hình sự, Luật Tố tụng hành chính và
+| Luật Tố tụng dân sự.
+| 10, 862101, Giáo dục thể chất (I) (1)
+| Sinh viên được hướng dẫn thực hành về kỹ thuật nhảy dây, kỹ thuật và phương
+pháp chạy cự ly trung bình. Ngoài ra sinh viên hiểu được nội dung trong thể dục thể thao
+: học đường, an toàn trong tập luyện và tác dụng cũng như ảnh hưởng khi tập luyện môn
+: Điền kinh. | -
+! 11, 862406, Giáo dục quốc phòng và an ninh I (3) :
+Học phần I: Đường lối quốc phòng và an ninh của Đảng Cộng sản Việt Nam nhằm
+: trang bị cho sinh viên những quan điểm cơ bản của chủ nghĩa Mác — Lênin, tư tưởng Hồ
+| Chí Minh về chiến tranh, quân đội và bảo vệ Tổ quốc; quán triệt quan điểm của Đảng về
+| xây dựng nền Quốc phòng toàn dân - an ninh nhân dân; xây dựng lực lượng vũ trang
+nhân dân; tiến hành chiến tranh nhân dân bảo vệ Tổ quốc Việt Nam XHCN. Những hiểu
+| biết về lịch sử nghệ thuật đánh giặc của ông cha ta và nghệ thuật quân sự Việt Nam từ khi
+có Đảng, các nội dung về xây dựng và bảo vệ chủ quyền biển đảo; xây dựng phong trào
+toàn dân bảo vệ an ninh Tổ quốc và những vấn đề cơ bản về an ninh quốc gia, trật tự an
+toàn xã hội.
+| 12, 862407, Giáo dục quốc phòng và an ninh II (2)
+Học phần II: Công tác quốc phòng và an ninh giúp cho sinh viên nhận thức được
+| | âm mưu thủ đoạn của các thế lực thù địch đối với cách mạng Việt Nam trong chiến lược
+| "Diễn biến hòa bình", bạo loạn lật đổ; đấu tranh phòng chống địch lợi dụng vấn đề dân
+, | tộc và tôn giáo chống phá cách mạng Việt Nam. Trang bị cho sinh viên kiến thức cơ bản |
+| 4 |
+
+về phòng chống vi phạm pháp luật về bảo vệ môi trường; về bảo đảm trật tự an toàn giao
+thông, về tội phạm xâm hại danh dự, nhân phẩm người khác; về vi phạm pháp luật trên
+không gian mạng và các mối đe dọa an ninh phi truyền thống ở Việt Nam.
+13, 862408, Giáo dục quốc phòng và an ninh III (2)
+Học phần III: Quân sự chung nhằm trang bị cho sinh viên kiến thức chung về quân
+sự: chế độ sinh hoạt, học tập công tác ngày tuần; các chế độ nền nếp chính quy, bố trí trật
+tự nội vụ trong doanh trại; điều lệnh đội ngũ từng người có súng; đội ngũ đơn vị; sử dụng
+bản đồ địa hình quân sự; phòng chống địch tiến công bằng vũ khí công nghệ cao; ba môn
+quân sự phối hợp; hiểu biết chung về các quân, binh chủng trong quân đội nhân dân Việt
+Nam. |
+14, 862409, Giáo dục quốc phòng và an ninh IV (4)
+Học phần IV: Kỹ thuật chiến đấu bộ binh và chiến thuật nhằm trang bị cho sinh
+viên hiểu biết và sử dụng được một số loại phương tiện, vũ khí thông thường; có kiến
+thức về chiến thuật bộ binh; biết cách phòng, sử dụng một số loại lựu đạn và làm nhiệm
+| vụ canh gác (canh giới).
+15, B0BA11, Bóng bàn 1 (1)
+: Môn học giúp cho người học có kiến thức về sơ lược lịch sử bộ môn Bóng bàn,
+: sinh viên được hướng dẫn thực hành kỹ thuật cơ bản Bóng bàn về cách cầm vợt, líp bóng,
+giao bóng xoay lên, xoay xuống, gò bóng nhằm có kỹ năng Bóng bàn cơ bản, góp phần
+rèn luyện thân thể, tăng cường thể chất cho sinh viên.
+16, B0BA12, Bóng bàn 2 (1)
+Môn học giúp cho người học có kiến thức về kỹ thuật và luật thi đấu nhằm có kỹ năng
+Bóng bàn về kỹ thuật vụt bóng, gò bóng, bạt bóng, có sự hiểu biết chính xác về luật thi
+đấu Bóng bàn. Ngoài ra, môn học còn nhằm góp phần rèn luyện thân thể, tăng cường thể
+chất cho sinh viên. .
+17, B0DA11, Bóng đá 1 (1) :
+Bóng đá là môn học trong học phần tự chọn của chương trình Giáo dục Thể
+chất, chương trình học bắt buộc đối với sinh viên, mang tính điều kiện đạt khi xét tốt
+nghiệp. :
+Bóng đá là một môn thể thao đối kháng mang tính tập thể, có tính tổ chức, kỷ luật
+cao. Môn học trang bị cho người học kiến thức chung về môn bóng đá như: luật thi đấu,
+kỹ thuật, chiến thuật cơ bản của bóng đá (bóng đá Futsal 5 người).

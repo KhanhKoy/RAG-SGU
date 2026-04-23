@@ -1,0 +1,5 @@
+Qui trinh chinh stra diém rén luyén 
+Buore 1: Sinh vién dién thong tin vao don dé nghi chinh stra diém rén luyén va nop don nay tai Van phong Khoa. 
+Buoc 2: Khoa tap hop don, ky xac nhan va gti vé phong Céng tac Sinh vien. 
+Buworc 3: Sau khi nhan don, Phong Cong tac sinh vién xem xét, giai quyét don trong thoi gian 02 ngay ké tir ngay nhan don. 
+Buroc 4: Phong Céng tac hoc sinh sinh vién sé théng bao két qua giai quyét don cho Khoa.

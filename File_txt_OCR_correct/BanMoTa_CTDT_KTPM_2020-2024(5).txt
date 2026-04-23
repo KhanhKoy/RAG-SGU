@@ -1,0 +1,106 @@
+39
+
+trong giao tiếp, chứng minh trên các mệnh đề, đếm trên các tập hợp, giải hệ thức truy hồi, |
+| chứng minh các quan hệ tương đương, thứ tự và tính toán hàm boole tối tiểu. :
+I 34, 841108, Cấu trúc dữ liệu và giải thuật (4)
+| Học phần này trình bày các nội dung: Mối quan hệ giữa bài toán, giải thuật và cấu
+| ! trúc dữ liệu, khái niệm về độ phức tạp và các kỹ thuật tính độ phức tạp của cho một giải
+| thuật; các giải thuật sắp xếp và tìm kiếm thông dụng; các cấu trúc dữ liệu căn bản như
+! danh sách, cây, bảng băm.
+35, 841404, Mạng máy tính (3)
+Học phần nhằm giảng dạy các khái niệm hệ thống mạng máy tính, quy tắc vận
+chuyển gói tin trong hệ thống mạng, tổng quan các mô hình trong hệ thống mạng.
+| Học phần cũng rèn luyện cấu hình hệ thống thiết bị với router Cisco, thực hiện bài
+| toán phân hoạch địa chỉ IP, nhận biết các loại thiết bị trên hệ thống mạng, nhận biết các
+: chuẩn trong mạng LAN và công nghệ mạng LAN, cũng như hình thành thái độ nghiêm
+|! túc và kỷ luật trong học tập cho sinh viên.
+iF 36, 841044, Phương pháp Lập trình hướng đối tượng (4)
+\ Lập trình hướng đối tượng là kiến thức cực kỳ căn bản cho nhiều môn học tiếp
+| | theo. Học viên có khả năng tổ chức một bài toán theo những tiêu chuẩn thiết kế hướng
+| đối tượng.
+| 37, 841109, Cơ sở dữ liệu (4)
+Cung cấp những kiến thức căn bản nhất về mô hình dữ liệu quan hệ, các ngôn ngữ
+: truy vấn, nắm bắt một cách chính xác một số kiến thức nền tảng về cơ sở dữ liệu.
+38, 841110, Cơ sở trí tuệ nhân tạo (4)
+| Trình bày các khái niệm cơ bản, nền tảng của trí tuệ nhân tạo như các giải thuật
+. kiếm và giải quyết vấn đề. Các phương pháp biểu diễn và xử lý tri thức cơ bản. Các kiến
+! thức cơ bản về máy học và hệ chuyên gia, một số giải thuật tiến hóa điển hình.
+| Sau khi học xong học phần này, người học có khả năng về xây dựng các hệ thống
+thông minh đơn giản; có thể nghiên cứu để thực hiện khóa luận theo hướng công nghệ tri
+thức.
+: Kiến thức ngành
+| 39, 841408, Kiểm thử phần mềm (4)
+| Kiểm thử phần mềm là một hoạt động trong quá trình phát triển phần mềm. Kiểm
+| thử phần mềm nhằm tìm, phân tích và báo cáo lỗi phần mềm cho các bên liên quan. Mục
+, tiêu của kiểm thử phần mềm là đánh giá và kiểm soát chất lượng phần mềm, nhằm sản
+| o in
+
+xuất ra những phần mềm có chất lượng cao.
+Môn kiểm thử phần mềm trình bày kiến thức nền tảng về kiểm thử phần mềm, nội
+dung học phần chia làm 7 chương. Chương 1; nêu lý do phải kiểm thử phần mềm, các
+nguyên lý kiểm thử phần mềm, các quy trình kiểm thử phần mềm và tâm lý học trong
+| kiểm thử. Chương 2; nêu vai trò của kiểm thử trong qui trình phát triển phần mềm.
+Chương 3; nêu các kỹ thuật thiết kế kiểm thử tĩnh. Chương 4; nêu các kỹ thuật thiết kế
+kiểm thử động. Chương 5; bàn về việc quản lý kiểm thử. Chương 6; bàn về các công cụ
+hỗ trợ trong quá trình kiểm thử. Chương 7; bàn về kiểm thử động. Chương 8; bàn về
+kiểm thử đơn vị và cách phát triển phần mềm theo phong cách TDD, BDD và ATDD.
+40, 841047, Công nghệ phần mềm (4)
+Xác định tổng quan công nghệ làm phần mềm, cụ thể là: Hiểu được qui trình công
+nghệ phần mềm, hiểu một số công nghệ và công cụ hỗ trợ trong từng giai đoạn làm phần
+mềm. Sinh viên hình dung được một dự án phần mềm làm việc trong thực tế.
+Học phần gồm các chương sau:
+| Chương 1. Giới thiệu công nghệ phần mềm.
+: Chương 2. Các quy trình phần mềm.
+; Chương 3. Kĩ thuật phân tích yêu cầu.
+Chương 4. Thiết kế chi tiết phần mềm.
+Chương 5. Mô hình hoá và kiến trúc hệ thống phần mềm.
+Chương 6. Kiểm nghiệm và đánh giá phần mềm.
+41, 841048, Phân tích thiết kế hệ thống thông tin (4)
+Có kiến thức cơ bản về quy trình phân tích, thiết kế một hệ thống thông tin trong
+thực tế hiện nay. Có khả năng áp dụng kiến thức đã học vào việc phân tích, thiết kế một
+. hệ thống thông tin đơn giản.
+42, 841111, Phân tích thiết kế hướng đối tượng (4)
+Phân tích thiết kế hướng đối tượng trang bị cho sinh viên các kiến thức giúp sinh ;
+viên làm chủ được phương pháp luận cũng như quy trình phân tích thiết kế. |
+43, 841070, Thực tập tốt nghiệp (6)
+Thực hiện theo yêu cầu của đơn vị nhận thực tập, bao gồm một hoặc một vài nội
+dung sau: °
+Thiết kế và xây dựng hệ thống thông tin: Thiết kế và cài đặt các hệ thống thông tin;
+Lập trình mạng, lập trình bài toán quản lý trên mạng; Thiết kế và cài đặt hệ cơ sở dữ liệu
+quản lý; Kho dữ liệu, khai phá dữ liệu và tìm kiếm thông tin.
+41
+
+|
+| | Nghiên cứu và tìm hiểu về công nghệ mạng máy tính: Công nghệ LAN, WAN, |
+| liên mạng; Quản trị mạng, thiết lập cấu hình Router, ADSL,...; Bảo mật và an toàn
+mạng; Nghiên cứu công nghệ mạng riêng ảo VPN, Softswitch; Công nghệ WiFi và
+i WiMAX; Công nghệ MEN (Metro Ethernet Network).
+| Nghiên cứu, tìm hiểu và tiếp cận công nghệ: Tìm hiểu hệ quản trị cơ sở dữ liệu
+| : Oracle, SQL Server,...; Tìm hiểu các công nghệ như XML, UML....: Mô hình
+| Client/Server; | .
+Công nghệ lập trình: Ngôn ngữ JAVA, ASP, ...; Công nghệ .NET; Lập trình
+: mạng; Lập trình trên thiết bị di động.
+Các chủ đề về khoa học máy tính: Thuật toán tiến hóa, Khai phá dữ liệu, Logic
+mờ, Tính toán khoa học, Máy học, Xử lý ngôn ngữ tự nhiên,...
+44, 841099, Khóa luận tốt nghiệp (10)
+| SV nhận chủ đề dự án (từ các thầy cô trong khoa hoặc từ các doanh nghiệp) và
+| nghiên cứu các vấn đề đó, đưa ra đề cương chi tiết của dự án, hoàn thành và bảo vệ
+iF khóa luận tốt nghiệp trước hội đồng.
+| | 45, 841073, Seminar chuyên đề (3)
+| Giới thiệu và hướng dẫn sinh viên tìm hiểu về các chuyên đề khác nhau trong
+ngành công nghệ thông tin. Sau khi học xong, sinh viên có khả năng tìm hiểu và ứng
+dụng một vấn đề mới trong chuyên ngành dựa trên kiến thức đã học.
+46, 841072, Các công nghệ lập trình hiện đại (3)
+|| Cung cấp cho sinh viên kiến thức về các công nghệ lập trình, các kĩ thuật mới
+trong quy trình phát triển phần mềm. Cung cấp cho sinh viên cơ hội tiếp xúc, nghiên cứu
+và thử nghiệm các công nghệ mới gắn với thực tế phát triển phần mềm hiện nay
+|: 47, 841476, Đồ án chuyên ngành (4)
+| Trong môn học này, sinh viên sẽ nhận các chủ đề đồ án (từ các thầy cô trong khoa
+hoặc từ các doanh nghiệp) theo đúng chuyên ngành đã chọn và nghiên cứu các vấn đề đó
+| từ đó đưa ra một kế hoạch chi tiết để giải quyết các vấn đề kỹ thuật bao gồm các bước
+| sau: đặc tả chi tiết, thiết kế và xây dựng minh họa. Sinh viên làm việc với các thành viên
+| trong nhóm vì vậy các kỹ năng giao tiếp và làm việc nhóm sẽ được trao đổi. Khi kết thúc
+, môn học, sinh viên hoàn thành và trình bày báo cáo đồ án.
+| 48, 841407, Các hệ quản trị cơ sở dữ liệu (4) |
+| | Học phần bao gồm 6 chương trình bày các kiến thức về vai trò và chức năng của
+| | hệ quản trị CSDL, các khái niệm về giao tác và xử lý giao tác trong CSDL; học phần

@@ -1,0 +1,93 @@
+4, Đánh giá kiểm tra viết
+Người học được yêu cầu trả lời một số câu hỏi, làm bài tập hay trình bày ý kiến cá nhân về những vấn đề liên quan đến yêu cầu của chuẩn đầu ra về kiến thức của học phần và được đánh giá theo thang điểm 10 với đáp án đã được thiết kế. Số lượng câu hỏi cho bài kiểm tra viết tùy thuộc vào yêu cầu và nội dung kiến thức của học phần. 5, Đánh giá kiểm tra trắc nghiệm
+Người học được yêu cầu lựa chọn câu trả lời đúng cho câu hỏi liên quan dựa trên các phương án đã được thiết kế và in sẵn trong đề kiểm tra. Số lượng câu hỏi và các phương án trả lời trong đề kiểm tra cũng tùy thuộc vào yêu cầu và nội dung kiến thức của học phần.
+6, Đánh giá bảo vệ và thi vấn đáp
+Người học được đánh giá thông qua phỏng vấn, hỏi đáp trực tiếp về những vấn đề chủ yếu liên quan đến mục tiêu kiến thức và kỹ năng của học phần. Các tiêu chí đánh giá cụ thể cho phương pháp đánh giá này được thể hiện trong Rubric 5! 7, Đánh giá báo cáo
+Người học được đánh giá thông qua sản phẩm là báo cáo của họ, bao gồm nội dung và cách thức trình bày, bản vẽ/ hình ảnh trong báo cáo. Tiêu chí đánh giá cụ thể cho phương pháp này theo Rubric 6.
+‘ 8, Đánh giá thuyết trình
+| Giống hoàn toàn với đánh giá thuyết trình trong nhóm đánh giá theo tiến trình. Đánh giá thuyết trình cũng được thực hiện định kỳ (giữa kỳ, cuối kỳ, cuối khóa) và tiêu chí đánh giá cũng theo Rubric 4.
+9, Đánh giá làm việc nhóm - . Đây là phương pháp được áp dụng khi triển khai hoạt động dạy học theo nhóm và chủ yếu dùng để đánh giá kỹ năng làm việc nhóm của người học. Tiêu chí đánh giá cụ thể cho phương pháp này theo Rubric 7.
+Quan hệ giữa các phương pháp đánh giá với chuẩn đầu ra của CTĐT ngành KTPM thể hiện ở Bảng 5, |
+15
+
+|
+: | Bảng 5. Quan hệ giữa các phương pháp đánh giá với chuẩn đầu ra (PLOs) của.
+| CTĐT ngành KTPM.
+| - ee Chuẩn đầu ra của CTĐT (PLOs) ie Phương pháp đánh giá
+_ 1 | Đánh giá tiến trình et |} | tT tt Đánh giá chuyên cần Đánh giá Bài tập xix? PP PTL Đánh giá thuyết trình |X| X[X|X[X[X[X[X Đánh giá tổng kết/định kỳ | | | | | | | | | Đánh giá kiểm tra viết |X| X|X|[X[X||]_ Đánh giá kiểm tra trắc nghiệm | [x[x! | | [17] ~ [6 | Đánh giá bảo vệ và thi vấn đáp | [x [x [X[X |X] X |X DE Đánh giá báo cáo MIESEIESESESESEIES [8 | Đánh giá thuyết trình | (|X |X |X| x|x [X[K] x 9 | Đánh giá làm việc nhóm | [x [x [xxx] x] x De 10.2. Công cụ, tiêu chí đánh giá (Rubrics)
+i Căn cứ vào các phương pháp đánh giá trên, Khoa Công nghệ thông tin đã xây
+‘ | bs * Pd Pa */ bd * )
+|| dựng bộ công cụ và tiêu chí đánh giá (Rubrics) dưới đây của CTĐT ngành KTPM.
+i 10.2.1. Đánh giá chuyên cần
+: Rubric 1: Chuyên cần | | Mức độ Tiêu chí đánh giá (trọng số)
+| đạt chuẩn Dự học trên lớp Đóng góp tại lớp , quy định (50%) | (50%)
+Mức A Dự học trên lớp rất | Tham gia tích cực các hoạt động trên lớp, các đóng
+| (8.5-10) đầy đủ: 90-100(%) góp liên quan đến bài học rất hiệu quả.
+| Mức B Dự học trên lớp đầy | Tham gia đầy đủ các hoạt động trên lớp, các đóng
+(7.0-8.4) đủ: 75-<90(%) góp liên quan đến bài học là hiệu quả.
+| Mức C Dự học trên lớp khá | Tham gia khá đầy đủ các hoạt động trên lớp, một số ! (5.5-6.9) đầy đủ: 55-<75(%) đóng góp liên quan đến bài học có hiệu quả
+Mức D Dự học trên lớp chưa | Có tham gia các hoạt động trên lớp, một số ít đóng
+(4.0-5.4) đầy đủ: 40-<55(%) góp liên quan đến bài học có hiệu quả.
+Mức F Dự học trên lớp quá | Không tham gia các hoạt động trên lớp, không có | (0.0-3.9) ít: <40(%) đóng góp tại lớp.
+, Rubric 2: Tham gia các buổi hướng dẫn đồ án của giảng viên
+i Mức độ Tiêu chí đánh giá (trọng số)
+đạt chuẩn | Tổ chức | Chuyên | Thảo Nội dung Trình bày Bản vẽ | quy định nhóm cần luận theo quy định | thuyết minh kỹ thuật
+|| (20%) (10%) (20%) (20%) (15%) (15%)
+|| Mức A Nhiệm vụ | 90-100 | Tích cực | Đầy đủ 100% | Nội dung rất | Thể hiện đầy
+(8.5-10) của các thành | (%) | tham gia | nội dung tính | phù hợp; cấu | đủ, rất chi tiết
+: | aa viên _ trong thảo luận | toán theo quy | trúc hợp lý; | và khoa học; |
+
+nhóm rất rõ nhóm, định; trình tự | hình vẽ, bảng | sắp xếp, trình
+ràng, phù hợp đóng góp | tính toán hợp | biểu, chú | bày hợp lý,
+với năng lực ý kiến rất | lý; kết quả/ | thích  được sáng tạo; có
+từng người; hiệu quả | tính toán | trình bày | thể ứng dụng
+sự phối hợp cho’ hoạt | đúng; sử | khoa học; sử | ngay vào
+làm việc của động của | dụng phần | dụng phần | công  trình
+nhóm rất tốt nhóm mềm tính | mềm__ trong | thực tế
+toán hợp lý thuyết minh
+hiệu quả
+Nhiệm vụ | 75-<90 | Thường | Đầy đủ 100% | Nội dung phù | Thể hiện đầy
+của các thành | (%) | xuyên nội dung tính | hợp; cấu trúc | đủ; kích
+viên _— trong tham gia | toán theo quy thuyết minh | thước rõ
+nhóm rõ thảo luận | định; trình tự | rõ ràng; ghi | ràng; nội
+ràng, phù hợp nhóm, tính toán hợp | chú, giải | dung thể hiện
+Mức B với năng lực đóng góp | lý; kết quả | thích, hình | đúng theo
+“ . 212A Z ’ ws 2 tA A A A
+(7.0-8.4) từng người, ý kiến có tính toán, vẽ, bảng biểu yêu cầu; sắp
+sự phối hợp hiệu quả | đúng; có sử | đầy đủ, ít sai | xếp, trình bày
+làm việc của cho hoạt | dụng _ phần | sót bản vẽ hợp
+nhóm tốt của mềm __ tính lý; ghi chú rõ
+nhóm | toán nhưng ràng, chi tiết
+chưa thật hợp
+lý
+Mọi thanh | 55-<75 | Có tham | Nội dung tính | Nội dung | Thể hiện đầy
+viên trong | (%) | gia thảo | toán đầy đủ | trình bày | đủ các hình
+nhóm có luận theo tiến độ | trong thuyết | ảnh theo yêu
+nhiệm vụ nhóm; quy định; | minh phù | cầu song sắp
+riêng nhưng một số ý | trình tự tính | hợp; tuy | xếp chưa phù
+| chưa rõ ràng, kiến toán hợp lý; | nhiên còn | hợp, còn một
+Mức C | chưa thật phù đóng góp | một số kết | một số lỗi | số lỗi nhỏ về
+(5.5-6.9) hợp với khả có. hiệu | quả tính toán | chính tả, một trình bày; nội .
+~— năng của mọi quả cho | có sai sót, | số nhầm lẫn | dung bản vẽ
+người; sự hoạt nhầm lẫn về kích | đúng yêu cầu,
+phối hợp làm động của thước,  ghi | ghi chú đầy
+việc chưa thật nhóm chú, giải | đủ
+sự tốt thích các
+thông số, |
+bảng biểu
+Trách nhiệm | 40-<55 | Hiếm khi | Nội dung tính | Trình _ bày | Thể hiện
+và việc làm | (%) | tham gia | toán không thuyết minh | không đầy
+của mọi thảo luận | đầy đủ | lộn xộn, | đủ, không rõ
+thành viên nhóm: ít | (<50%); kết | không đúng/ ràng, thiếu
+trong nhóm có ý kiến | quả tính toán | trình tự, hình | kích — thước;
+| không rõ đóng góp | có nhiều sai | vẽ, bảng | cấu tạo chi
+Mức D | ràng: không trong sót,  nhầm | biểu; ký hiệu | tiết các bộ
+(4.0-5.4) phù hợp với nhóm lẫn; trình tự | được sử dụng phần, nội
+khả năng của các bước tính | trong thuyết | dung trên
+mọi người; toán không | minh không | hình vẽ đúng
+chưa có sự hợp lý phù hợp yêu cầu song
+phối hợp làm , có nhiều sai
+việc giữa các sót; ghi chú
+thành viên không phù
+hợp
+=.

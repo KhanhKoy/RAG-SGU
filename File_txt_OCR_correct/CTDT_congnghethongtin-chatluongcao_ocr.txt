@@ -1,0 +1,167 @@
+ỦY BAN NHÂN DÂN TP HỒ CHÍ MINH
+TRƯỜNG ĐẠI HỌC SÀI GÒN
+
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+
+Thành phố Hồ Chí Minh, ngày  tháng  năm 2017
+
+CHƯƠNG TRÌNH ĐÀO TẠO NGÀNH CÔNG NGHỆ THÔNG TIN
+HỆ ĐÀO TẠO CHẤT LƯỢNG CAO
+
+Trình độ đào tạo: Đại học
+Ngành đào tạo: Công nghệ thông tin (cấp bằng Kỹ sư ngành Công nghệ thông tin)
+Mã ngành: 7480201
+Hình thức đào tạo: Chính quy, Hệ đào tạo Chất lượng cao
+Thời gian đào tạo: 4 năm, áp dụng từ năm học 2017-2018
+
+| TT | Tên học phần | Mã học phần | Số tín chỉ | Tổng số tiết | Tỷ lệ điểm bộ phận | Học phần học trước |
+|---|---|---|---|---|---|---|
+| 2 | Tư tưởng Hồ Chí Minh | 861002 | 2 | 30 | 1.00 | 861001 |
+| 3 | Đường lối cách mạng của ĐCSVN | 861003 | 3 | 45 | 1.00 | 861002 |
+| 4 | Tiếng Anh B1-1 | 841311 | 3 | 45 | 1.00 | |
+| 5 | Tiếng Anh B1-2 | 841312 | 3 | 45 | 1.00 | 841311 |
+| 6 | Tiếng Anh B2-1 | 841313 | 3 | 45 | 1.00 | 841312 |
+| 7 | Tiếng Anh B2-2 | 841314 | 3 | 45 | 1.00 | 841313 |
+| 8 | Pháp luật đại cương | 865006 | 2 | 30 | 1.00 | |
+| 9 | Giáo dục thể chất 1 | 862101 | | 30 | | |
+| 10 | Giáo dục thể chất 2 | 862102 | | 30 | | 862101 |
+| 11 | Giáo dục thể chất 3 | 862103 | | 30 | | 862101 |
+| 12 | Giáo dục quốc phòng và an ninh 1 | 862306 | | 30 | | |
+| 13 | Giáo dục quốc phòng và an ninh 2 | 862307 | | 30 | | 862306 |
+| 14 | Giáo dục quốc phòng và an ninh 3 | 862308 | | 20 | | 862307 |
+| 15 | Giáo dục quốc phòng và an ninh 4 | 862309 | | 10 | | 862308 |
+| 17 | Phương pháp NCKH trong công nghệ thông tin | 841324 | 2 | 30 | 1.00 | |
+| 18 | Giải tích | 841302 | | 00 | 1.00 | |
+| 19 | Đại số | 841301 | 4 | 00 | 1.00 | |
+| 20 | Cơ sở lập trình | 841020 | 3 | 30 | 0.75 | |
+| 21 | Kỹ thuật lập trình | 841040 | 3 | 30 | 0.75 | 841020 |
+| 22 | Kiến trúc máy tính | 841021 | 3 | 30 | 0.75 | |
+| 23 | Toán rời rạc | 841309 | 3 | 45 | 1.00 | |
+| 24 | Mạng máy tính | 841104 | | 45 | 0.50 | |
+| 26 | Phát triển ứng dụng web 1 | 841304 | 3 | 30 | 0.75 | |
+| 27 | Phát triển ứng dụng web 2 | 841046 | 3 | 30 | 0.75 | 841304 |
+| 29 | Lý thuyết đồ thị | 841310 | 3 | 45 | 1.00 | 841108 |
+
+| TT | Tên học phần | Mã học phần | Số tín chỉ | Tổng số tiết | Tỷ lệ điểm bộ phận | Học phần học trước |
+|---|---|---|---|---|---|---|
+| 30 | Cơ sở dữ liệu | 841109 | 4 | 45 | 0.50 | |
+| 35 | Hệ điều hành mã nguồn mở | 841058 | 3 | 30 | 0.75 | 841104 |
+| 36 | Các hệ quản trị cơ sở dữ liệu | 841065 | 3 | 30 | 0.75 | 841109 |
+| 37 | Phát triển ứng dụng trên thiết bị di động | 841114 | 3 | 30 | 0.75 | 841107 |
+| 38 | Kiểm thử phần mềm | 841050 | 3 | 30 | 0.75 | 841047 |
+| 39 | Chuyên đề tốt nghiệp | 841317 | 3 | 45 | 1.00 | 841047 |
+| 41 | Hệ thống thông tin doanh nghiệp | 841068 | 3 | 45 | 1.00 | 841047 |
+| 42 | Đồ họa máy tính | 841116 | 3 | 30 | 0.75 | 841108 |
+| 43 | Nhập môn thị giác máy tính | Mã mới | 3 | 30 | 0.75 | 841116 |
+| 44 | Thương mại điện tử & ứng dụng | 841067 | 3 | 30 | 0.75 | 841046 |
+| 45 | Phân tích và thiết kế giải thuật | Mã mới | 3 | 45 | 1.00 | 841310 |
+| 46 | Quản lý dự án phần mềm | 841062 | 3 | 30 | 0.75 | 841047 |
+| 47 | An ninh mạng máy tính | 841119 | 3 | 30 | 0.75 | 841104 |
+| 49 | Kỹ năng nghề nghiệp công nghệ thông tin | 841315 | 3 | 45 | 1.00 | 841040 |
+| 50 | Kiến thức nền tảng về bảo mật | 841324 | 3 | 30 | 0.75 | 841104 |
+| 51 | Phát triển hệ thống nhúng | 841318 | 3 | 30 | 0.75 | 841058 |
+| 52 | Phát triển ứng dụng internet of things | 841320 | 3 | 30 | 0.75 | 841040 |
+| 56 | Các công nghệ lập trình hiện đại | 841072 | 3 | 30 | 0.75 | 841047 |
+| 57 | Seminar chuyên đề | 841073 | 4 | 60 | | 841047 |
+| 58 | Thiết kế hệ thống mạng | 841321 | 3 | 30 | 0.75 | 841104 |
+| 60 | Máy học | 841322 | | 60 | 1.00 | |
+
+HIỆU TRƯỞNG
+PGS.TS Phạm Hoàng Quân
+
+Trưởng Phòng Đào tạo
+TS. Mỵ Giang Sơn
+
+Khoa Công nghệ thông tin
+TS. Phan Tấn Quốc
+
+ỦY BAN NHÂN DÂN TP HỒ CHÍ MINH
+TRƯỜNG ĐẠI HỌC SÀI GÒN
+
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+
+Thành phố Hồ Chí Minh, ngày  tháng  năm 2017
+
+KẾ HOẠCH GIẢNG DẠY NGÀNH CÔNG NGHỆ THÔNG TIN
+HỆ ĐÀO TẠO CHẤT LƯỢNG CAO
+
+Trình độ đào tạo: Đại học
+Ngành đào tạo: Công nghệ thông tin (cấp bằng Kỹ sư ngành Công nghệ thông tin)
+Mã ngành: 7480201
+Hình thức đào tạo: Chính quy, Hệ đào tạo Chất lượng cao
+Thời gian đào tạo: 4 năm, áp dụng từ năm học 2017-2018
+
+| TT | Tên học phần | Mã số HP | Số tín chỉ | Học kỳ |
+|---|---|---|---|---|
+| | | | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| 2 | Tư tưởng Hồ Chí Minh | 861002 | 2 | | | X | | | | | |
+| 3 | Đường lối cách mạng của ĐCSVN | 861003 | 3 | | | X | | | | | |
+| 4 | Tiếng Anh B1-1 | 841311 | 3 | X | | | | | | | |
+| 5 | Tiếng Anh B1-2 | 841312 | 3 | | X | | | | | | |
+| 6 | Tiếng Anh B2-1 | 841313 | 3 | | | X | | | | | |
+| 7 | Tiếng Anh B2-2 | 841314 | 3 | | | | X | | | | |
+| 8 | Pháp luật đại cương | 865006 | 2 | X | | | | | | | |
+| 9 | Giáo dục thể chất 1 | 862101 | | X | | | | | | | |
+| 10 | Giáo dục thể chất 2 | 862102 | | | X | | | | | | |
+| 11 | Giáo dục thể chất 3 | 862103 | | | | X | | | | | |
+| 12 | Giáo dục quốc phòng và an ninh 1 | 862306 | | X | | | | | | | |
+| 13 | Giáo dục quốc phòng và an ninh 2 | 862307 | | X | | | | | | | |
+| 14 | Giáo dục quốc phòng và an ninh 3 | 862308 | | X | | | | | | | |
+| 15 | Giáo dục quốc phòng và an ninh 4 | 862309 | | X | | | | | | | |
+| 17 | Phương pháp NCKH trong công nghệ thông tin | 841324 | 2 | | X | | | | | | |
+| 18 | Giải tích | 841302 | | X | | | | | | | |
+| 19 | Đại số | 841301 | 4 | X | | | | | | | |
+| 20 | Cơ sở lập trình | 841020 | 3 | X | | | | | | | |
+| 21 | Kỹ thuật lập trình | 841040 | 3 | | X | | | | | | |
+| 22 | Kiến trúc máy tính | 841021 | 3 | | X | | | | | | |
+| 23 | Toán rời rạc | 841309 | 3 | | X | | | | | | |
+| 24 | Mạng máy tính | 841104 | 4 | | | X | | | | | |
+| 25 | Lập trình hướng đối tượng (*) | 841044 | 4 | | | X | | | | | |
+| 26 | Lập trình Java | 841107 | | | | X | | | | | |
+| 27 | Phát triển ứng dụng web 1 | 841304 | 3 | | | X | | | | | |
+| 28 | Phát triển ứng dụng web 2 (*) | 841046 | 3 | | | | X | | | | |
+| 29 | Cấu trúc dữ liệu và giải thuật | 841108 | 4 | | | | X | | | | |
+| 30 | Lý thuyết đồ thị | 841310 | 3 | | | | X | | | | |
+| 31 | Cơ sở dữ liệu | 841109 | | | | | X | | | | |
+
+| TT | Tên học phần | Mã số HP | Số tín chỉ | Học kỳ |
+|---|---|---|---|---|
+| | | | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| 32 | Cơ sở trí tuệ nhân tạo | 841110 | 4 | | | | X | | | | |
+| 33 | Công nghệ phần mềm (*) | 841047 | | | | | | X | | | |
+| 34 | Phân tích thiết kế hệ thống thông tin | 841048 | 4 | | | | | X | | | |
+| 35 | Hệ điều hành mã nguồn mở (*) | 841058 | 3 | | | | | X | | | |
+| 36 | Các hệ quản trị cơ sở dữ liệu | 841065 | 3 | | | | | X | | | |
+| 37 | Phát triển ứng dụng trên thiết bị di động (*) | 841114 | 3 | | | | | | X | | |
+| 38 | Kiểm thử phần mềm (*) | 841050 | 3 | | | | | | X | | |
+| 39 | Chuyên đề tốt nghiệp | 841317 | 3 | | | | | | X | | |
+| 41 | Hệ thống thông tin doanh nghiệp | 841068 | 3 | | | | | | | X | |
+| 42 | Đồ họa máy tính | 841116 | 3 | | | | | | X | | |
+| 43 | Nhập môn thị giác máy tính | Mã mới | 3 | | | | | | | X | |
+| 44 | Thương mại điện tử & ứng dụng (*) | 841067 | 3 | | | | | | | X | |
+| 45 | Phân tích và thiết kế giải thuật | Mã mới | 3 | | | | | | | X | |
+| 46 | Quản lý dự án phần mềm (*) | 841062 | 3 | | | | | | | X | |
+| 47 | An ninh mạng máy tính | 841119 | 3 | | | | | | | X | |
+| 48 | Phân tích thiết kế hướng đối tượng | 841111 | 4 | | | | | | X | | |
+| 49 | Kỹ năng nghề nghiệp công nghệ thông tin | 841315 | 3 | | | | | | X | | |
+| 50 | Kiến thức nền tảng về bảo mật | 841324 | 3 | | | | | | X | | |
+| 51 | Phát triển hệ thống nhúng | 841318 | 3 | | | | | | | X | |
+| 52 | Phát triển ứng dụng internet of things | 841320 | 3 | | | | | | | X | |
+| 56 | Các công nghệ lập trình hiện đại | 841072 | 3 | | | | | | | X | |
+| 57 | Seminar chuyên đề | 841073 | 4 | | | | | | | | X |
+| 58 | Thiết kế hệ thống mạng | 841321 | 3 | | | | | | | X | |
+| 59 | ... | | | | | | | | | | |
+| 60 | Máy học | 841322 | | | | | | | | X | |
+
+- Trong chương trình có 20% HP ngành, chuyên ngành được giảng dạy bằng ngôn ngữ tiếng Anh (dự kiến chọn trong số các HP đánh dấu (*) )
+
+HIỆU TRƯỞNG
+PGS.TS Phạm Hoàng Quân
+
+Trưởng Phòng Đào tạo
+TS. Mỵ Giang Sơn
+
+Khoa Công nghệ thông tin
+TS. Phan Tấn Quốc

@@ -1,0 +1,74 @@
+Chương 1. Cơ bản về thiết kế tương tác Người — máy " 
+Chương 2 Phương pháp thiết kế giao diện lấy người dùng làm trung tâm 
+Chương 3, Quy trình thiết kế giao diện 
+Chương 4. Lập trình điều khiển giao diện 
+°2, 841434 Thương mại điện tử & ứng dụng (4) 
+Cung cấp kiến thức về thương mại điện tử hiện đại, giúp sinh viên có thể đưa ra 
+những giải pháp và triển khai những ứng dụng thương mại điện tử cơ bản cho các doanh 
+nghiệp vừa và nhỏ, 
+| 63, 841479 Kiến trúc phần mềm (4) 
+Học phần này giúp cho sinh viên hiểu rõ tầm quan trọng của kiến trúc phần mềm, 
+và qui trình kiến trúc phần mềm, Sinh viên được cung cấp các kiến thức về các kiến thức 
+| phân tán. Message Oriented JavaEE, Service-Oriented 
+Sinh viên có thể dùng các kiến 
+, thức đã học để thiết kế và thực hiện ứng dụng cụ thể 
+F 64 541463 Phát triển ứng dụng trên thiết bị di động nâng cao (4) 
+Học phần này cung cấp các kiến thức về lập trình nâng cao cho thiết bị di động, 
+và cách sử dụng ngôn ngữ lập trình C# cao vào việc triển khai các dự án trên thiết bị di 
+: động. 
+| 
+45
+
+| 65, 841442, Mạng đa phương tiện và di động (4) | 
+| Môn học này cung cấp kiến thức cơ bản về truyền thông đa phương tiện trong | 
+| : mạng có dây và không dây; các ứng dụng, giao thức và tiêu chuẩn liên quan dữ liệu đa 
+| phương tiện. | | 
+| 66, 841479, Kiến trúc phần mềm (4) | 
+| | Học phần này giúp cho sinh viên hiểu rõ tầm quan trọng của kiến trúc phần mềm 
+| và qui trình kiến trúc phần mềm. Sinh viên được cung cấp các kiến thức về các kiến thức 
+: phân tán: Message Oriented, JavaEE, Service-Oriented. Sinh viên có thể dùng các kiến 
+! thức đã học để thiết kế và thực hiện ứng dụng cụ thể. 
+: 67, 841477, Lập trình Game (4) 
+Nội dung học phần này cung cấp nền tảng của thiết kế và phát triển phần mềm 
+game, bao gồm lý thuyết game, quy trình sản xuất game cũng như các kỹ thuật phát triển 
+game ngày nay. 
+| 68, 841417, Mỹ thuật ứng dụng trong CNTT (2) 
+|) Trình bày các kiến thức, các hoạt động sáng tạo mỹ thuật được đưa vào ứng dụng 
+| : trong công nghệ thông tin chẳng hạn dùng trong thiết kế website, thiết kế giao diện, thiết 
+| kế đồ họa. 
+| 69, 841468, Chuyên đề J2EE (4) 
+, Học phần giới thiệu các kiến thức cơ bản thành phần của J2EE, lập trình web với 
+| servlet và JSP, Kiến trúc MVC với Struts, Spring. Sinh viên có thể dùng các kiến thức đã 
+: học để có thể phân tích, thiết kế một hệ thống J2EE hoàn chỉnh. 
+70, 841320, Công nghệ Internet of Things (3) 
+Trình bày các bộ giao thức mạng IoTs hiện đại như IEEE 802.15.4 
+| WPAN/ZigBee, IEEE 802.15.1/Bluetooth, RF4CE/RFID, 6LoWPAN, ulP/ulPv6,...Môn 
+học cũng trình bày các kiến trúc mạng hiện đại khác được sử dụng trong việc phát triển 
+. hạ tầng mạng, topo mạng IoTs hiện đại bao gồm Star, Tree, Clustering, Bus, Ring, Chain, 
+| Sweep, Tributaries-Delta, Mesh, Grid. Thông qua môn học, sinh viên nhận được những 
+nền tảng cần thiết để có thể phát triển các ứng dụng và giải pháp IoTs thông minh nhằm 
+phục vụ tốt hơn, tiện nghi hơn cuộc sống của con người (Ambient- Assisted Living). 
+| 71, 841113, Phát triển phần mềm mã nguồn mở (3) 
+|| Phần mềm nguồn mở hiện đang được sử dụng rộng rãi và là một phần quan trọng 
+|| trong lĩnh vực phần mềm. 
+| Môn Phát triển phần mềm nguồn mở cung cấp cho sinh viên kiến thức về phần 
+7 16 |
+
+mềm nguồn mở, các loại giấy phép nguồn mở, cách phát triển một dự án nguồn mở, cũng 
+như cách khai thác và đóng góp vào một cộng đồng mềm nguồn mở. kiến thức về các mô 
+hình kinh doanh phần mềm nguồn mở, trong đó có sự kết hợp giữa phần mềm nguồn mở 
+và phần mềm độc quyền để tạo ra môi trường kinh doanh hiệu quả và khuyến khích sự 
+đóng góp của cộng đồng. 
+Học phần gồm các chương sau: 
+Chương 1.Giới thiệu 
+Chương 2.Quyền sở hữu trí tuệ và vấn đề cấp phép 
+Chương 3.Phát triển phần mềm sử dụng mã nguồn mở 
+Chương 4.Phát triển phần mềm nguồn mở với CVS 
+72, 841323, Điện toán đám mây (3) 
+Học phần trình bày các khái niệm cơ bản của điện toán đám mây như: khái niệm, 
+mô hình triển khai, mô hình dịch vụ, đặc trưng của các dịch vụ điện toán đám mây, ảo 
+hóa và các thách thức đối với điện toán đám mây; Nguyên lý hoạt động của ảo hóa; 
+nguyên lý xử lý phân tán, minh họa trên một trong số công nghệ nền tảng đám mây. Sinh 
+viên có khả năng phân tích và tư vấn cho doanh nghiệp mô hình dịch vụ điện toán đám 
+mây phù hợp với thông tin doanh nghiệp và kỹ năng quản lý đám mây qua phần mềm mô 
+: phỏng,Normally I can help with things like this, but I don't seem to have access to that content. You can try again or ask me for something else.

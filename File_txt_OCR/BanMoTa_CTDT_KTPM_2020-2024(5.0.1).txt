@@ -1,0 +1,74 @@
+42 
+|
+
+cén cung cp cho sinh cdc kién thie va ky nang khéi phuc dit ligu, dam bao an ninh trong 
+CSDL va c4c wu khuyét diém ctia c4c hinh thire luu trit dit ligu. 
+Bén canh dé, hoc phan con cung cap cho sinh vién kién thirc, tr duy trong viéc 
+chon hya cfc phirong phap giai quyét cdc bai todn lién quan dén CSDL. 
+49, 841462, Phat trién veng dung trén thiét bi di dong (4) 
+Trang bi kién thitc, ki nang cho sinh vién 6 mirc co ban khi budéc vao qua trinh lap 
+trinh trén thiét bi di dong. Sinh vién cé thé xay dung nhiting tmg dung hay game don gian 
+trén thiét bi di déng that. 
+50, 841058, Hé diéu hanh ma nguén mé (3) 
+Mon hoc cung cAp cho sinh vién cdc kién thirc vé kién tric hé diéu hanh ma ngudn 
+mo, cdch van hanh va cdc thao tac trén hé diéu hanh, tir d6 tao nén tang dé sinh vién cé 
+thé phat trién cdc img dung trén do. Déng thoi cung cap kién thite co sé dé tiép thu cdc 
+m6n hoc sau (Quan tri mang, Lap trinh mang, Phat trién img dung ma nguén mé,...) mét 
+cAch dé dang va hiéu qua hon. | 
+| 51, 841324, Phuong phdp luén nghién cieu khoa hoe (2) 
+; Hoc phan cung cap cho ngudi hoc kién thitc can ban vé nghién ciru khoa hoc, hiéu 
+: | duoc nhttng quy trinh va luan cir co ban khi viét dé cuong khoa hoc va tién hanh nghién 
+2 cttu khoa hoc; gitip nguoi hoc biét cdch thu thap tai liéu, xay dung dé cuong va trién khai 
+| thuc hién dé tai nghién ciru, viét b4o céo va bai béo khoa hoc. Mén hoc con giup sinh 
+vien c6 thé viét duge cdc tiéu lun, dé 4n va kha luan tét nghiép. 
+52, 841415, Luét phap va CNTT (2) 
+Cung cap cdc kién thirc vé ludt cong nghé thong tin va cdc quy dinh phap luat 
+trong str dung céng nghé théng tin. 
+53, 841419, Lap trinh web va tng dung (4) 
+Cung cap kién thirc co ban vé phat trién ing dung web bao gém: nguyén tic hoat 
+| dong cia img dung web, ngon ngir thiét ké web HTML, CSS, kh4i niém vé giao dién web 3 
+va mot sé nguyén tac thiét ké web co ban. Hung dan str dung c6ng cu soan thao HTML, i 
+CSS dé thiét ké va chinh stra giao dién img dung web 
+Hoc phan g6m cac chuong sau: © 
+Chuong 1. Co ché hoat déng cia Web ) 
+Chirong 2. Ngén ng HTML 
+Chuong 3. Co ché trinh bay CSS 
+Chuong 4. Thiét ké giao dién 
+43
+
+Chuong 5. Lap trinh phia client | : 
+| 54, 841420, Lép trinh truce quan (4) , 
+| , Cung cAp cho sinh vién nhitng kién thirc co ban vé phuong phap lap trinh trén méi 
+; trudng Windows: co ché quan ly chuong trinh, lép trinh giao dién dd hoa (GUD, lap trinh 
+| | WPF, GDI+, quan Ii tién trinh, déng b6 héa..., tir d6 sinh vién cé kha nang tu xay dung 1 
+i img dung hoan chinh 6 mize d6 vira phai bing ng6n ngit C#. Mén hoc ciing cung cdp cho 
+sinh vién m6t sé kién thitc co ban dé cé thé ty nghién citu ‘cdc ky thuat lap trinh sau hon 
+| tren mi truéng Windows. 
+| 55, 841422, Ngén ngit lép trinh Python (4) 
+! Ngon ngit lap trinh Python 14 m6t mén hoc ty chon quan trong dé hé tro cho dinh 
+huong theo hudng dit liéu dn va khoa hoc dit liéu thuéc linh vc Céng nghé thong tin. 
+Mé6n hoc gom cac n6i dung nhu sau: (1) Gidi thiéu khdi ngén ngir lap trinh Python. (2) 
+: C&c thanh phan trong ng6n ngf lap trinh Python. (3) Nguyén ly huéng déi tuong trong 
+: Python. (4) Cac thu vién phé bién nhat hé tro lap trinh trong Python. (5) Xay dung céc 
+| : img dung bang Python. 
+: 56, 841423, Ngén ngit lap trinh C# (4) 
+| GiGi thiéu m6t sé kién thirc chuyén su va ky thudt lap trinh huéng déi tuong tng 
+| quat trong C#. Phuong phap str dung mét sé cau tric dir liéu trong C#. Mét sé ky thuat 
+xay dung img dung trong .NET: Design Pattern va Plug In. 
+57, 841107, Ngén ngit lép trinh Java (4) , 
+| Trang bi cho sinh vién k¥ nang xay dyng chuong trinh img dung quan ly don gian 
+dira trén céng nghé Java. 
+: Hoc phan gém céc chuong sau: 
+Chuong 1. Lap trinh Java can ban 
+, Chuong 2.L4p trinh Hung déi tuong véi Java 
+| Chuong 3.Lap trinh Giao dién dé hoa (Winform) 
+Chuong 4.Két néi Co sé dit ligu 
+Chuong 5.Gi6i thiéu JSP va ServLet | 
+| 58, 841424, Phuong phaép mé hinh héa (3) 
+| Trinh bay cdc kién tnic, nén tang vé cdc phuong phép m6 hinh héa thong tin, tri 
+, thir, biéu dién van dé va 10i giai, m6 hinh héa hé théng. Sinh vién tiép cAn v6i cdc cdc 
+| ! phuong phap mé hinh héa va biéu dién van dé nhu m6 hinh héa va biéu dién dé ligu, m6 
+\ hinh héa va biéu dién quan hé, m6 hinh héa va biéu dién tién tinh, m6 hinh héa va biéu 
+;
+
+ign tri thite | SI 541429 Nhép On an loan hong tin (3) Hoc phan “ung cép cho SInh vién o4. bai todn an (0an théng tin © ban, va og. ky thuat dé pia: quyét Ching nhy ma héa, chy KY dign ty ham bam ya Ma chime thuc,... Ty d6 hiéy direc cf 8180 thite bao at va cacy thiét ké og. hé théng thong tin an toan 60, 641464 Lép Tinh Wep va ting dung nang cap (4) Cung cp Cho sinh Vien kiép thitc yé lap trinh ung dung web. Sau kni hoe xong Sinh viép hiéy duoc qua trinh xay dung m6t ung dung web, hiéy va c6 kha Nang lap trinh 180n not Dhia Client Wavascrint) Va phia Server (PHP), Huéng dan lap trinh Website d6ng PHp VOI co sé dt ligy M YSQL, 6L, 541487, Lhiéy pb 8120 dién (4) Cung CAD cho sinh viép Kién this Vé thigs ké giao dién Phan mam Sau khj hoc XOng, sinh Vien c6 kién thire cg ban ya nganh khoa hoc wong téo hguoj - may, hid) qua Tinh thié ké 81a0 diéy Phan mém, Va cdc nguyén 8. dinh gig 8120 dién, o¢ kha Nang sy> dung Cong cu hg To dé thidt Kd 8140 diép Phan mém theo qui tinh : Hoc phan gdm °c chuong say. ‘ 

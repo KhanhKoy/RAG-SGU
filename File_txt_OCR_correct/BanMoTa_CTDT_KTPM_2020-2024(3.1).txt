@@ -1,0 +1,114 @@
+| 32 | 841022 [Hệ điều hành 2 eb eege Errno [aap oleae i gay ——— Le Pela To TT arene peng eit 36 | 841044 [ Phương pháp lập trình hướng đối tượng 7 MT fr Pat | 37 | 841109 | Cơ sở dữ liệu — eee ale [soos age erp Cepia ea Kiến thức ngành Se Các học phần bắt buộc | EET aS ig FT eb | Stata la es * Pee afar Sea eae bade feta Pa Ea “Saar | Bd ng ng POEL argo agp fal faa Khóa luận tốt nghiệp( hay các học phần thay thế) an Mim PataT a Ta 44 ] 841099 [Khóa luận tốt nghiệp at TT se B99 ad se fatter att 5 an Sinead re Eat ena pag} Pea ag g | 47 [841476 _| Đồ án chuyên ngành _ a eet Tf . Các học phần tự chọn - Aa fae fata a gy  [e Citter[oet aieteosiaem ——— (Sere | Bel ne ge aay fa are Beenie ne’ TELL Da te Sef aap en ai an igs PEPE LE Sa ce EEE 3 aay pate Web ing PEPE Pa fe tata SL ae pee can $F IM [df - [eee iam EPI Tete Sane peitese ie FETE ee Se aap iets FEE eT ee SE $2.1 841428 "Nhập môn an toàn thông tin ee a Kiến thức chuyên ngành . ACME [TET | a 4 4 Chuyên ngành 1: Lập trình Web và Ứng dụng eRe
+; Các học phần bắt buộc —— HE Sr Bag eee gages FEET eer Pini oye ie app any fem dee gaeg —— TREE etc] Gamage ae lamin lala br i Chuyên ngành 2. Phát triển Ứng dụng di động SSE TE [Tg a ee sles [eS arrunvearas ith 27
+
+|! 841442 | Mạng đa phương tiện và di động
+| (66 | 841479 [Kiến trúc phần mềm —_——~S~s MPL | | MLL [| | 841477 , |; Các học phần tự chọn | ptt | tet ty | | 68 | 841417 | Mỹ thuật ứng dụng trong CNTT | |69 | 841468 | Chuyên đề J2EE
+|: 841320 _| Công nghệ Internet of Things | 841113
+841323
+| 841431
+841467
+841470
+| 841411
+! 841410 841120 | An toàn và bảo mật dữ liệu trong HTTT
+841412 | Nguyên lý và phương pháp lập trình Fao 841068 Hệ thống thông tin doanh nghiệp | 841434 | Thương mại điện tử & ứng dụng |. 841407 | Các hệ quản trị cơ sở dữ liệu
+Chuyên ngành Lập trình web và
+: | Tổng số tín chỉ tối thiểu phải tích lũy ứng dụng :150/223
+yi (Không tính GDTC và GDQPAN) Chuyên ngành phát triển ứng dụng
+di động:150/223
+, (Sử dụng một trong các phương án: H (đáp ứng cao), M (đáp ứng trung bình), L (đáp ứng
+| r 2
+thấp), để ghi vào ô được chọn).
+15. Kế hoạch giảng dạy ngành Kỹ thuật phần mềm
+| Bảng 11. Kế hoạch giảng dạy ngành KTPM
+. Số tín HỌC KỲ Mã học TT | Mã HP _ Tên Học phần chỉ phần
+ay2[a[s[s[6]7[@ [9] tre | I. Khối kiến thức giáo dục đại cương 20/20
+(Không tính GDTC và GDQPAN)
+| Các học phần bắt buộc | 332 {oC
+861301 | Triết học Mác—Lênin | 3 |x| | | | | 1] 11 ) Kinh tế chính trị Mác—Lênin | 2 | |x| || [1] [| 861301 | 861303 | Chủ nghĩa xã hội khoa học 2 {[ | Tx] | [| 7]. [861302
+861304 | Tư tưởng Hồ Chí Minh | 2 | | | [x] |||] [861303 861305 | Lịch sử Đảng Cộng sản Việt 2 x 861303 : 5 Nam | , |
+! wk . Điểm
+© fs [eo rian = TCTs i 866102 |Tiếng Anh 2 ss Cs|C 2 || x | TT CC [866101 | Ca L866103 “Tiếng Anh 3 3 ELLE 866102 | |
+| 3
+! |
+
+[fie [a es 13 | 07 | Giáo dục Quốc phòng và an ninh ee
+Giáo dục quốc phòng mm FH
+GET eee PEA
+C 862409 | Giáo dục quốc phòng | 7] Ty
+Chọn 2 trong 10 học phần | a P|
+[15 | Chọn 2 trong 10 học phần quốc phòng um a a =
+— SCH =
+fi [Bóng bàn 1 | 6
+Ait [Bóng bàn 2 Lf sr
+[1s [Bóng đá 1 OTT ese
+20 [B0CH12 . Bóng chuyền 2 RH rt YT
+II. Khối kiến thức giáo dục chuyên nghiệp Roper
+. Giáo dục chuyên nghiệp PEEEEH EE
+Các học phần bắt buộc pessssaerae
+[27 | Giải tích 2 — CA
+02 ut 8
+SLs esse — Peery 01
+ba fees PEER
+ete seas —— SECeesesess=
+hi ar fee SSecrsseesse™
+a — PT | I |
+El soeceataeate
+pe se Seeeesserise Phương pháp mô hình hóa ee x] eo
+ane fo ina Raa ae,
+Các học phần tự chọn re | Po
+[Các học phần 4 [| a] | ee
+Pe [st pe fo
+ates ee — TE :
+104 Ứng mở 8/7 |x | |
+8 g nghệ dm 0 ||
+———— oH u
+FREE =a
+29
+
+(fe few Tere TTT TTT TT Toe : 43 | 841070 [Thực tập tốt nghiệp | 6 | | | | | 1 Ixlxlxl |
+| [44 | 841099 |Khóa luận tốt nghiệp | io | | 1 11. 1. [xIlx]
+I 45 | 841073 |Seminar chuyên đề «| 3_ | |... 1.1] : [46 | 841072 | Các công nghệ lập trình hiện đại | 3 ||| 11 1.1 1xixl 47 | 841476 |Đồ án chuyên ngành «| a || | |. 11 1xlxl [Các học phần tự chọn ss ”™~ti tw | SStCSsSSCSSS 48 | 841407 | Các hệ quản trị cơ sở dữ liệu | 4 | | | [x] 111]. ] 841109
+49 | 841058 [Phát triển phần mềm mã nguồn mở |g | TTT] dep PT] | 50 | 841058 [Hệ điều hành mã nguồn mở | 3 1-11 IxP 1111.1.
+[a [oven Termeni To TTT 52 | 841418 |Luật pháp và CNTT | 2 | 1-11.11. 101.1. 53 | 841419 | Lập trình Web và ứng dụng | 4 || 1xf.1 1 11.1.1 841020 | Lập trình trực quan a Ngôn ngữ lập trình Python | 4 | | [x|| |)... 1. |, 56 | 841423 | Ngôn ngữ lập trình C# | 4 | | |). 11 1101 ! 57 | 841107 | Ngôn ngữ lập trình Java|4 || | 1.Ixl 1 1101 | 58 | 841424 | Phương pháp mô hình hóa | 3 ||| || 1111.1. | 59 | 841428 | Nhập môn an toàn thông tin | 3 | | | 111.1111.
+{| 106
+|
+[Các học phần bắt buộc SSsSs—s=é—‘t ww |S
+| 60 | 841480 | Lập trình Web và ứng dụng Tg | TT [x] | |] [J 841480 | 61 | 841481 | Thiết kế giao diện '(|4||||1Ixl1.1.1. [62 | 841434 | Thương mại điện tử & ứng dụng| 4 || 1-1 | lxP 111. 63 | 841479 | Kiến trúc phần mềm «(| a || || 1 1x] 1 | 841047 | [ Chuyên ngành 2. Phát triển Ứng dụng di động | 340] SOsCS™C~<“Ct:~C‘“‘<CS~SsC*‘:C~*S [Các học phần bắt buộc  —ss—ss~Cid aww | SSS
+foo [841482] « TTT TTT TTT i động nâng cao
+| [65 | 841442 | Mạng đa phương tiện và di động| 4 | | ||| Ix! 11.1. 66 | 841479 | Kiến trúc phần mềm «| 4 ||}. 1txl 111.1 841047 | 67 | 841477 |Lập trình Game +a | |||. ix) |.
+: 68 | 841417 [Mỹ thuật ứng dụng trong CNTT | 2 | | 1 11 ]x]xlxlxl P69 | 841468 |Chuyên đề J2EE «| a |_| ||| |xlxlxlx] 70 | 841320 | Công nghệ Internet of Things | 3 | 1-111 1xIx|xlxl
+[Ln Ligeti TTT alee i . Bano \ (72 | 841323 | Điện toán đám mây __|3||.1.| | lxlxlxlx] 1
+30
+| |
+
+eet BE ENS
+73 | 841431 | Quản lý dự án phần mềm | 4 | | | | [ [x{x|x|x}
+[74 | 841467 [Công nghệ .NET Ss || 4 | | | rf dT [xi xi xix]
+75 | 841470 [Tương tác người máy | 4 | | | | [ [xixix[x|
+76 | 841411 [Quản trị mạng | 4 | | | if [x{x{x[x|x|
+rrr 841410 [An ninh mạng máy tính | 4 | [| [ t fxtx[ ate
+SS a ee Ts [we [Regione TTT | a 80 | 841068 [Hệ thống thông tin doanh nghiệp| 3 | | [| | | |x|x|x|x{ 841048 |
+rat | 841434 | Thương mại điện tử & ứng dụng | 4 | | | || [x}x[x|x| 841109 82 | 841407 [Các hệ quản trị cơ sở dữ liệu | 4 | | | [ | [x[x|x|x| 841109
+Ghi chú: Học kỳ phụ được tính gộp vào học kỳ chính kế trước.
+16. Mô tả các học phần
+I. Khối kiến thức giáo dục đại cương
+1, 861301, Triết học Mác — Lênin (3)
+Chương một trình bày những nét khái quát nhất về triết học, triết học Mác - Lênin
+và vai trò của triết học Mác - Lênin trong đời sống xã hội. Chương hai trình bày những
+nội dung cơ bản của chủ nghĩa duy vật biện chứng, gồm các vấn đề: vật chất và ý thức,
+, phép biện chứng duy vật, lý luận nhận thức. Chương ba trình bày những nội dung cơ bản
+của chủ nghĩa duy vật lịch sử, gồm các vấn đề: hình thái kinh tế - xã hội, giai cấp và dân
+tộc, nhà nước và cách mạng xã hội, ý thức xã hội và con người.
+Triết học nghiên cứu vấn đề cơ bản: mối quan hệ biện chứng giữa vật chất và ý
+| thức, những mối liên hệ phổ biến và những quy luật chung nhất của giới tự nhiên, xã hội,
+tư duy. Với vai trò là hạt nhân lý luận của thế giới quan, triết học giải quyết và cải tạo
+những vấn đề thực tiễn đặt ra trong thế giới.
+2, 861302, Kinh tế chính trị Mác — Lênin (2)
+. Kinh tế chính trị Mác - Lênin là một trong ba bộ phận cấu thành của chủ nghĩa
+Mác - Lênin, góp phần hình thành cho sinh viên thế giới quan khoa học và nhân sinh r
+quan cách mạng trong nhận thức và hoạt động thực tiễn. |
+Nội dung gồm 6 chương, trong đó chương 1 bàn về: đối tượng, phương pháp và chức ;
+năng của kinh tế chính trị Mác - Lênin. Từ chương 2 đến chương 6 bàn về những nội dung lý ;
+luận cốt lõi của kinh tế chính trị Mác - Lênin trong bối cảnh mới. Cụ thể: Hàng hóa, thị
+trường và vai trò của các chủ thể tham gia thị trường; Giá trị thặng dư trong nền kinh tế thị
+trường; Cạnh tranh và độc quyền trong nền kinh tế thị trường; Kinh tế thị trường định hướng

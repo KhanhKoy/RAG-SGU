@@ -1,0 +1,48 @@
+37
+
+| các số đặc trưng của mẫu bằng máy tính bỏ túi, bảng Excel; vận dụng thống kê vào phân |
+| tích và xử lý số liệu thực nghiệm trong khoa học tự nhiên, kinh tế, kĩ thuật và khoa học :
+| xã hội.
+26, 841401, Giải tích 1 (3)
+| | Học phần Giải tích 1 cung cấp các kiến thức cơ bản về giới hạn, liên tục, phép tính
+| vi tích phân của hàm một biến, chuỗi số, chuỗi hàm. Đây là những kiến thức quan trọng
+| cần thiết cho sinh viên các ngành vật lý, kỹ thuật, ...để có thể hiểu và giải quyết các vấn
+đề chuyên ngành.
+: 27, 841406, Giải tích 2 (3)
+Học phần nhằm trang bị cho sinh viên các kiến thức cơ bản về không gian R^n, sự
+| khả vi và vi phân của hàm nhiều biến, cực trị hàm nhiều biến, tích phân bội, tích phân
+| đường, tích phân mặt, và phương trình vi phân. Bên cạnh đó, môn học tích hợp giảng dạy
+{| các kỹ năng suy luận logic, đặt và giải quyết vấn đề, đồng thời trang bị lượng kiến thức
+, cơ sở quan trọng học tốt các môn học chuyên ngành.
+| 28, 841402, Đại số tuyến tính (3)
+| Học phần giúp sinh viên thực hiện thành thạo việc giải các bài tập về ma trận, định
+: thức, hệ phương trình tuyến tính, không gian véc tơ, ánh xạ tuyến tính, chéo hóa ma trận;
+i, Vận dụng được kiến thức Đại số tuyến tính phân tích một số mô hình ứng dụng toán học
+| trong các lĩnh vực công nghệ thông tin. Bên cạnh đó, môn học còn trang bị cho sinh viên
+: các kỹ năng vận dụng tư duy Toán học, lập kế hoạch và quản lí thời gian trong thực hiện
+| chủ đề nghiên cứu, đồng thời giúp sinh viên rèn luyện thái độ ham học và học tập suốt đời.
+| 29, 841020, Cơ sở lập trình (3)
+Học phần Cơ sở lập trình trình bày một số vấn đề cốt lõi của một ngôn ngữ lập
+| trình- chọn ngôn ngữ C/C++ để minh họa cho các vấn đề lý thuyết liên quan. Học phần
+| này tập trung vào các chương sau: Chương Thuật toán - trình bày một số cách biểu diễn
+| thuật toán, giới thiệu một số thuật toán căn bản. Chương Mở đầu về ngôn ngữ lập trình -
+trình bày các thành phần căn bản của một ngôn ngữ lập trình như các lệnh nhập/xuất dữ
+liệu, lệnh gán, biểu thức,... với ngôn ngữ C/C++. Chương Các cấu trúc điều khiển - trình
+bày các cấu trúc rẽ nhánh, các cấu trúc lặp. Chương Chương trình con - trình bày cách
+thiết kế và sử dụng chương trình con. Chương Mảng trình bày về cách sử dụng mảng một
+. | chiều, mảng hai chiều, mảng nhiều chiều. Chương Kiểu dữ liệu có cấu trúc (bản ghi)-
+trình bày cách tạo kiểu dữ liệu có cấu trúc theo yêu cầu.
+. 38
+
+30, 841393 Kỹ thuật lập trình (4)
+Học phần Kỹ thuật lập trình gồm 5 chương trình bày các kiến thức tiếp nối của học phần Cơ sở lập trình, bao gồm : Kỹ thuật lập trình đệ quy, Kỹ thuật lập trình con trỏ, Kỹ thuật lập trình ký tự và chuỗi ký tự, Kỹ thuật lập trình với tập tin văn bản, một số kỹ thuật lập trình nâng cao.
+Học phần này giúp người học hoàn thiện và nâng cao kiến thức về ngôn ngữ lập trình, giúp người học rèn luyện nhằm nâng cao tư duy về kỹ thuật lập trình
+31, 841021, Kiến trúc máy tính (3)
+Học phần bao gồm 9 chương trình bày các kiến thức (1) Khái niệm, thuật ngữ liên quan đến máy tính điện tử; (2) Các hệ đếm, cách biểu diễn số, biểu diễn ký tự, biểu diễn số BCD. (3) Một số cấu trúc tổng quát tham số (MTĐT, CPU, BUS) và tập lệnh; (4) Tối ưu khi thiết kế mạch và vẽ được sơ đồ mạch logic số dựa trên các cổng và đại số Boole; (5) Bộ nhớ ngoài và (6) Hệ thống vào/ra Nắm vững kiến thức học phần này là điều kiện để sinh viên học tiếp các học phần về hệ thống (Hệ điều hành, mạng máy tính). Ngoài ra, | học phần còn giúp sinh viên quản lý tốt phân hệ nhớ khi học lập trình và cơ sở dữ liệu, : Bên cạnh đó, môn học tích hợp giảng dạy các kỹ năng tư duy như phản biện và khái quát : hóa, giải quyết vấn đề, cài đặt phần mềm và kỹ năng mềm như làm việc nhóm, tìm kiếm : và tổng hợp thông tin, viết báo cáo bài tập lớn, soạn thảo và trình bày bài thuyết trình. Thêm vào đó là sự hình thành đạo đức nghề nghiệp về chuyên ngành của SV. Đây là học phần thuộc khối Kiến thức cơ sở cho sinh viên ngành Công nghệ thông tin hoặc Kỹ thuật phần mềm,
+32 841022 Hệ điều hành (3)
+Học phần này nhằm giúp sinh viên hiểu được vai trò của hệ điều hành trong hệ thống máy tính, nắm được cấu trúc cơ bản của một hệ điều hành, nguyên lý làm việc của hệ điều hành và các tương tác của hệ điều hành với người dùng,
+| 33, 841403, Cấu trúc rời rạc (4)
+i Học phần bao gồm 6 Chương trình bày các kiến thức (1) Mệnh đề. Vị từ, lượng từ.
+i Sự tương đương logic và các quy tắc suy luận trong mệnh đề và lượng từ, các phương pháp chứng minh mệnh đề và lượng từ; (2) Tập hợp và ánh xạ, độ tăng của hàm số, (3) Các
+; Phương pháp và kỹ thuật đếm, chỉnh hợp và tổ hợp; (4) Hệ thức truy hồi, các phương
+: Pháp giải hệ thức truy hồi, hàm sinh và ứng dụng- (5) Quan hệ hai ngôi, nhiều ngôi, quan hệ tương đương. thứ tự, dàn; (6) Đại số Boole và hàm Boole, các cổng logic, đa thức tối tiểu. Bên cạnh đó, môn học tích hợp giảng dạy các kỹ năng lập luận chặt chẽ, ngắn gọn

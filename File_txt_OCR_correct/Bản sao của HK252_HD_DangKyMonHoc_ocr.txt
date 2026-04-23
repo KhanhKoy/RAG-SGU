@@ -1,0 +1,85 @@
+TRƯỜNG ĐẠI HỌC SÀI GÒN
+PHÒNG ĐÀO TẠO
+Số: 46 /HD-ĐT
+
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Thành phố Hồ Chí Minh, ngày 17 tháng 11 năm 2023
+
+HƯỚNG DẪN
+Một số nội dung về đăng kí môn học trực tuyến
+
+1. Quy trình đăng kí môn học (ĐKMH)
+SV thực hiện ĐKMH trực tuyến qua website theo trình tự sau:
+Bước 1: Xem các thông tin cần thiết về chương trình đào tạo, kết quả học tập các học kì trước, sổ tay ĐKMH để chuẩn bị các học phần cần đăng kí.
+Bước 2: ĐKMH chính thức (02 ngày).
+Bước 3: ĐKMH bổ sung (01 ngày).
+Bước 4: Đóng học phí theo thông báo từ phòng Kế hoạch - Tài chính.
+Bước 5: Xem thời khóa biểu chính thức.
+
+2. Chuẩn bị danh sách các học phần cần đăng kí
+a) SV xem/tải các văn bản sau:
+| TT | Nội dung | Nguồn tra cứu/ tham khảo |
+|---|---|---|
+| 1 | Xem chương trình đào tạo (CTĐT), Kế hoạch giảng dạy để xác định các học phần cần đăng kí theo tiến độ, chú ý điều kiện học trước của các môn học. | Trang web phòng Đào tạo, trang web của Khoa, Giảng viên Cố vấn học tập |
+| 2 | Thời khóa biểu ĐKMH (sổ tay ĐKMH) của các môn | Trang web phòng Đào tạo, Trang thông tin đào tạo, chức năng Xem điểm |
+| 3 | Danh sách các học phần đã tích lũy hoặc chưa đạt (điểm F) để đăng kí học lại, thi lại hoặc học tự chọn | Trang thông tin đào tạo, chức năng Xem điểm |
+
+b) Kiểm tra tài khoản ĐKMH
+SV kiểm tra bằng cách đăng nhập vào trang thông tin đào tạo hoặc nếu quên mật khẩu thì liên hệ email phòng Đào tạo:
+p_daotao1@sgu.edu.vn.
+
+2. ĐKMH chính thức (02 ngày)
+2.1 Đăng nhập:
+Trang web phòng Đào tạo: http://daotao.sgu.edu.vn
+Trang thông tin đào tạo: https://thongtindaotao.sgu.edu.vn
+SV đăng nhập trang thông tin đào tạo để ĐKMH trong khung thời gian đăng kí học phần (07H00 - 24H00) và trong ngày đăng kí của Khoa/SV.
+Ngoài thời gian ĐKMH của Khoa, SV hạn chế đăng nhập để tránh gây quá tải server.
+Sinh viên chỉ được dùng một trong số các thiết bị: máy tính, laptop, máy tính bảng hoặc điện thoại để đăng kí và chỉ đăng nhập tài khoản trên một trình duyệt duy nhất. Đồng thời, điều chỉnh ngày tháng (Date/Time) trên thiết bị theo chế độ cập nhật tự động để không bị nhầm ngoài thời gian ĐKMH.
+SV không sử dụng các công cụ hỗ trợ ĐKMH được quảng cáo trên mạng, ảnh hưởng đến việc bảo mật thông tin cá nhân SV.
+
+2.2 Đăng kí học phần:
+a) SV chọn đăng kí các học phần chuyên ngành mở theo đúng tiến độ của lớp/ngành - khoa của mình. SV vào tính năng Xem thời khóa biểu học kỳ, chọn xem Thời khóa biểu lớp. Ví dụ: SV ngành Sư phạm Toán, lớp DS E123 L, khóa 23 sẽ chọn các nhóm/lớp: có tên Lớp là DRE123x.
+b) Sau khi SV đăng kí các học phần chuyên ngành, SV đăng kí các học phần môn chung: SV lọc môn học theo mã học phần (86xxxx) để chọn nhóm/lớp học phần tương ứng. SV xem kỹ thời gian bắt đầu và kết thúc của học phần trước khi chọn đăng kí (các khoa có biểu đồ thời gian học khác nhau).
+
+2.3 Ghi nguyện vọng mở thêm sĩ số:
+Sử dụng chức năng Ghi nguyện vọng ĐKMH các học phần ở nhóm/lớp. Sau khi kết thúc đợt đăng kí chính thức, căn cứ số nguyện vọng của SV và sức chứa của phòng học, Phòng Đào tạo thực hiện:
+- Mở thêm sĩ số các nhóm/lớp hoặc trình Ban Giám hiệu mở thêm nhóm/lớp đối với các học phần môn chung để SV đăng kí trong đợt ĐKMH bổ sung.
+- Chuyển số nguyện vọng các học phần chuyên ngành về khoa chuyên môn để khoa đánh giá, phù hợp với các khoa/ngành đề xuất mở thêm sĩ số để SV đăng kí trong đợt ĐKMH bổ sung.
+
+2.4 Hủy kết quả ĐKMH
+Sau đợt ĐKMH chính thức, Phòng Đào tạo thống kê và ban hành thông báo:
+a) Hủy kết quả ĐKMH các nhóm/lớp có số lượng SV đăng kí ít, không đảm bảo số lượng tối thiểu mở nhóm/lớp.
+b) Hủy kết quả ĐKMH các SV đăng kí sai học phần trong CTĐT.
+c) Danh sách các nhóm học phần mở bổ sung.
+
+3. ĐKMH bổ sung (01 ngày)
+- Trong đợt ĐKMH bổ sung, SV chỉ được đăng kí thêm học phần khác, không thể hủy (xóa) học phần đã chọn (bao gồm cả học phần mới chọn trong đợt ĐKMH bổ sung).
+- SV thuộc các nhóm/lớp bị hủy ở đợt ĐKMH chính thức sẽ thực hiện đăng kí lại vào các nhóm/lớp còn chỗ (nếu có nhu cầu) trong đợt ĐKMH bổ sung. Trường hợp các SV này không thể đăng kí lại vào các nhóm/lớp vì trùng thời khóa biểu, SV gửi email hoặc đến trực tiếp Phòng Đào tạo (C007) kiểm tra, sắp xếp nhóm/lớp các học phần bị trùng thời khóa để có thể đăng kí học phần này.
+- Sau khi kết thúc thời gian ĐKMH bổ sung, Phòng Đào tạo chỉ giải quyết cho SV được đăng kí bổ sung nếu có lý do chính đáng, có đơn đính kèm và xác nhận của Khoa/Ngành.
+
+4. Đóng học phí
+4.1 SV sử dụng chức năng Xem học phí để xem tổng học phí (còn nợ) trong học kì. SV đóng học phí theo thông báo, hướng dẫn của phòng Kế hoạch - Tài chính.
+- Sau thời hạn đóng học phí, phòng Kế hoạch - Tài chính ban hành thông báo về việc SV chưa hoàn tất học phí của học kì. Nếu có thắc mắc về danh sách, SV liên hệ với Phòng Kế hoạch - Tài chính, (phòng HB.006) hoặc gửi email: p_kehoachtaichinh@sgu.edu.vn để kiểm tra.
+4.2 Hủy kết quả ĐKMH của sinh viên nợ học phí
+Phòng Đào tạo sẽ hủy kết quả ĐKMH đối với những SV nợ học phí theo danh sách nợ học phí của Phòng Kế hoạch - Tài chính, SV sẽ không xem được thời khóa biểu, không có tên trong danh sách nhóm/lớp chính thức, bảng điểm, lịch thi...
+- Phòng Đào tạo sẽ gửi tin nhắn thông báo về hủy ĐKMH vào tài khoản SV trên trang thông tin đào tạo, do đó SV cần kiểm tra hộp thư/thông báo thường xuyên.
+
+5. Xem thời khóa biểu chính thức
+SV xem TKB chính thức theo thông báo ĐKMH, trường hợp không xem được (bị hủy), bị thiếu học phần, SV liên hệ phòng Đào tạo để kiểm tra.
+Trường hợp SV muốn khôi phục kết quả ĐKMH, SV làm đơn khôi phục ĐKMH theo thông báo từ Phòng kế hoạch Tài chính. Sau thời hạn này, Phòng Đào tạo không xử lý khôi phục ĐKMH với bất kỳ lý do nào.
+
+6. Lưu ý khác
+Trong trường hợp SV muốn hủy học phần sau khi kết thúc thời gian ĐKMH SV làm đơn rút học phần về Phòng Đào tạo từ tuần thứ 1 đến tuần thứ 3 của học kì.
+Lưu ý: Các học phần mà SV xin rút sẽ không được hoàn trả học phí. SV vẫn có tên trong danh sách lớp và danh sách thi, bảng điểm được hiển thị chữ “R” tại học phần bị rút.
+
+Trên đây là hướng dẫn thực hiện quy trình đăng kí môn học, Nhà trường đề nghị các khoa/ngành và các đơn vị liên quan triển khai thực hiện nghiêm túc./.
+
+Nơi nhận:
+- BGH (để báo cáo);
+- Các đơn vị (để thực hiện);
+- Lưu VT, ĐT.
+
+TRƯỞNG PHÒNG
+(Đã ký)
+ThS. Cao Minh Thành

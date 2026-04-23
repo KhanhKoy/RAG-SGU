@@ -1,0 +1,44 @@
+37
+
+| cdc sO dic trumg cla mau bang méy tinh bé tii, bang Excel; van dung théng ké vao phan | 
+| tich va xit ly s6 liéu thuc nghiém trong khoa hoc tu nhién, kinh té, ki thuat va khoa hoc : 
+| xa hGi. 
+26, 841401, Gidi tich I (3) 
+| | Hoc phan Giai tich 1 cung cap cdc kién thirc co ban vé gidi han, lién tuc, phép tinh 
+| vi tich phan cia ham mét bién, chudi s6, chudi ham. Day 1A nhiing kién thir quan trong 
+| can thiét cho sinh vién cdc nganh vat ly, ky thuat, ...d4 c6 thé hiéu va gidi quyét cdc van 
+dé chuyén nganh. 
+: 27, 841406, Gidi tich 2 (3) 
+Hoc phan nham trang bi cho sinh vién cdc kién thitc co ban vé khong gian 0", su 
+| kha vi va vi phan cia ham nhiéu bién, cuc tri ham nhiéu bién, tich phan bdi, tich phan 
+| duong, tich phan mat, va phuong trinh vi phan. Bén canh d6, m6n hoc tich hop giang day 
+{| cdc k¥ nang suy luan logic, dat va giai quyét van dé, déng thdi trang bi luong kién thitc 
+, co sé quan trong hoc tét céc m6n hoc chuyén nganh. 
+| 28, 841402, Bai sé tuyén tinh (3) 
+| Hoc phan giup sinh vién thyc hién thanh thao viéc giai cAc bai tap vé ma tran, dinh 
+: thirc, hé phuong trinh tuyén tinh, khong gian véc to, anh xa tuyén tinh, chéo héa ma tran; 
+i, Van dung dugc kién thitc Dai sé tuyén tinh phan tich mét sé m6 hinh ung dung toan hoc 
+| trong cac linh vc cong nghé théng tin. Bén canh d6, m6n hoc con trang bi cho sinh vién 
+: cac k¥ nang van dung tu duy Toan hoc, lap ké hoach va quan li thoi gian trong thuc hién 
+| chi dé nghién ciru, déng thdi gitip sinh rén Iuyén théi 46 ham hoc va hoc tap suét di. 
+| 29, 841020, Co’ sé lap trinh (3) 
+Hoc phan Co sé lap trinh trinh bay mot sé van dé cét 16i cha mét ng6n ngit lap 
+| trinh- chon ngén ngit CIC ++ dé minh hoa cho cdc van dé ly thuyét lién quan. Hoc phan 
+| nay tap trung vao cdc chuong sau: Chuong Thuat to4n - trinh bay mét sé c4ch biéu dién 
+| thuat todn, gidi thigu m6t s6 thuat todn can ban. Chuong Mé dau vé ngén ngit lap trinh - 
+trinh bay cdc thanh phan can bancta mét ng6n ngit lap trinh nhu cdc lénh nhap/xuat dir 
+liéu, 1énh g4n, biéu thitc,... voi ng6n ngit C/C ++ .Chuong Céc cAu tric didéu khién - tinh 
+bay cdc cu tric ré nhénh, cdc cu tric lap. Chuong Chuong trinh con - trinh bay cach 
+thiét ké va sir dung chuong trinh con. Chuong Mang trinh bay vé c4ch st dung mang mot 
+. | chiéu, mang hai chiéu, mang nhiéu chiéu. Chuong Kiéu dit liéu c6 cdu tric (ban ghi)- 
+trinh bay c4ch tao kiéu dit liéu cé cau tric theo yéu cau. 
+. 38
+
+50, 841393 1S thuge lap trinh (4) Hoc phan KY thuat lap trinh gém 5 chuong trinh bay cdc kién thitc tiép né; Cla hoc phan Co sé lap Tinh, bao gém : Ky thuat lap trinh dé qui, Ky thuat lap trinh CON tré, KY thuat lap trinh ky ty va chusi ky ty KY thuat lap trinh v6; (4p tin van ban, mét sé ky thuat lap trinh nang cag. 
+Hoc phan nay Sitip Nguoi hoc hoan thién ya nang cao kién thitc vé ngon ngit lap trinh, Gitip NSUOi hoc rap luyén nham nang cao py duy vé ky thuat lap trinh 31, 541021, Kid, Tie mdy tiny (3) Hoc phan bao gdm 9 chuong trinh bay ca kién thite (1) Khai niém, thuat het liép quan dén may tinh digp tr; (2) Cao bE dém, cacy biéu dig 86, biéy dién ki ny biéu diy 86 BCD. (3) M6t 86 ody Tuc tong quae tham sé (MTDT. CPU, BUS) ya ‘4p 1énh; (4) Téi WU Khi thiét Ké ach va ye duge cg Mach logic sé dua trén cf cong ya dai sé Boolen; (S) B6 nhe "804i va (6) He thong vao/pa Nam vung kién thrre hoc phan nay 1a diay kién dé sinh Vien hoc tiép Cfo hoc phan ya hé théng (HE diéy hanh, mang méy tinh). Neoaj ra, | hoc phan con ip sink vi€n quan ly tét phan 56 nhé Khi hoc lap trinh Va CO sé siz liéu, : Bén canh d6, mén hoc tich hop Siang day cdc ky nang ty duy nhy Phan biép va khéj quat : héa, gigi quyét y4n dé, cai dat phan mam Va k¥ nang mém nhry lam vigc nhém, tim kiém : va tong hop thong tin, viét béo c4o bai tap l6n, soan thao ya trinh bay baj thuyét trinh. Thém vao ag IQ sw hinh anh dao dite non’ nghiép vé chuyen nganh ctia SV. Day 13 hoc phan thugc khé; Kién thir CO 86 cho sinh Vien nganh Céng Nghé thong tin hodc Ky thuat phan mém, 
+32 841022 Llé déy hanh (3) Hoc phan nay nhaim Sip sinh vien hiéu duge Vai trd cig hé diéu hanp trong hé thong May tinh, ném duge cy tic co ban cua mét hé diéy hanh, nguyen ly Jan Viéc cia hé diéu hanp va cdc Wong tac sits hé diéu hanh Voi neue; ding, 
+| 33, 841403, Cf, Tie roi rac (4) 
+i Hoc phan bao gdm 6 Chuong trinh bay céc kién thite (1) Ménh 4a. Vi tir, luong ti. 
+i SW tuong duong logic ya CaC qui thc SUY luan tray M€nh dé yy luong tr, cdc Phuong Phap ching minh M€nh dé ya luong tr; (2) Tap hop va anh *8, d6 tang cia ham 56, (3) C4 
+; Phuong Phadp ya KY thuat dém, chinh hop va té hop; (4) HE thite Tuy hdi, cao Phuong 
+: Phép pia; hé thir Tuy héi, ham sinh va ung dung- (S) Quan hé hai ngdi, nhiay Ngdi, quan hé trong duong. thy; “W, dan; (6) Dai s6 boo} va ham bool, céc céng logic, da thite t6; iéu. Bén Canh 6, mén hoc tich hop gladng day cfc ky nang lap luan chat ché, ngan gon 

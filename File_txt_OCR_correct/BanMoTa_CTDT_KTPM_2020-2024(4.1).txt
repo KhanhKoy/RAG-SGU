@@ -1,0 +1,53 @@
+35
+
+| Ngoài ra, môn học cũng đáp ứng cho người học khối lượng tập luyện đủ để duy trì
+|! và phát triển nền tảng thể lực bằng các bài tập bổ trợ thể lực, cũng như các bài tập mang
+tính chuyên môn sâu. !
+18, B0DA12, Bóng đá 2 (1)
+| | Bóng đá là môn học trong học phần tự chọn của chương trình Giáo dục Thể chất,
+| chương trình học bắt buộc đối với sinh viên, mang tính điều kiện đạt khi xét tốt nghiệp.
+Bóng đá là một môn thể thao đối kháng mang tính tập thể, có tính tổ chức, kỷ luật
+cao. Môn học trang bị cho người học kiến thức chung về môn bóng đá như: luật thi đấu,
+| kỹ thuật, chiến thuật cơ bản của bóng đá và bóng đá Futsal (bóng đá 5 người).
+Ngoài ra, môn học cũng đáp ứng cho người học khối lượng tập luyện đủ để duy trì
+và phát triển nền tảng thể lực bằng các bài tập bổ trợ thể lực, cũng như các bài tập mang
+tính chuyên môn sâu. |
+|| 19, B0CH11, Bóng chuyền 1 (1)
+; Sinh viên được trang bị kiến thức về bóng chuyền: lịch sử hình thành và phát triển;
+| thực hành kĩ năng ở mức độ cơ bản: chuyền bóng, đệm bóng, phát bóng. Thông qua các
+buổi tập, sinh viên nắm được một số luật thi đấu cơ bản nhất (chương 4, chương 6, 7),
+| tránh được một số lỗi cơ bản.
+: 20, B0CH12, Bóng chuyền 2 (1)
+| Sinh viên được trang bị kiến thức lịch sử hình thành và phát triển môn bóng
+| chuyền; thực hành nâng cao các kỹ năng: chuyền hai, đệm bóng từ khu sau, phát bóng
+{i điều chỉnh. Thông qua các buổi đấu tập, sinh viên nắm được một số hoạt động thi đấu cơ
+| bản nhất, tránh được một số lỗi cơ bản.
+| 21, B0RO11, Bóng rổ 1 (1)
+| Bóng rổ là môn học trong học phần tự chọn của chương trình Giáo dục Thể chất
+| trường đại học Sài Gòn, là chương trình học bắt buộc đối với sinh viên, mang tính điều
+kiện đạt khi xét tốt nghiệp.
+Bóng rổ là một môn thể thao đồng đội mang tính đối kháng trực tiếp, có tính tổ
+chức, kỷ luật cao. Môn học trang bị cho người học kiến thức chung về môn bóng rổ như:
+luật thi đấu, kỹ thuật, chiến thuật cơ bản của bóng rổ.
+| Ngoài ra, việc duy trì và tập luyện đủ sẽ giúp cho người tập phát triển các tố chất
+|| thể lực bằng các bài tập bổ trợ thể lực, cũng như các bài tập mang tính chuyên môn sâu.
+I 22, B0RO12, Bóng rổ 2 (1)
+.
+
+Bóng rổ là môn học trong học phần tự chọn của chương trình Giáo dục Thể chất trường đại học Sài Gòn, là chương trình học bắt buộc đối với sinh viên, mang tính điều kiện đạt khi xét tốt nghiệp,
+Bóng rổ 2 sẽ giúp sinh viên hoàn thiện hơn về kỹ thuật cơ bản đã học, hướng dẫn cho sinh viên thực hiện và một số kỹ - chiến thuật cơ bản trong phòng thủ - tấn công của môn Bóng rổ - Kỹ thuật di chuyển dẫn bóng vượt qua chướng ngại vật và thực hiện hai bước lên rổ, kỹ thuật di chuyển chuyền — bắt bóng và thực hiện hai bước lên rổ, kỹ - chiến thuật trong phòng thủ và tấn công 1vs1, 2vs1, 3vs2. Ngoài ra. việc duy trì và tập luyện đủ sẽ giúp cho người tập phát triển các tố chất thể lực bằng các bài tập bổ trợ thể lực, cũng như các bài tập mang tính chuyên môn sâu.
+23, CALO11 Cầu lông 1 (1)
+Sau khi học xong học phần cầu lông 1 Sinh viên thực hiện được kỹ thuật cơ bản của môn cầu lông như cầm vợt, cầm cầu, tư thế chuẩn bị môn cầu lông, phát cầu, đánh cầu cao sâu thuận tay, đỡ phát cầu, đánh cầu trái tay cao, kỹ thuật đập cầu, kỹ thuật chắn cầu | Trên lưới để sinh viên có điều kiện rèn luyện thân thể, duy trì, tăng cường thể lực để học : tập tốt và công tác tốt sau này,
+24, CALO12 Cầu lông 2 (1) : .
+Sau khi học xong học phần cầu lông 2 sinh viên biết được phương pháp tổ chức thi đấu môn cầu lông, một số luật thi đấu môn cầu lông, ôn tập củng cố các kỹ thuật cầu lông cơ bản, học mới các kỹ thuật cầu lông nâng cao để sinh viên có điều kiện rèn luyện thân thể, duy trì, tăng cường thể lực để học tập tốt và công tác tốt sau này.
+II. Khối kiến thức chuyên nghiệp
+Kiến thức cơ sở
+25, 841405, Xác suất thống kê (3)
+| Sinh viên nắm các nội dung định nghĩa xác suất các công thức tính xác suất- phân phối xác suất của biến ngẫu nhiên, các số đặc trưng của biến ngẫu nhiên và ý nghĩa thực
+i tiễn của chúng; một số dạng phân phối xác suất thông dụng đối với biến ngẫu nhiên rời
+: rạc và biến ngẫu nhiên liên tục; tổng thể mẫu, các số đặc trưng của mẫu và ý nghĩa thực
+' tiễn của chúng: các dạng bài toán ước lượng, kiểm định giả thiết cho trung bình và tỉ lệ,
+; Vận dụng được các kiến thức về giải tích tổ hợp, các công thức tính xác suất vào
+‘ giải bài tập; xác định được phân phối xác suất của biến ngẫu nhiên, tính được các số đặc
+trưng của biến ngẫu nhiên- nhận dạng một số quy luật phân phối xác suất thông dụng để
+áp dụng vào các mô hình toán trong thực tiễn: tổng hợp và biểu diễn số liệu mẫu, tính được

@@ -1,0 +1,74 @@
+42 
+|
+
+còn cung cấp cho sinh các kiến thức và kỹ năng khôi phục dữ liệu, đảm bảo an ninh trong 
+CSDL và các ưu khuyết điểm của các hình thức lưu trữ dữ liệu. 
+Bên cạnh đó, học phần còn cung cấp cho sinh viên kiến thức, tư duy trong việc 
+chọn lựa các phương pháp giải quyết các bài toán liên quan đến CSDL. 
+49, 841462, Phát triển ứng dụng trên thiết bị di động (4) 
+Trang bị kiến thức, kĩ năng cho sinh viên ở mức cơ bản khi bước vào quá trình lập 
+trình trên thiết bị di động. Sinh viên có thể xây dựng những ứng dụng hay game đơn giản 
+trên thiết bị di động thật. 
+50, 841058, Hệ điều hành mã nguồn mở (3) 
+Môn học cung cấp cho sinh viên các kiến thức về kiến trúc hệ điều hành mã nguồn 
+mở, cách vận hành và các thao tác trên hệ điều hành, từ đó tạo nền tảng để sinh viên có 
+thể phát triển các ứng dụng trên đó. Đồng thời cung cấp kiến thức cơ sở để tiếp thu các 
+môn học sau (Quản trị mạng, Lập trình mạng, Phát triển ứng dụng mã nguồn mở,...) một 
+cách dễ dàng và hiệu quả hơn. | 
+| 51, 841324, Phương pháp luận nghiên cứu khoa học (2) 
+; Học phần cung cấp cho người học kiến thức căn bản về nghiên cứu khoa học, hiểu 
+: | được những quy trình và luận cứ cơ bản khi viết đề cương khoa học và tiến hành nghiên 
+2 cứu khoa học; giúp người học biết cách thu thập tài liệu, xây dựng đề cương và triển khai 
+| thực hiện đề tài nghiên cứu, viết báo cáo và bài báo khoa học. Môn học còn giúp sinh 
+viên có thể viết được các tiểu luận, đề án và khóa luận tốt nghiệp. 
+52, 841415, Luật pháp và CNTT (2) 
+Cung cấp các kiến thức về luật công nghệ thông tin và các quy định pháp luật 
+trong sử dụng công nghệ thông tin. 
+53, 841419, Lập trình web và ứng dụng (4) 
+Cung cấp kiến thức cơ bản về phát triển ứng dụng web bao gồm: nguyên tắc hoạt 
+| động của ứng dụng web, ngôn ngữ thiết kế web HTML, CSS, khái niệm về giao diện web 3 
+và một số nguyên tắc thiết kế web cơ bản. Hướng dẫn sử dụng công cụ soạn thảo HTML, i 
+CSS để thiết kế và chỉnh sửa giao diện ứng dụng web 
+Học phần gồm các chương sau: © 
+Chương 1. Cơ chế hoạt động của Web ) 
+Chương 2. Ngôn ngữ HTML 
+Chương 3. Cơ chế trình bày CSS 
+Chương 4. Thiết kế giao diện 
+43
+
+Chương 5. Lập trình phía client | : 
+| 54, 841420, Lập trình trực quan (4) , 
+| , Cung cấp cho sinh viên những kiến thức cơ bản về phương pháp lập trình trên môi 
+; trường Windows: cơ chế quản lý chương trình, lập trình giao diện đồ họa (GUI), lập trình 
+| | WPF, GDI+, quản lí tiến trình, đồng bộ hóa..., từ đó sinh viên có khả năng tự xây dựng 1 
+i ứng dụng hoàn chỉnh ở mức độ vừa phải bằng ngôn ngữ C#. Môn học cũng cung cấp cho 
+sinh viên một số kiến thức cơ bản để có thể tự nghiên cứu ‘các kỹ thuật lập trình sâu hơn 
+| trên môi trường Windows. 
+| 55, 841422, Ngôn ngữ lập trình Python (4) 
+! Ngôn ngữ lập trình Python là một môn học tự chọn quan trọng để hỗ trợ cho định 
+hướng theo hướng dữ liệu ấn và khoa học dữ liệu thuộc lĩnh vực Công nghệ thông tin. 
+Môn học gồm các nội dung như sau: (1) Giới thiệu khối ngôn ngữ lập trình Python. (2) 
+: Các thành phần trong ngôn ngữ lập trình Python. (3) Nguyên lý hướng đối tượng trong 
+: Python. (4) Các thư viện phổ biến nhất hỗ trợ lập trình trong Python. (5) Xây dựng các 
+| : ứng dụng bằng Python. 
+: 56, 841423, Ngôn ngữ lập trình C# (4) 
+| Giới thiệu một số kiến thức chuyên sâu và kỹ thuật lập trình hướng đối tượng tổng 
+| quát trong C#. Phương pháp sử dụng một số cấu trúc dữ liệu trong C#. Một số kỹ thuật 
+xây dựng ứng dụng trong .NET: Design Pattern và Plug In. 
+57, 841107, Ngôn ngữ lập trình Java (4) , 
+| Trang bị cho sinh viên kỹ năng xây dựng chương trình ứng dụng quản lý đơn giản 
+dựa trên công nghệ Java. 
+: Học phần gồm các chương sau: 
+Chương 1. Lập trình Java căn bản 
+, Chương 2.Lập trình Hướng đối tượng với Java 
+| Chương 3.Lập trình Giao diện đồ họa (Winform) 
+Chương 4.Kết nối Cơ sở dữ liệu 
+Chương 5.Giới thiệu JSP và ServLet | 
+| 58, 841424, Phương pháp mô hình hóa (3) 
+| Trình bày các kiến thức, nền tảng về các phương pháp mô hình hóa thông tin, tri 
+, thức, biểu diễn vấn đề và lời giải, mô hình hóa hệ thống. Sinh viên tiếp cận với các các 
+| ! phương pháp mô hình hóa và biểu diễn vấn đề như mô hình hóa và biểu diễn dữ liệu, mô 
+\ hình hóa và biểu diễn quan hệ, mô hình hóa và biểu diễn tiến trình, mô hình hóa và biểu 
+;
+
+diễn tri thức | SI 541429 Nhập môn an toàn thông tin (3) Học phần cung cấp cho sinh viên các bài toán an toàn thông tin cơ bản, và các kỹ thuật để giải quyết chúng như mã hóa, chữ ký điện tử, hàm băm và xác thực,... Từ đó hiểu được các giao thức bảo mật và cách thiết kế các hệ thống thông tin an toàn 60, 641464 Lập trình Web và ứng dụng nâng cao (4) Cung cấp cho sinh viên kiến thức về lập trình ứng dụng web. Sau khi học xong sinh viên hiểu được quá trình xây dựng một ứng dụng web, hiểu và có khả năng lập trình ngôn ngữ phía Client (Javascript) và phía Server (PHP), Hướng dẫn lập trình Website động PHP với cơ sở dữ liệu M YSQL, 6L, 541487, Thiết kế giao diện (4) Cung cấp cho sinh viên kiến thức về thiết kế giao diện phần mềm. Sau khi học xong, sinh viên có kiến thức cơ bản về ngành khoa học tương tác người - máy, hiểu quá trình thiết kế giao diện phần mềm, và các nguyên tắc đánh giá giao diện, có khả năng sử dụng công cụ hỗ trợ để thiết kế giao diện phần mềm theo qui trình : Học phần gồm các chương sau: ‘ 
